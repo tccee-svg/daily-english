@@ -249,6 +249,12 @@ details textarea{width:100%;min-height:140px;margin:10px 0;padding:10px;border:1
   .lk{position:fixed!important;left:8px!important;right:8px;top:auto!important;bottom:calc(64px + env(safe-area-inset-bottom));width:auto;max-height:55vh;overflow:auto;z-index:40}
   .lk-top button{min-width:44px;min-height:44px;font-size:28px;margin:-6px -8px 0 0}
 }
+
+.lkdict{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:4px;padding-top:8px;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}
+.lkdict span{margin-right:2px}
+.lkdict a{display:inline-flex;align-items:center;min-height:38px;padding:4px 12px;border:1.5px solid var(--line);border-radius:999px;color:var(--ink);font-weight:700;font-size:14px;text-decoration:none;background:var(--bg)}
+.lkdict a#lkNaver{border-color:#03c75a;color:#03a64b}
+.lkdict a:active{opacity:.7}
 </style>
 </head>
 <body>
@@ -382,6 +388,7 @@ details textarea{width:100%;min-height:140px;margin:10px 0;padding:10px;border:1
   <div class="lk-top"><b id="lkEn"></b><button id="lkX" type="button" aria-label="닫기">×</button></div>
   <p id="lkKo"></p><p id="lkNote"></p><p id="lkEx"></p>
   <div class="prow"><button class="btn acc" id="lkAdd" type="button">나만의 단어장에 추가</button><span class="status" id="lkSt"></span></div>
+  <div class="lkdict"><span>사전에서 보기</span><a id="lkNaver" target="_blank" rel="noopener">네이버 사전</a><a id="lkGoogle" target="_blank" rel="noopener">구글 사전</a></div>
 </div>
 <script src="shim.js"></script>
 <script>
@@ -1024,6 +1031,7 @@ function placeLk(){
 function closeLk(){ lk.hidden=true; lkSeq++; lkClosed=lkSel; lkSel=''; clearTimeout(selT); try{ const s=getSelection(); if(s) s.removeAllRanges(); }catch(e){} }
 async function openLk(w,rect,ctx){
   const seq=++lkSeq; lkSel=w; lkCtx=ctx; lkData=null; lkRect={left:rect.left+scrollX,bottom:rect.bottom+scrollY};
+  const q=encodeURIComponent(w); $('lkNaver').href='https://en.dict.naver.com/#/search?query='+q; $('lkGoogle').href='https://www.google.com/search?q='+encodeURIComponent(w+' 뜻');
   $('lkEn').textContent=w; $('lkKo').textContent='뜻을 찾는 중…'; $('lkNote').textContent=''; $('lkEx').textContent=''; $('lkSt').textContent='';
   $('lkAdd').disabled=true; $('lkAdd').textContent='나만의 단어장에 추가';
   placeLk();
