@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Daily English B2·C1</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -227,6 +227,22 @@ details textarea{width:100%;min-height:140px;margin:10px 0;padding:10px;border:1
 .lv{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden}
 .lv button{min-height:40px;min-width:52px;padding:4px 14px;border:0;background:transparent;font-weight:700;font-size:15px}
 .lv button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+
+/* phone layout: compact masthead, menu as a bottom bar */
+@media(max-width:640px){
+  .mast{padding:14px 14px 10px}
+  .mast h1{font-size:clamp(30px,9vw,38px)}
+  .mast .sub{display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;gap:8px 12px;margin-top:6px;font-size:13.5px}
+  .mast .sub #dateline{grid-column:1/-1}
+  .mast .sub #sync{grid-column:1/-1}
+  .mast .sub label{display:flex;align-items:center;gap:6px}
+  .mast select{min-height:38px;font-size:14px}
+  nav.tabs{position:fixed;top:auto;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;padding:0 0 env(safe-area-inset-bottom);border-bottom:0;border-top:1px solid var(--line);overflow:visible;box-shadow:0 -4px 14px rgba(0,0,0,.06)}
+  nav.tabs button{min-height:56px;padding:6px 2px;font-size:12.5px;line-height:1.2;border-bottom:0;border-top:3px solid transparent;white-space:nowrap;letter-spacing:-.02em}
+  nav.tabs button[aria-selected=true]{color:var(--acc);border-top-color:var(--acc)}
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+  h2{font-size:clamp(24px,7vw,30px)}
+}
 </style>
 </head>
 <body>
@@ -436,7 +452,7 @@ function tab(t){
   if(t==='quiz' && D && !Q.items.length) startQuiz('all');
   store.set('tab',t);
 }
-document.querySelectorAll('nav.tabs button').forEach(b=>b.onclick=()=>tab(b.dataset.t));
+document.querySelectorAll('nav.tabs button').forEach(b=>b.onclick=()=>{ tab(b.dataset.t); if(matchMedia('(max-width:640px)').matches) scrollTo({top:0}); });
 
 /* ---------- render a day ---------- */
 function vocabGrid(node, list){

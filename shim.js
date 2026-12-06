@@ -66,7 +66,7 @@
       p.innerHTML='로그인 없이 보는 웹판이에요. AI 작문 첨삭 · 단어 뜻 풀이 · BBC 기사로 수업 만들기 · 학습 플랜은 <a href="'+CLAUDE_URL+'" target="_blank" rel="noopener">Claude판</a>에서 쓸 수 있어요. 기록은 이 브라우저에 저장돼요.';
       head.after(p); }
     const st=document.createElement('style');
-    st.textContent='.webnote{font-size:13px;line-height:1.5;margin:8px auto 0;max-width:860px;padding:8px 12px;border:1px dashed currentColor;border-radius:8px;opacity:.85}.webnote a{font-weight:700}';
+    st.textContent='.webnote{font-size:13px;line-height:1.5;margin:8px auto 0;max-width:860px;padding:8px 12px;border:1px dashed currentColor;border-radius:8px;opacity:.85}.webnote a{font-weight:700}@media(max-width:640px){.webnote{font-size:12px;margin:8px 12px 0;padding:6px 10px}}';
     document.head.append(st);
     const fix=n=>{ if(n&&/Claude 앱에서|claude\.ai\)에서 로그인/.test(n.textContent)){ n.innerHTML='이 기능은 <a href="'+CLAUDE_URL+'" target="_blank" rel="noopener">Claude판</a>에서 쓸 수 있어요.'; } };
     new MutationObserver(ms=>ms.forEach(m=>{ if(m.target.nodeType===1) fix(m.target); else fix(m.target.parentElement); })).observe(document.body,{subtree:true,childList:true,characterData:true});
