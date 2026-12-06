@@ -1043,9 +1043,9 @@ async function openLk(w,rect,ctx){
   $('lkAdd').disabled=true; $('lkAdd').textContent='나만의 단어장에 추가'; $('lkMeanRow').hidden=true; $('lkMean').value=''; lkManual=false;
   placeLk();
   const r=await lookup(w,ctx); if(seq!==lkSeq) return;
-  if((!r||r.err) && !sample){
+  if(!r||r.err||!r.en){
     lkManual=true; lkData={en:w,ko:'',pos_ko:'',ex:'',note_ko:''};
-    $('lkKo').textContent='오늘 단어 목록에 없는 단어예요. 아래 사전에서 뜻을 보고 적은 뒤 단어장에 추가하세요.';
+    $('lkKo').textContent=(sample&&r&&r.err&&!/로그인/.test(r.err)?r.err.replace(' 다시 선택해 보세요.','')+' ':'오늘 단어 목록에 없는 단어예요. ')+'아래 사전에서 뜻을 보고 적은 뒤 단어장에 추가하세요.';
     $('lkMeanRow').hidden=false;
     if(mine['m-'+hid(lc(w))]) $('lkAdd').textContent='단어장에 있음 ✓'; else $('lkAdd').disabled=false;
     placeLk(); return;
