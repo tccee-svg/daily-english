@@ -210,7 +210,7 @@ details textarea{width:100%;min-height:140px;margin:10px 0;padding:10px;border:1
 .lk{position:absolute;z-index:30;width:min(320px,calc(100vw - 16px));background:var(--paper);border:1.5px solid var(--ink);border-radius:12px;padding:10px 14px 12px;box-shadow:0 8px 24px color-mix(in srgb,var(--ink) 18%,transparent);display:grid;gap:6px}
 .lk-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .lk-top b{font:700 21px/1.25 Newsreader,serif;overflow-wrap:anywhere;padding-top:4px}
-.lk-top button{flex:none;border:0;background:none;font-size:24px;line-height:1;min-width:36px;min-height:36px;color:var(--soft)}
+.lk-top button{flex:none;touch-action:manipulation;-webkit-user-select:none;user-select:none;border:0;background:none;font-size:24px;line-height:1;min-width:36px;min-height:36px;color:var(--soft)}
 .lk p{margin:0}
 #lkKo{font-weight:600}
 #lkNote{font-size:14px;color:var(--soft)}
@@ -1015,7 +1015,7 @@ $('myAdd').onclick=async()=>{
 $('myIn').onkeydown=e=>{ if(e.key==='Enter') $('myAdd').click(); };
 
 let selT;
-const lk=$('lk'); let lkClosed='', lkSel='', lkSeq=0, lkData=null, lkCtx='', lkRect=null;
+const lk=$('lk'); let lkClosed='', lkClosedAt=0, lkSel='', lkSeq=0, lkData=null, lkCtx='', lkRect=null;
 function sentenceAround(node,w){
   let e=node&&(node.nodeType===1?node:node.parentElement); e=e&&e.closest('p,li,h2,h3,div');
   const t=S(e&&e.textContent).replace(/\s+/g,' ').trim();
@@ -1028,7 +1028,7 @@ function placeLk(){
   lk.style.left=Math.max(scrollX+8,Math.min(lkRect.left,scrollX+vw-w-8))+'px';
   lk.style.top=(lkRect.bottom+10)+'px';
 }
-function closeLk(){ lk.hidden=true; lkSeq++; lkClosed=lkSel; lkSel=''; clearTimeout(selT); try{ const s=getSelection(); if(s) s.removeAllRanges(); }catch(e){} }
+function closeLk(){ if(lkSel){ lkClosed=lkSel; lkClosedAt=Date.now(); } lk.hidden=true; lkSeq++; lkSel=''; clearTimeout(selT); try{ const s=getSelection(); if(s) s.removeAllRanges(); }catch(e){} }
 async function openLk(w,rect,ctx){
   const seq=++lkSeq; lkSel=w; lkCtx=ctx; lkData=null; lkRect={left:rect.left+scrollX,bottom:rect.bottom+scrollY};
   const q=encodeURIComponent(w); $('lkNaver').href='https://en.dict.naver.com/#/search?query='+q; $('lkGoogle').href='https://www.google.com/search?q='+encodeURIComponent(w+' 뜻');
@@ -1050,11 +1050,11 @@ $('lkAdd').onclick=()=>{
   if(!$('mine').hidden) renderMine();
 };
 $('lkX').onclick=closeLk;
-$('lkX').addEventListener('pointerdown',e=>{ e.preventDefault(); e.stopPropagation(); closeLk(); });
+['pointerdown','touchstart'].forEach(ev=>$('lkX').addEventListener(ev,e=>{ e.preventDefault(); e.stopPropagation(); closeLk(); },{passive:false}));
 document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&!lk.hidden) closeLk(); });
 document.addEventListener('pointerdown',e=>{ if(!lk.hidden&&!lk.contains(e.target)) closeLk(); });
 function checkSel(){
-  const s=getSelection(); if(!s||s.isCollapsed||!s.rangeCount){ lkClosed=''; return; }
+  const s=getSelection(); if(!s||s.isCollapsed||!s.rangeCount){ if(Date.now()-lkClosedAt>1500) lkClosed=''; return; }
   const a=s.anchorNode, e0=a&&(a.nodeType===1?a:a.parentElement);
   if(!e0||!e0.closest('main')||e0.closest('textarea,input,button,select,#lk,.blur')) return;
   const w=clean(s.toString());
