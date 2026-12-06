@@ -255,6 +255,9 @@ details textarea{width:100%;min-height:140px;margin:10px 0;padding:10px;border:1
 .lkdict a{display:inline-flex;align-items:center;min-height:38px;padding:4px 12px;border:1.5px solid var(--line);border-radius:999px;color:var(--ink);font-weight:700;font-size:14px;text-decoration:none;background:var(--bg)}
 .lkdict a#lkNaver{border-color:#03c75a;color:#03a64b}
 .lkdict a:active{opacity:.7}
+
+/* anything marked hidden stays hidden, whatever display its class sets (fixes the word popup not closing) */
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
