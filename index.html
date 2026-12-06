@@ -243,6 +243,12 @@ details textarea{width:100%;min-height:140px;margin:10px 0;padding:10px;border:1
   body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
   h2{font-size:clamp(24px,7vw,30px)}
 }
+
+/* phone: word popup as a sheet above the bottom bar, away from the phone's copy menu */
+@media(max-width:640px){
+  .lk{position:fixed!important;left:8px!important;right:8px;top:auto!important;bottom:calc(64px + env(safe-area-inset-bottom));width:auto;max-height:55vh;overflow:auto;z-index:40}
+  .lk-top button{min-width:44px;min-height:44px;font-size:28px;margin:-6px -8px 0 0}
+}
 </style>
 </head>
 <body>
@@ -1001,7 +1007,8 @@ $('myAdd').onclick=async()=>{
 };
 $('myIn').onkeydown=e=>{ if(e.key==='Enter') $('myAdd').click(); };
 
-const lk=$('lk'); let lkSel='', lkSeq=0, lkData=null, lkCtx='', lkRect=null;
+let selT;
+const lk=$('lk'); let lkClosed='', lkSel='', lkSeq=0, lkData=null, lkCtx='', lkRect=null;
 function sentenceAround(node,w){
   let e=node&&(node.nodeType===1?node:node.parentElement); e=e&&e.closest('p,li,h2,h3,div');
   const t=S(e&&e.textContent).replace(/\s+/g,' ').trim();
@@ -1014,7 +1021,7 @@ function placeLk(){
   lk.style.left=Math.max(scrollX+8,Math.min(lkRect.left,scrollX+vw-w-8))+'px';
   lk.style.top=(lkRect.bottom+10)+'px';
 }
-function closeLk(){ lk.hidden=true; lkSeq++; lkSel=''; }
+function closeLk(){ lk.hidden=true; lkSeq++; lkClosed=lkSel; lkSel=''; clearTimeout(selT); try{ const s=getSelection(); if(s) s.removeAllRanges(); }catch(e){} }
 async function openLk(w,rect,ctx){
   const seq=++lkSeq; lkSel=w; lkCtx=ctx; lkData=null; lkRect={left:rect.left+scrollX,bottom:rect.bottom+scrollY};
   $('lkEn').textContent=w; $('lkKo').textContent='뜻을 찾는 중…'; $('lkNote').textContent=''; $('lkEx').textContent=''; $('lkSt').textContent='';
@@ -1035,16 +1042,17 @@ $('lkAdd').onclick=()=>{
   if(!$('mine').hidden) renderMine();
 };
 $('lkX').onclick=closeLk;
+$('lkX').addEventListener('pointerdown',e=>{ e.preventDefault(); e.stopPropagation(); closeLk(); });
 document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&!lk.hidden) closeLk(); });
 document.addEventListener('pointerdown',e=>{ if(!lk.hidden&&!lk.contains(e.target)) closeLk(); });
-let selT;
 function checkSel(){
-  const s=getSelection(); if(!s||s.isCollapsed||!s.rangeCount) return;
+  const s=getSelection(); if(!s||s.isCollapsed||!s.rangeCount){ lkClosed=''; return; }
   const a=s.anchorNode, e0=a&&(a.nodeType===1?a:a.parentElement);
   if(!e0||!e0.closest('main')||e0.closest('textarea,input,button,select,#lk,.blur')) return;
   const w=clean(s.toString());
   if(!w||w.length>60||w.split(' ').length>5||!/[A-Za-z]/.test(w)||/[ㄱ-힝]/.test(w)) return;
   if(w===lkSel&&!lk.hidden) return;
+  if(w===lkClosed) return;
   const rect=s.getRangeAt(0).getBoundingClientRect(); if(!rect.width&&!rect.height) return;
   openLk(w,rect,sentenceAround(a,w));
 }
