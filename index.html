@@ -261,6 +261,10 @@ details textarea{width:100%;min-height:140px;margin:10px 0;padding:10px;border:1
 
 .lkmean{display:grid;gap:4px;font-size:13px;color:var(--soft);font-weight:600}
 .lkmean input{min-height:42px;border:1.5px solid var(--line);border-radius:8px;padding:6px 10px;font-size:16px;background:var(--bg);color:var(--ink)}
+
+.script p{cursor:pointer}
+.script p:hover{background:color-mix(in srgb,var(--hl) 55%,transparent)}
+.shint{font-size:13.5px;margin:4px 0 6px}
 </style>
 </head>
 <body>
@@ -294,6 +298,7 @@ details textarea{width:100%;min-height:140px;margin:10px 0;padding:10px;border:1
         <select id="rate" aria-label="속도"><option value="0.8">느리게</option><option value="0.9" selected>조금 느리게</option><option value="1">보통</option><option value="1.15">조금 빠르게</option></select>
         <button class="btn alt" id="reveal" type="button">대본 보기</button>
       </div>
+      <p class="muted shint" id="sHint">문장을 누르면 그 문장만 다시 들을 수 있어요.</p>
       <div class="script blur" id="hScript"></div>
       <p class="muted" id="noTts" hidden>이 화면에서는 음성이 나오지 않아요. 대본을 읽으며 공부하세요.</p>
     </div>
@@ -535,6 +540,14 @@ function render(){
 /* ---------- listening ---------- */
 let playing=false;
 for(let i=0;i<40;i++) $('wave').append(el('i'));
+/* tap one sentence to hear just that sentence */
+$('hScript').addEventListener('click',e=>{
+  const p=e.target.closest('#hScript p'); if(!p||!tts||!D) return;
+  if(String(getSelection()||'').trim()) return;
+  const ps=[...document.querySelectorAll('#hScript p')], i=ps.indexOf(p); if(i<0) return;
+  tts.stop();
+  setTimeout(()=>tts.speak([{text:S(p.textContent),id:'s'+i,language:'en',voice:'buttery',rate:+$('rate').value}]).catch(()=>{}),60);
+});
 $('reveal').onclick=()=>{ const s=$('hScript'); s.classList.toggle('blur'); $('reveal').textContent=s.classList.contains('blur')?'대본 보기':'대본 가리기'; };
 $('play').onclick=()=>{
   if(!tts||!D) return;
@@ -1245,7 +1258,7 @@ $('day').onchange=()=>{ if(tts) tts.stop(); pick($('day').value); };
       if(daysLoaded) fillDays(); updateBest(); if(!$('mine').hidden) renderMine(); if(!$('dash').hidden) renderDash();
     }, ()=>{ setSync('기록을 불러오지 못했어요'); });
   } else { mine=store.get('mine',{})||{}; mineLoaded=true; setSync(''); }
-  if(!tts){ $('play').hidden=true; $('pause').hidden=true; $('rate').hidden=true; $('noTts').hidden=false; $('hScript').classList.remove('blur'); $('reveal').hidden=true; }
+  if(!tts){ $('play').hidden=true; $('pause').hidden=true; $('rate').hidden=true; $('noTts').hidden=false; $('sHint').hidden=true; $('hScript').classList.remove('blur'); $('reveal').hidden=true; }
   else{
     tts.onState(({state})=>{
       playing = state==='speaking'||state==='paused';
