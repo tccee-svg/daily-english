@@ -258,6 +258,9 @@ details textarea{width:100%;min-height:140px;margin:10px 0;padding:10px;border:1
 
 /* anything marked hidden stays hidden, whatever display its class sets (fixes the word popup not closing) */
 [hidden]{display:none!important}
+
+.lkmean{display:grid;gap:4px;font-size:13px;color:var(--soft);font-weight:600}
+.lkmean input{min-height:42px;border:1.5px solid var(--line);border-radius:8px;padding:6px 10px;font-size:16px;background:var(--bg);color:var(--ink)}
 </style>
 </head>
 <body>
@@ -390,6 +393,7 @@ details textarea{width:100%;min-height:140px;margin:10px 0;padding:10px;border:1
 <div class="lk" id="lk" role="dialog" aria-label="단어 뜻" hidden>
   <div class="lk-top"><b id="lkEn"></b><button id="lkX" type="button" aria-label="닫기">×</button></div>
   <p id="lkKo"></p><p id="lkNote"></p><p id="lkEx"></p>
+  <label class="lkmean" id="lkMeanRow" hidden><span>뜻 적기</span><input id="lkMean" type="text" maxlength="80" placeholder="사전에서 본 뜻을 적어 주세요" autocomplete="off"></label>
   <div class="prow"><button class="btn acc" id="lkAdd" type="button">나만의 단어장에 추가</button><span class="status" id="lkSt"></span></div>
   <div class="lkdict"><span>사전에서 보기</span><a id="lkNaver" target="_blank" rel="noopener">네이버 사전</a><a id="lkGoogle" target="_blank" rel="noopener">구글 사전</a></div>
 </div>
@@ -548,7 +552,7 @@ function pool(src){
   const tag=(arr,src)=>(arr||[]).map(v=>({...v,_date:D.date,_src:src}));
   const h=tag(V().listening&&V().listening.vocab,'듣기'), l=tag(V().reading&&V().reading.vocab,'읽기');
   if(src==='listen') return h; if(src==='read') return l; if(src==='bbc') return tag(bbcVocab,'BBC');
-  if(src==='mywords') return myWords().map(w=>({en:w.en,ko:w.ko,ex:w.ex,form:w.form,_date:D.date,_src:'나만의 단어장'}));
+  if(src==='mywords') return myWords().filter(w=>w.ko).map(w=>({en:w.en,ko:w.ko,ex:w.ex,form:w.form,_date:D.date,_src:'나만의 단어장'}));
   return h.concat(l);
 }
 function build(list){
@@ -573,7 +577,7 @@ function logSession(){
   saveMine(id,body);
 }
 function startQuiz(src, list, retry){
-  if(src==='mywords' && !list && myWords().length<4){
+  if(src==='mywords' && !list && myWords().filter(w=>w.ko).length<4){
     document.querySelectorAll('[data-src]').forEach(b=>b.className='btn'+(b.dataset.src===src?'':' alt'));
     const c=$('qcard'); c.textContent=''; c.append(el('p','muted','나만의 단어장에 단어가 4개 이상 모이면 시험을 볼 수 있어요. 지금 '+myWords().length+'개예요. 읽기·듣기 탭에서 모르는 단어를 드래그해서 추가해 보세요.'));
     $('meter').style.width='0'; $('qcount').textContent=''; Q.items=[]; Q.src=src; return;
@@ -1018,7 +1022,7 @@ $('myAdd').onclick=async()=>{
 $('myIn').onkeydown=e=>{ if(e.key==='Enter') $('myAdd').click(); };
 
 let selT;
-const lk=$('lk'); let lkClosed='', lkClosedAt=0, lkSel='', lkSeq=0, lkData=null, lkCtx='', lkRect=null;
+const lk=$('lk'); let lkManual=false, lkClosed='', lkClosedAt=0, lkSel='', lkSeq=0, lkData=null, lkCtx='', lkRect=null;
 function sentenceAround(node,w){
   let e=node&&(node.nodeType===1?node:node.parentElement); e=e&&e.closest('p,li,h2,h3,div');
   const t=S(e&&e.textContent).replace(/\s+/g,' ').trim();
@@ -1036,9 +1040,16 @@ async function openLk(w,rect,ctx){
   const seq=++lkSeq; lkSel=w; lkCtx=ctx; lkData=null; lkRect={left:rect.left+scrollX,bottom:rect.bottom+scrollY};
   const q=encodeURIComponent(w); $('lkNaver').href='https://en.dict.naver.com/#/search?query='+q; $('lkGoogle').href='https://www.google.com/search?q='+encodeURIComponent(w+' 뜻');
   $('lkEn').textContent=w; $('lkKo').textContent='뜻을 찾는 중…'; $('lkNote').textContent=''; $('lkEx').textContent=''; $('lkSt').textContent='';
-  $('lkAdd').disabled=true; $('lkAdd').textContent='나만의 단어장에 추가';
+  $('lkAdd').disabled=true; $('lkAdd').textContent='나만의 단어장에 추가'; $('lkMeanRow').hidden=true; $('lkMean').value=''; lkManual=false;
   placeLk();
   const r=await lookup(w,ctx); if(seq!==lkSeq) return;
+  if((!r||r.err) && !sample){
+    lkManual=true; lkData={en:w,ko:'',pos_ko:'',ex:'',note_ko:''};
+    $('lkKo').textContent='오늘 단어 목록에 없는 단어예요. 아래 사전에서 뜻을 보고 적은 뒤 단어장에 추가하세요.';
+    $('lkMeanRow').hidden=false;
+    if(mine['m-'+hid(lc(w))]) $('lkAdd').textContent='단어장에 있음 ✓'; else $('lkAdd').disabled=false;
+    placeLk(); return;
+  }
   if(!r||r.err||!r.en){ $('lkKo').textContent=(r&&r.err)||'영어 단어가 아닌 것 같아요.'; return; }
   lkData=r;
   $('lkEn').textContent=r.en; $('lkKo').textContent=(r.pos_ko?'['+r.pos_ko+'] ':'')+r.ko;
@@ -1048,7 +1059,9 @@ async function openLk(w,rect,ctx){
 }
 $('lkAdd').onclick=()=>{
   if(!lkData) return;
+  if(lkManual) lkData={...lkData,ko:S($('lkMean').value).trim().slice(0,80)};
   const m=addMy(lkData,lkSel,lkCtx);
+  if(lkManual) $('lkMeanRow').hidden=true;
   $('lkAdd').disabled=true; $('lkAdd').textContent=m.startsWith('이미')?'단어장에 있음 ✓':'추가했어요 ✓';
   if(!$('mine').hidden) renderMine();
 };
