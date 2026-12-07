@@ -1,1 +1,737 @@
-{"date":"2026-12-05","listening":{"questions":[{"a":2,"opts":["Thirty years","Five years","Twenty-three years"],"q":"How long is Yoon Suk Yeol's new sentence for the drone case?","why_ko":"고등법원이 형량을 30년에서 23년(twenty-three years)으로 줄였어요."},{"a":0,"opts":["At least half of the state parliaments must support it","The country must hold a new election","The Supreme Court must approve it"],"q":"What must happen before India's change becomes law?","why_ko":"인도 주 의회의 절반 이상이 지지해야(the support of at least half of India's state parliaments) 한다고 했어요."},{"a":1,"opts":["Six months","Nine months","Two years"],"q":"How long will compulsory military service in Austria become?","why_ko":"6개월에서 9개월(nine months)로 늘린다고 했어요."}],"script":["Hello, here is today's news.","In South Korea, a court has reduced the prison sentence of former president Yoon Suk Yeol.","He was found guilty of sending drones into North Korea before he declared martial law in twenty twenty-four.","On Friday, the Seoul High Court cut his sentence from thirty years to twenty-three years.","The judges said there was not enough evidence that the drone flights had harmed the country's military interests.","Mr Yoon's lawyers say they will appeal to the Supreme Court.","A day earlier, the Supreme Court upheld a five-year prison sentence for his wife, Kim Keon Hee, for accepting luxury gifts in exchange for favours.","In India, parliament has voted to make the lower house much bigger.","On Thursday, the upper house passed the bill, so the maximum number of seats could rise from five hundred and fifty to eight hundred and fifty.","The change still needs the support of at least half of India's state parliaments.","Opposition parties say the government wants to use the change to redraw voting boundaries.","In Europe, Austria is going to extend compulsory military service for young men from six to nine months.","The government now has the two-thirds majority it needs, and a vote in parliament is planned for next week.","If the plan passes, the new rules will start in early twenty twenty-seven.","That's the news for today."],"sources":[{"name":"France 24, 4 Dec 2026","url":"https://www.france24.com/en/live-news/20261204-south-korea-cuts-ex-president-s-jail-term-for-drone-flights-to-north-1"},{"name":"The Tribune, 3 Dec 2026","url":"https://www.tribuneindia.com/constitution-amendment/special-parliament-session-live-rajya-sabha-proceedings-begin-house-set-to-vote-on-delimitation-bill-today"},{"name":"LiveLaw, 3 Dec 2026","url":"https://www.livelaw.in/top-stories/constitution-132nd-amendment-bill-on-delimitation-crosses-rajya-sabha-by-177-65-561083"},{"name":"AP via CTV News, 1 Dec 2026","url":"https://www.ctvnews.ca/world/article/indias-lower-house-passes-landmark-legislation-to-expand-parliament/"},{"name":"Defense News, 4 Dec 2026","url":"https://www.defensenews.com/global/europe/2026/12/04/austria-to-extend-compulsory-military-service-to-9-months/"},{"name":"Reuters via Yahoo News, 4 Dec 2026","url":"https://www.yahoo.com/news/politics/articles/austria-extend-compulsory-military-nine-133802889.html"}],"title":"Court cuts Yoon's sentence · India votes to enlarge parliament · Austria extends military service","vocab":[{"en":"reduce (v)","ex":"The shop reduced the price of winter coats by half.","form":"reduced","ko":"줄이다, 감소시키다"},{"en":"prison sentence (n)","ex":"The thief was given a two-year prison sentence.","form":"prison sentence","ko":"징역형"},{"en":"be found guilty of sth","ex":"The driver was found guilty of dangerous driving.","form":"found guilty of","ko":"~에 대해 유죄 판결을 받다"},{"en":"declare (v)","ex":"The government declared a national holiday after the win.","form":"declared","ko":"선언하다, 선포하다"},{"en":"evidence (n)","ex":"There is no evidence that the medicine works.","form":"evidence","ko":"증거"},{"en":"appeal (v)","ex":"She plans to appeal against the court's decision.","form":"appeal","ko":"항소하다, 상고하다"},{"en":"uphold (v)","ex":"The higher court upheld the original ruling.","form":"upheld","ko":"(판결을) 유지하다, 확정하다"},{"en":"in exchange for sth","ex":"I helped my brother with his homework in exchange for a pizza.","form":"in exchange for","ko":"~의 대가로, ~와 교환하여"},{"en":"pass a bill","ex":"Lawmakers passed the bill after a long debate.","form":"passed the bill","ko":"법안을 통과시키다"},{"en":"redraw (v)","ex":"The city wants to redraw the map of its bus routes.","form":"redraw","ko":"(경계 등을) 다시 정하다, 다시 그리다"},{"en":"compulsory (adj)","ex":"English is a compulsory subject at our school.","form":"compulsory","ko":"의무적인, 강제적인"},{"en":"extend (v)","ex":"The library will extend its opening hours during exams.","form":"extend","ko":"연장하다, 늘리다"}]},"reading":{"lead":"Near Los Angeles, a huge bridge covered in plants now crosses a busy freeway. It was built for mountain lions, not for people.","paras":["Drivers on one of the busiest roads in the United States can now look up and see something unusual: a bridge covered in plants that was built only for animals. The Wallis Annenberg Wildlife Crossing goes over the 101 Freeway near Agoura Hills, in Los Angeles County. It officially opened with a ribbon-cutting ceremony on 2 December, and it has been described as the largest crossing of its kind in the world.","The main reason for the project is the local population of mountain lions, also known as cougars. The eight-lane freeway, which carries between 300,000 and 400,000 cars a day, cuts their habitat into separate pieces. Lions living south of the road struggle to find partners outside their own family, and this has reduced their genetic diversity, meaning the mix of different genes in a group. Researchers have warned that the lions in the Santa Monica Mountains could die out within 50 years.","The bridge is covered with soil and thousands of native plants, so it looks like the hills on either side. Builders even reused some of the soil that was dug up when the freeway was first built. Fences stretch about a mile in each direction to guide animals towards the crossing. People, however, are not allowed to use it.","Construction took more than four years and cost $114 million, which was much higher than the earlier estimate of $88 million. About $37 million came from private donors, including $26 million from Wallis Annenberg and her foundation. The rest was paid for with public money from bond measures that voters had approved.","Some animals did not wait for the official opening. Cameras set up by the National Park Service have already recorded coyotes, a bobcat, deer and a mountain lion near or on the bridge. Scientists will keep watching the cameras to learn how often wildlife uses the new route."],"questions":[{"a":0,"opts":["To help mountain lions find partners from other areas","To give hikers a new path over the road","To reduce the number of cars on the freeway"],"q":"Why was the wildlife crossing built?","why_ko":"고속도로 때문에 산사자들이 가족 밖에서 짝을 찾기 어려워 유전적 다양성이 줄었기 때문이에요."},{"a":1,"opts":["Only drivers","Animals, but not people","Only park scientists"],"q":"Who is allowed to use the bridge?","why_ko":"사람은 이용할 수 없다(People are not allowed to use it)고 했어요."},{"a":2,"opts":["$88 million","$37 million","$114 million"],"q":"How much did the project cost in the end?","why_ko":"처음 예상은 8,800만 달러였지만 실제로는 1억 1,400만 달러가 들었어요."}],"sources":[{"name":"ABC News, 3 Dec 2026","url":"https://abcnews.com/US/worlds-largest-wildlife-crossing-los-angeles-county/story?id=138633776"},{"name":"CBS News Los Angeles, 2 Dec 2026","url":"https://www.cbsnews.com/losangeles/news/wallis-annenberg-wildlife-crossing-opens-ribbon-cutting-ceremony/"},{"name":"FOX 11 Los Angeles, 2 Dec 2026","url":"https://www.foxla.com/news/wallis-annenberg-wildlife-crossing-officially-opens-101-freeway-agoura-hills"}],"title":"A Green Bridge Where Only Animals May Cross","vocab":[{"en":"ceremony (n)","ex":"My parents came to the graduation ceremony.","form":"ceremony","ko":"의식, 식"},{"en":"habitat (n)","ex":"Many birds lose their habitat when forests are cut down.","form":"habitat","ko":"서식지"},{"en":"struggle to do sth","ex":"New students often struggle to make friends in the first week.","form":"struggle to","ko":"~하는 데 어려움을 겪다"},{"en":"diversity (n)","ex":"The city is famous for the diversity of its food.","form":"diversity","ko":"다양성"},{"en":"die out (phr v)","ex":"Some local languages may die out in the next century.","form":"die out","ko":"멸종하다, 사라지다"},{"en":"native (adj)","ex":"We planted native flowers in the school garden.","form":"native","ko":"토종의, 그 지역 고유의"},{"en":"stretch (v)","ex":"The beaches stretch for miles along the coast.","form":"stretch","ko":"(길게) 뻗어 있다, 이어지다"},{"en":"guide (v)","ex":"Signs guide visitors to the main entrance.","form":"guide","ko":"안내하다, 이끌다"},{"en":"estimate (n)","ex":"The builder gave us an estimate for the new kitchen.","form":"estimate","ko":"추정(치), 견적"},{"en":"donor (n)","ex":"The new library was paid for by local donors.","form":"donors","ko":"기부자, 후원자"},{"en":"be allowed to do sth","ex":"Students are not allowed to use phones during the test.","form":"allowed to","ko":"~하는 것이 허용되다"},{"en":"record (v)","ex":"My doorbell camera recorded a cat in the garden at night.","form":"recorded","ko":"기록하다, 녹화하다"}]},"writing":[{"hint":"While I was drinking ... in my dorm room · listen to","ko":"토요일 아침, 나는 기숙사 방에서 따뜻한 차를 마시며 영어 뉴스를 들었다."},{"hint":"The first story was that ... had been reduced · sentence","ko":"첫 번째 소식은 윤석열 전 대통령의 형량이 줄었다는 것이었다."},{"hint":"plan to extend compulsory military service to nine months","ko":"그다음에는 오스트리아가 의무 군 복무 기간을 9개월로 늘릴 계획이라는 뉴스가 나왔다."},{"hint":"When I heard ... · think of · relative clause: who will join the army","ko":"그 소식을 듣자 내년 봄에 입대하는 친구 민호가 떠올랐다."},{"hint":"get a text from ... asking me to meet","ko":"점심 무렵 민호에게서 학교 앞 카페에서 만나자는 문자가 왔다."},{"hint":"much colder than I expected · so · a thick padded jacket","ko":"밖은 생각보다 훨씬 추워서 나는 두꺼운 패딩을 입고 나갔다."},{"hint":"When I arrived · was already sitting · by the window","ko":"카페에 도착했을 때 민호는 이미 창가 자리에 앉아 있었다."},{"hint":"tell sb about · relative clause: the news (that) I had heard","ko":"나는 그에게 아침에 들은 오스트리아 뉴스에 대해 이야기해 주었다."},{"hint":"reported speech · going to the army (gerund) · although · would be","ko":"민호는 군대에 가는 것이 조금 걱정되지만 좋은 경험이 될 거라고 말했다."},{"hint":"show sb an article about · passive: a bridge that was built only for animals","ko":"그다음 나는 휴대폰으로 동물만을 위해 지어진 다리에 관한 기사를 보여 주었다."},{"hint":"one of the busiest + plural noun · freeway","ko":"그 다리는 미국에서 가장 붐비는 고속도로 중 하나 위에 있다."},{"hint":"be surprised that ... · struggle to find partners · because of","ko":"민호는 산사자들이 도로 때문에 짝을 찾기 어렵다는 사실에 놀랐다."},{"hint":"second conditional: If there were ..., would be safer","ko":"그는 한국에 그런 다리가 더 많다면 동물들이 더 안전할 거라고 말했다."},{"hint":"have been working part-time · for the past few months","ko":"사실 나는 지난 몇 달 동안 서점에서 아르바이트를 해 왔다."},{"hint":"had to go to work","ko":"그래서 오후에는 일하러 가야 했다."},{"hint":"While I was working · come across · wildlife","ko":"서점에서 일하는 동안 나는 야생동물에 관한 책 한 권을 발견했다."},{"hint":"decide to buy (to-infinitive) · give it to sb as a present","ko":"나는 그 책을 사서 민호에게 선물하기로 했다."},{"hint":"While I was talking to my mum on the phone · mention","ko":"저녁에 엄마와 통화하면서 민호 이야기를 했다."},{"hint":"told me to bring ... home for dinner · before he leaves","ko":"엄마는 민호가 떠나기 전에 집에 한번 데려와서 밥을 먹이라고 하셨다."},{"hint":"Although it was ... · thanks to · warm inside","ko":"추운 하루였지만, 친구 덕분에 마음만은 따뜻한 토요일이었다."}],"writingTitle":"추운 토요일과 동물들의 다리"}
+{
+ "date": "2026-12-05",
+ "listening": {
+  "questions": [
+   {
+    "a": 2,
+    "opts": [
+     "Thirty years",
+     "Five years",
+     "Twenty-three years"
+    ],
+    "q": "How long is Yoon Suk Yeol's new sentence for the drone case?",
+    "why_ko": "고등법원이 형량을 30년에서 23년(twenty-three years)으로 줄였어요."
+   },
+   {
+    "a": 0,
+    "opts": [
+     "At least half of the state parliaments must support it",
+     "The country must hold a new election",
+     "The Supreme Court must approve it"
+    ],
+    "q": "What must happen before India's change becomes law?",
+    "why_ko": "인도 주 의회의 절반 이상이 지지해야(the support of at least half of India's state parliaments) 한다고 했어요."
+   },
+   {
+    "a": 1,
+    "opts": [
+     "Six months",
+     "Nine months",
+     "Two years"
+    ],
+    "q": "How long will compulsory military service in Austria become?",
+    "why_ko": "6개월에서 9개월(nine months)로 늘린다고 했어요."
+   }
+  ],
+  "script": [
+   "Hello, here is today's news.",
+   "In South Korea, a court has reduced the prison sentence of former president Yoon Suk Yeol.",
+   "He was found guilty of sending drones into North Korea before he declared martial law in twenty twenty-four.",
+   "On Friday, the Seoul High Court cut his sentence from thirty years to twenty-three years.",
+   "The judges said there was not enough evidence that the drone flights had harmed the country's military interests.",
+   "Mr Yoon's lawyers say they will appeal to the Supreme Court.",
+   "A day earlier, the Supreme Court upheld a five-year prison sentence for his wife, Kim Keon Hee, for accepting luxury gifts in exchange for favours.",
+   "In India, parliament has voted to make the lower house much bigger.",
+   "On Thursday, the upper house passed the bill, so the maximum number of seats could rise from five hundred and fifty to eight hundred and fifty.",
+   "The change still needs the support of at least half of India's state parliaments.",
+   "Opposition parties say the government wants to use the change to redraw voting boundaries.",
+   "In Europe, Austria is going to extend compulsory military service for young men from six to nine months.",
+   "The government now has the two-thirds majority it needs, and a vote in parliament is planned for next week.",
+   "If the plan passes, the new rules will start in early twenty twenty-seven.",
+   "That's the news for today."
+  ],
+  "sources": [
+   {
+    "name": "France 24, 4 Dec 2026",
+    "url": "https://www.france24.com/en/live-news/20261204-south-korea-cuts-ex-president-s-jail-term-for-drone-flights-to-north-1"
+   },
+   {
+    "name": "The Tribune, 3 Dec 2026",
+    "url": "https://www.tribuneindia.com/constitution-amendment/special-parliament-session-live-rajya-sabha-proceedings-begin-house-set-to-vote-on-delimitation-bill-today"
+   },
+   {
+    "name": "LiveLaw, 3 Dec 2026",
+    "url": "https://www.livelaw.in/top-stories/constitution-132nd-amendment-bill-on-delimitation-crosses-rajya-sabha-by-177-65-561083"
+   },
+   {
+    "name": "AP via CTV News, 1 Dec 2026",
+    "url": "https://www.ctvnews.ca/world/article/indias-lower-house-passes-landmark-legislation-to-expand-parliament/"
+   },
+   {
+    "name": "Defense News, 4 Dec 2026",
+    "url": "https://www.defensenews.com/global/europe/2026/12/04/austria-to-extend-compulsory-military-service-to-9-months/"
+   },
+   {
+    "name": "Reuters via Yahoo News, 4 Dec 2026",
+    "url": "https://www.yahoo.com/news/politics/articles/austria-extend-compulsory-military-nine-133802889.html"
+   }
+  ],
+  "title": "Court cuts Yoon's sentence · India votes to enlarge parliament · Austria extends military service",
+  "vocab": [
+   {
+    "en": "reduce (v)",
+    "ex": "The shop reduced the price of winter coats by half.",
+    "form": "reduced",
+    "ko": "줄이다, 감소시키다"
+   },
+   {
+    "en": "prison sentence (n)",
+    "ex": "The thief was given a two-year prison sentence.",
+    "form": "prison sentence",
+    "ko": "징역형"
+   },
+   {
+    "en": "be found guilty of sth",
+    "ex": "The driver was found guilty of dangerous driving.",
+    "form": "found guilty of",
+    "ko": "~에 대해 유죄 판결을 받다"
+   },
+   {
+    "en": "declare (v)",
+    "ex": "The government declared a national holiday after the win.",
+    "form": "declared",
+    "ko": "선언하다, 선포하다"
+   },
+   {
+    "en": "evidence (n)",
+    "ex": "There is no evidence that the medicine works.",
+    "form": "evidence",
+    "ko": "증거"
+   },
+   {
+    "en": "appeal (v)",
+    "ex": "She plans to appeal against the court's decision.",
+    "form": "appeal",
+    "ko": "항소하다, 상고하다"
+   },
+   {
+    "en": "uphold (v)",
+    "ex": "The higher court upheld the original ruling.",
+    "form": "upheld",
+    "ko": "(판결을) 유지하다, 확정하다"
+   },
+   {
+    "en": "in exchange for sth",
+    "ex": "I helped my brother with his homework in exchange for a pizza.",
+    "form": "in exchange for",
+    "ko": "~의 대가로, ~와 교환하여"
+   },
+   {
+    "en": "pass a bill",
+    "ex": "Lawmakers passed the bill after a long debate.",
+    "form": "passed the bill",
+    "ko": "법안을 통과시키다"
+   },
+   {
+    "en": "redraw (v)",
+    "ex": "The city wants to redraw the map of its bus routes.",
+    "form": "redraw",
+    "ko": "(경계 등을) 다시 정하다, 다시 그리다"
+   },
+   {
+    "en": "compulsory (adj)",
+    "ex": "English is a compulsory subject at our school.",
+    "form": "compulsory",
+    "ko": "의무적인, 강제적인"
+   },
+   {
+    "en": "extend (v)",
+    "ex": "The library will extend its opening hours during exams.",
+    "form": "extend",
+    "ko": "연장하다, 늘리다"
+   }
+  ]
+ },
+ "reading": {
+  "lead": "Near Los Angeles, a huge bridge covered in plants now crosses a busy freeway. It was built for mountain lions, not for people.",
+  "paras": [
+   "Drivers on one of the busiest roads in the United States can now look up and see something unusual: a bridge covered in plants that was built only for animals. The Wallis Annenberg Wildlife Crossing goes over the 101 Freeway near Agoura Hills, in Los Angeles County. It officially opened with a ribbon-cutting ceremony on 2 December, and it has been described as the largest crossing of its kind in the world.",
+   "The main reason for the project is the local population of mountain lions, also known as cougars. The eight-lane freeway, which carries between 300,000 and 400,000 cars a day, cuts their habitat into separate pieces. Lions living south of the road struggle to find partners outside their own family, and this has reduced their genetic diversity, meaning the mix of different genes in a group. Researchers have warned that the lions in the Santa Monica Mountains could die out within 50 years.",
+   "The bridge is covered with soil and thousands of native plants, so it looks like the hills on either side. Builders even reused some of the soil that was dug up when the freeway was first built. Fences stretch about a mile in each direction to guide animals towards the crossing. People, however, are not allowed to use it.",
+   "Construction took more than four years and cost $114 million, which was much higher than the earlier estimate of $88 million. About $37 million came from private donors, including $26 million from Wallis Annenberg and her foundation. The rest was paid for with public money from bond measures that voters had approved.",
+   "Some animals did not wait for the official opening. Cameras set up by the National Park Service have already recorded coyotes, a bobcat, deer and a mountain lion near or on the bridge. Scientists will keep watching the cameras to learn how often wildlife uses the new route."
+  ],
+  "questions": [
+   {
+    "a": 0,
+    "opts": [
+     "To help mountain lions find partners from other areas",
+     "To give hikers a new path over the road",
+     "To reduce the number of cars on the freeway"
+    ],
+    "q": "Why was the wildlife crossing built?",
+    "why_ko": "고속도로 때문에 산사자들이 가족 밖에서 짝을 찾기 어려워 유전적 다양성이 줄었기 때문이에요."
+   },
+   {
+    "a": 1,
+    "opts": [
+     "Only drivers",
+     "Animals, but not people",
+     "Only park scientists"
+    ],
+    "q": "Who is allowed to use the bridge?",
+    "why_ko": "사람은 이용할 수 없다(People are not allowed to use it)고 했어요."
+   },
+   {
+    "a": 2,
+    "opts": [
+     "$88 million",
+     "$37 million",
+     "$114 million"
+    ],
+    "q": "How much did the project cost in the end?",
+    "why_ko": "처음 예상은 8,800만 달러였지만 실제로는 1억 1,400만 달러가 들었어요."
+   }
+  ],
+  "sources": [
+   {
+    "name": "ABC News, 3 Dec 2026",
+    "url": "https://abcnews.com/US/worlds-largest-wildlife-crossing-los-angeles-county/story?id=138633776"
+   },
+   {
+    "name": "CBS News Los Angeles, 2 Dec 2026",
+    "url": "https://www.cbsnews.com/losangeles/news/wallis-annenberg-wildlife-crossing-opens-ribbon-cutting-ceremony/"
+   },
+   {
+    "name": "FOX 11 Los Angeles, 2 Dec 2026",
+    "url": "https://www.foxla.com/news/wallis-annenberg-wildlife-crossing-officially-opens-101-freeway-agoura-hills"
+   }
+  ],
+  "title": "A Green Bridge Where Only Animals May Cross",
+  "vocab": [
+   {
+    "en": "ceremony (n)",
+    "ex": "My parents came to the graduation ceremony.",
+    "form": "ceremony",
+    "ko": "의식, 식"
+   },
+   {
+    "en": "habitat (n)",
+    "ex": "Many birds lose their habitat when forests are cut down.",
+    "form": "habitat",
+    "ko": "서식지"
+   },
+   {
+    "en": "struggle to do sth",
+    "ex": "New students often struggle to make friends in the first week.",
+    "form": "struggle to",
+    "ko": "~하는 데 어려움을 겪다"
+   },
+   {
+    "en": "diversity (n)",
+    "ex": "The city is famous for the diversity of its food.",
+    "form": "diversity",
+    "ko": "다양성"
+   },
+   {
+    "en": "die out (phr v)",
+    "ex": "Some local languages may die out in the next century.",
+    "form": "die out",
+    "ko": "멸종하다, 사라지다"
+   },
+   {
+    "en": "native (adj)",
+    "ex": "We planted native flowers in the school garden.",
+    "form": "native",
+    "ko": "토종의, 그 지역 고유의"
+   },
+   {
+    "en": "stretch (v)",
+    "ex": "The beaches stretch for miles along the coast.",
+    "form": "stretch",
+    "ko": "(길게) 뻗어 있다, 이어지다"
+   },
+   {
+    "en": "guide (v)",
+    "ex": "Signs guide visitors to the main entrance.",
+    "form": "guide",
+    "ko": "안내하다, 이끌다"
+   },
+   {
+    "en": "estimate (n)",
+    "ex": "The builder gave us an estimate for the new kitchen.",
+    "form": "estimate",
+    "ko": "추정(치), 견적"
+   },
+   {
+    "en": "donor (n)",
+    "ex": "The new library was paid for by local donors.",
+    "form": "donors",
+    "ko": "기부자, 후원자"
+   },
+   {
+    "en": "be allowed to do sth",
+    "ex": "Students are not allowed to use phones during the test.",
+    "form": "allowed to",
+    "ko": "~하는 것이 허용되다"
+   },
+   {
+    "en": "record (v)",
+    "ex": "My doorbell camera recorded a cat in the garden at night.",
+    "form": "recorded",
+    "ko": "기록하다, 녹화하다"
+   }
+  ]
+ },
+ "writing": [
+  {
+   "hint": "While I was drinking ... in my dorm room · listen to",
+   "ko": "토요일 아침, 나는 기숙사 방에서 따뜻한 차를 마시며 영어 뉴스를 들었다."
+  },
+  {
+   "hint": "The first story was that ... had been reduced · sentence",
+   "ko": "첫 번째 소식은 윤석열 전 대통령의 형량이 줄었다는 것이었다."
+  },
+  {
+   "hint": "plan to extend compulsory military service to nine months",
+   "ko": "그다음에는 오스트리아가 의무 군 복무 기간을 9개월로 늘릴 계획이라는 뉴스가 나왔다."
+  },
+  {
+   "hint": "When I heard ... · think of · relative clause: who will join the army",
+   "ko": "그 소식을 듣자 내년 봄에 입대하는 친구 민호가 떠올랐다."
+  },
+  {
+   "hint": "get a text from ... asking me to meet",
+   "ko": "점심 무렵 민호에게서 학교 앞 카페에서 만나자는 문자가 왔다."
+  },
+  {
+   "hint": "much colder than I expected · so · a thick padded jacket",
+   "ko": "밖은 생각보다 훨씬 추워서 나는 두꺼운 패딩을 입고 나갔다."
+  },
+  {
+   "hint": "When I arrived · was already sitting · by the window",
+   "ko": "카페에 도착했을 때 민호는 이미 창가 자리에 앉아 있었다."
+  },
+  {
+   "hint": "tell sb about · relative clause: the news (that) I had heard",
+   "ko": "나는 그에게 아침에 들은 오스트리아 뉴스에 대해 이야기해 주었다."
+  },
+  {
+   "hint": "reported speech · going to the army (gerund) · although · would be",
+   "ko": "민호는 군대에 가는 것이 조금 걱정되지만 좋은 경험이 될 거라고 말했다."
+  },
+  {
+   "hint": "show sb an article about · passive: a bridge that was built only for animals",
+   "ko": "그다음 나는 휴대폰으로 동물만을 위해 지어진 다리에 관한 기사를 보여 주었다."
+  },
+  {
+   "hint": "one of the busiest + plural noun · freeway",
+   "ko": "그 다리는 미국에서 가장 붐비는 고속도로 중 하나 위에 있다."
+  },
+  {
+   "hint": "be surprised that ... · struggle to find partners · because of",
+   "ko": "민호는 산사자들이 도로 때문에 짝을 찾기 어렵다는 사실에 놀랐다."
+  },
+  {
+   "hint": "second conditional: If there were ..., would be safer",
+   "ko": "그는 한국에 그런 다리가 더 많다면 동물들이 더 안전할 거라고 말했다."
+  },
+  {
+   "hint": "have been working part-time · for the past few months",
+   "ko": "사실 나는 지난 몇 달 동안 서점에서 아르바이트를 해 왔다."
+  },
+  {
+   "hint": "had to go to work",
+   "ko": "그래서 오후에는 일하러 가야 했다."
+  },
+  {
+   "hint": "While I was working · come across · wildlife",
+   "ko": "서점에서 일하는 동안 나는 야생동물에 관한 책 한 권을 발견했다."
+  },
+  {
+   "hint": "decide to buy (to-infinitive) · give it to sb as a present",
+   "ko": "나는 그 책을 사서 민호에게 선물하기로 했다."
+  },
+  {
+   "hint": "While I was talking to my mum on the phone · mention",
+   "ko": "저녁에 엄마와 통화하면서 민호 이야기를 했다."
+  },
+  {
+   "hint": "told me to bring ... home for dinner · before he leaves",
+   "ko": "엄마는 민호가 떠나기 전에 집에 한번 데려와서 밥을 먹이라고 하셨다."
+  },
+  {
+   "hint": "Although it was ... · thanks to · warm inside",
+   "ko": "추운 하루였지만, 친구 덕분에 마음만은 따뜻한 토요일이었다."
+  }
+ ],
+ "writingTitle": "추운 토요일과 동물들의 다리",
+ "c1": {
+  "listening": {
+   "title": "Appeals court trims Yoon's jail term · India backs sweeping parliamentary expansion · Austria to lengthen national service",
+   "script": [
+    "Good morning. Here is the news.",
+    "An appeals court in South Korea has reduced the prison term of the former president, Yoon Suk Yeol.",
+    "He had been convicted of dispatching drones into North Korea in the run-up to his declaration of martial law in twenty twenty-four.",
+    "On Friday, the Seoul High Court trimmed his sentence from thirty years to twenty-three.",
+    "The judges ruled that there was insufficient evidence to show that the drone flights had damaged the country's military interests.",
+    "Mr Yoon's legal team has signalled its intention to take the case to the Supreme Court.",
+    "Only a day earlier, that same court had upheld a five-year sentence for his wife, Kim Keon Hee, who was found to have accepted luxury gifts in return for favours.",
+    "In India, lawmakers have backed a sweeping expansion of the lower house of parliament.",
+    "With the upper house approving the bill on Thursday, the maximum number of seats could rise from five hundred and fifty to eight hundred and fifty.",
+    "The amendment must still be ratified by at least half of India's state legislatures before it can take effect.",
+    "Opposition parties, however, argue that the government intends to use the change to redraw electoral boundaries.",
+    "Austria, meanwhile, is set to lengthen compulsory military service for young men from six months to nine.",
+    "Having secured the two-thirds majority it needs, the government plans to put the measure to a parliamentary vote next week.",
+    "Should it pass, the new rules will come into effect in early twenty twenty-seven.",
+    "That's the news for today."
+   ],
+   "sources": [
+    {
+     "name": "France 24, 4 Dec 2026",
+     "url": "https://www.france24.com/en/live-news/20261204-south-korea-cuts-ex-president-s-jail-term-for-drone-flights-to-north-1"
+    },
+    {
+     "name": "The Tribune, 3 Dec 2026",
+     "url": "https://www.tribuneindia.com/constitution-amendment/special-parliament-session-live-rajya-sabha-proceedings-begin-house-set-to-vote-on-delimitation-bill-today"
+    },
+    {
+     "name": "LiveLaw, 3 Dec 2026",
+     "url": "https://www.livelaw.in/top-stories/constitution-132nd-amendment-bill-on-delimitation-crosses-rajya-sabha-by-177-65-561083"
+    },
+    {
+     "name": "AP via CTV News, 1 Dec 2026",
+     "url": "https://www.ctvnews.ca/world/article/indias-lower-house-passes-landmark-legislation-to-expand-parliament/"
+    },
+    {
+     "name": "Defense News, 4 Dec 2026",
+     "url": "https://www.defensenews.com/global/europe/2026/12/04/austria-to-extend-compulsory-military-service-to-9-months/"
+    },
+    {
+     "name": "Reuters via Yahoo News, 4 Dec 2026",
+     "url": "https://www.yahoo.com/news/politics/articles/austria-extend-compulsory-military-nine-133802889.html"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "convict sb of sth",
+     "form": "convicted",
+     "ko": "~에 대해 유죄 판결을 내리다",
+     "ex": "She was convicted of fraud last year."
+    },
+    {
+     "en": "dispatch (v)",
+     "form": "dispatching",
+     "ko": "보내다, 파견하다",
+     "ex": "The city is dispatching extra buses for the festival."
+    },
+    {
+     "en": "in the run-up to sth",
+     "form": "in the run-up to",
+     "ko": "~을 앞둔 시기에",
+     "ex": "Prices often rise in the run-up to Christmas."
+    },
+    {
+     "en": "trim (v)",
+     "form": "trimmed",
+     "ko": "(조금) 줄이다, 깎다",
+     "ex": "The company trimmed its budget by ten per cent."
+    },
+    {
+     "en": "insufficient (adj)",
+     "form": "insufficient",
+     "ko": "불충분한",
+     "ex": "The case was dropped because of insufficient evidence."
+    },
+    {
+     "en": "signal one's intention to do sth",
+     "form": "signalled its intention",
+     "ko": "~할 의사를 내비치다",
+     "ex": "The bank has signalled its intention to cut jobs."
+    },
+    {
+     "en": "sweeping (adj)",
+     "form": "sweeping",
+     "ko": "전면적인, 광범위한",
+     "ex": "The new leader promised sweeping reforms."
+    },
+    {
+     "en": "ratify (v)",
+     "form": "ratified",
+     "ko": "(조약·개정안을) 비준하다",
+     "ex": "The treaty was ratified by all member states."
+    },
+    {
+     "en": "legislature (n)",
+     "form": "legislatures",
+     "ko": "입법부, 의회",
+     "ex": "Several state legislatures have rejected the plan."
+    },
+    {
+     "en": "take effect",
+     "form": "take effect",
+     "ko": "효력이 발생하다, 시행되다",
+     "ex": "The new speed limits take effect on Monday."
+    },
+    {
+     "en": "lengthen (v)",
+     "form": "lengthen",
+     "ko": "늘리다, 길게 하다",
+     "ex": "The school plans to lengthen the lunch break."
+    },
+    {
+     "en": "secure (v)",
+     "form": "secured",
+     "ko": "(노력해서) 확보하다",
+     "ex": "The team secured a place in the final."
+    }
+   ],
+   "questions": [
+    {
+     "q": "On what grounds did the court reduce Mr Yoon's sentence?",
+     "opts": [
+      "He had expressed regret in court",
+      "Part of the case against him was not sufficiently proven",
+      "His wife's case had been dismissed"
+     ],
+     "a": 1,
+     "why_ko": "드론 비행이 군사적 이익을 해쳤다는 증거가 불충분하다(insufficient evidence)고 판단했어요."
+    },
+    {
+     "q": "What does the bulletin suggest about India's reform?",
+     "opts": [
+      "It still faces a further hurdle before it can become law",
+      "It has already taken effect",
+      "It will reduce the number of seats"
+     ],
+     "a": 0,
+     "why_ko": "주 의회 절반 이상의 비준(ratified)이 아직 필요해요."
+    },
+    {
+     "q": "What does the phrase 'Should it pass' imply about Austria's plan?",
+     "opts": [
+      "It has already been approved",
+      "It has been rejected",
+      "Its approval is likely but not yet certain"
+     ],
+     "a": 2,
+     "why_ko": "필요한 다수는 확보했지만 아직 표결 전이라 확정된 것은 아니에요."
+    }
+   ]
+  },
+  "reading": {
+   "title": "A Lifeline Over the Freeway for Los Angeles's Mountain Lions",
+   "lead": "After more than four years of construction, a vast planted bridge has opened above one of America's busiest roads, offering the region's cougars a way out of genetic isolation.",
+   "paras": [
+    "Motorists on one of the busiest highways in the United States now pass beneath an unexpected sight: a broad bridge carpeted in vegetation, intended not for people but for wildlife. The Wallis Annenberg Wildlife Crossing, which spans the 101 Freeway near Agoura Hills in Los Angeles County, was formally opened at a ribbon-cutting ceremony on 2 December and has been billed as the largest structure of its kind in the world.",
+    "The project owes its existence above all to the area's mountain lions, also known as cougars. Carrying between 300,000 and 400,000 vehicles a day across eight lanes, the freeway has carved their habitat into separate fragments. Lions confined to the land south of the road have struggled to find mates from outside their own family, and this has eroded their genetic diversity, the variety of genes within a population. Researchers have warned that, left unchecked, the problem could see the lions of the Santa Monica Mountains die out within 50 years.",
+    "The crossing has therefore been designed to blend seamlessly into the surrounding landscape. Its deck is covered in soil and planted with thousands of native plants, so that it resembles the hills on either side, and some of the earth was salvaged from the digging carried out when the freeway was first built. Fencing that extends roughly a mile in each direction funnels wildlife towards the bridge, which remains strictly off-limits to humans. In effect, the idea is that animals should be able to cross without ever sensing that a busy road lies beneath them.",
+    "Such ambition has not come cheap. Construction took more than four years, and the final bill came to $114 million, well above an earlier estimate of $88 million. Private donors contributed around $37 million, $26 million of it from Wallis Annenberg and her foundation, while the remainder was met from public funds raised through bond measures that voters had approved. That blend of private generosity and public money points to how broad the backing for the scheme has been.",
+    "There are already signs that the investment may pay off. Even before the official opening, cameras installed by the National Park Service had captured coyotes, a bobcat, deer and a mountain lion on or near the structure. Scientists will continue to study the footage to gauge how often animals make use of the new route, and whether the bridge can deliver on its promise of reconnecting a divided landscape."
+   ],
+   "sources": [
+    {
+     "name": "ABC News, 3 Dec 2026",
+     "url": "https://abcnews.com/US/worlds-largest-wildlife-crossing-los-angeles-county/story?id=138633776"
+    },
+    {
+     "name": "CBS News Los Angeles, 2 Dec 2026",
+     "url": "https://www.cbsnews.com/losangeles/news/wallis-annenberg-wildlife-crossing-opens-ribbon-cutting-ceremony/"
+    },
+    {
+     "name": "FOX 11 Los Angeles, 2 Dec 2026",
+     "url": "https://www.foxla.com/news/wallis-annenberg-wildlife-crossing-officially-opens-101-freeway-agoura-hills"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "carpeted (adj)",
+     "form": "carpeted",
+     "ko": "(~로) 뒤덮인",
+     "ex": "The forest floor was carpeted with leaves."
+    },
+    {
+     "en": "span (v)",
+     "form": "spans",
+     "ko": "(다리가) ~에 걸쳐 있다",
+     "ex": "An old stone bridge spans the river."
+    },
+    {
+     "en": "be billed as sth",
+     "form": "billed as",
+     "ko": "~로 홍보되다, 알려지다",
+     "ex": "The concert was billed as the event of the year."
+    },
+    {
+     "en": "carve sth into sth",
+     "form": "carved",
+     "ko": "~을 (여러 조각으로) 나누다",
+     "ex": "After the war, the region was carved into three states."
+    },
+    {
+     "en": "be confined to sth",
+     "form": "confined to",
+     "ko": "~에 갇혀 있다, 국한되다",
+     "ex": "The disease is confined to older trees."
+    },
+    {
+     "en": "erode (v)",
+     "form": "eroded",
+     "ko": "서서히 약화시키다, 침식하다",
+     "ex": "Years of scandal have eroded public trust."
+    },
+    {
+     "en": "left unchecked",
+     "form": "left unchecked",
+     "ko": "방치된다면, 억제되지 않으면",
+     "ex": "If left unchecked, the weeds will take over the garden."
+    },
+    {
+     "en": "seamlessly (adv)",
+     "form": "seamlessly",
+     "ko": "매끄럽게, 이음새 없이",
+     "ex": "The new software works seamlessly with older phones."
+    },
+    {
+     "en": "salvage (v)",
+     "form": "salvaged",
+     "ko": "(버려질 것을) 건져 내다, 재활용하다",
+     "ex": "Some furniture was salvaged from the fire."
+    },
+    {
+     "en": "funnel (v)",
+     "form": "funnels",
+     "ko": "(한 방향으로) 모으다, 유도하다",
+     "ex": "The narrow street funnels traffic towards the square."
+    },
+    {
+     "en": "off-limits (adj)",
+     "form": "off-limits",
+     "ko": "출입 금지의",
+     "ex": "The staff kitchen is off-limits to customers."
+    },
+    {
+     "en": "gauge (v)",
+     "form": "gauge",
+     "ko": "판단하다, 가늠하다",
+     "ex": "It's hard to gauge how many people will come."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why does the writer mention the lions' difficulty in finding mates outside their family?",
+     "opts": [
+      "To show that lions are unusually sociable",
+      "To criticise local researchers",
+      "To explain the genetic threat the bridge is meant to address"
+     ],
+     "a": 2,
+     "why_ko": "유전적 다양성 감소라는, 다리가 해결하려는 위협을 설명하기 위해서예요."
+    },
+    {
+     "q": "What does the sentence 'Such ambition has not come cheap' introduce?",
+     "opts": [
+      "The ecological benefits of the bridge",
+      "The cost of the project and how it was paid for",
+      "The animals already seen on the bridge"
+     ],
+     "a": 1,
+     "why_ko": "다음 내용이 총비용과 재원 마련에 관한 것이에요."
+    },
+    {
+     "q": "How does the writer view the bridge's early results?",
+     "opts": [
+      "Cautiously encouraging",
+      "Clearly disappointing",
+      "Not worth reporting"
+     ],
+     "a": 0,
+     "why_ko": "투자가 성과를 낼 조짐(signs that the investment may pay off)이 있다고 신중하게 긍정해요."
+    }
+   ]
+  },
+  "writingTitle": "아버지의 차 안에서 나눈 금요일 밤의 대화",
+  "writing": [
+   {
+    "ko": "금요일 밤, 과외를 마치고 나오는데 아버지가 차로 데리러 와 계셨다.",
+    "hint": "As I was leaving my tutoring job · had come to pick me up"
+   },
+   {
+    "ko": "라디오에서는 윤석열 전 대통령의 형량이 23년으로 줄었다는 뉴스가 흘러나왔다.",
+    "hint": "inversion: Coming from the radio was the news that ..."
+   },
+   {
+    "ko": "법학을 전공하는 나로서는, 증거가 부족하다는 판단이 어떻게 내려졌는지가 더 궁금했다.",
+    "hint": "As a law student · cleft: What intrigued me more was how ..."
+   },
+   {
+    "ko": "아버지는 판결 하나하나에 너무 흥분할 필요는 없다고 담담하게 말씀하셨다.",
+    "hint": "There's no need to get worked up about ..."
+   },
+   {
+    "ko": "고속도로에 들어서자마자, 우리는 끝없이 늘어선 차들 사이에 갇히고 말았다.",
+    "hint": "No sooner had we joined ... than we found ourselves stuck in"
+   },
+   {
+    "ko": "바로 그때 나는 로스앤젤레스의 고속도로 위에 동물만 건널 수 있는 다리가 생겼다는 기사가 떠올랐다.",
+    "hint": "cleft: It was then that I remembered ... · a bridge that only animals can cross"
+   },
+   {
+    "ko": "도로 때문에 서식지가 끊긴 산사자들이 가족 밖에서 짝을 찾지 못하고 있다는 내용이었다.",
+    "hint": "participle: cut off by the road · be unable to find mates outside"
+   },
+   {
+    "ko": "아버지는 우리나라 도로에도 그런 다리가 진작 있었더라면 로드킬이 훨씬 적었을 거라고 하셨다.",
+    "hint": "third conditional: If there had been ..., there would have been far fewer ..."
+   },
+   {
+    "ko": "그 다리를 짓는 데 1억 달러가 넘게 들었다고 하자, 아버지는 놀라서 휘파람을 부셨다.",
+    "hint": "When I told him that ... had cost over · let out a whistle"
+   },
+   {
+    "ko": "하지만 동물들이 사라진 뒤에 치를 대가에 비하면 결코 비싼 것이 아니라는 데 우리 둘 다 동의했다.",
+    "hint": "by no means expensive · compared with the price we would pay if ..."
+   },
+   {
+    "ko": "휴게소에 들러 우동을 먹으며, 아버지는 젊은 시절 군 복무 이야기를 꺼내셨다.",
+    "hint": "participle: Stopping at a service area · bring up"
+   },
+   {
+    "ko": "오스트리아가 복무 기간을 9개월로 늘린다는 소식에, 아버지는 자신은 그보다 세 배는 더 오래 복무했다며 웃으셨다.",
+    "hint": "On hearing that ... · three times as long as"
+   },
+   {
+    "ko": "군 생활은 힘들었지만, 그때 사귄 친구들이 지금도 가장 소중한 사람들이라고 하셨다.",
+    "hint": "concessive inversion: Hard as it had been, ..."
+   },
+   {
+    "ko": "문득, 아버지와 이렇게 오래 이야기를 나눈 게 언제였는지 기억나지 않았다.",
+    "hint": "It suddenly struck me that I couldn't remember when ... last"
+   },
+   {
+    "ko": "대학에 들어간 뒤로 나는 늘 바쁘다는 핑계로 집에 잘 가지 않았다.",
+    "hint": "Ever since starting university · using ... as an excuse"
+   },
+   {
+    "ko": "시험 기간에도 주말에는 집에 와서 밥이라도 같이 먹었더라면 좋았을 텐데.",
+    "hint": "If only I had ... / I wish I had ..."
+   },
+   {
+    "ko": "집에 도착하니, 어머니가 따뜻한 보리차를 끓여 놓고 기다리고 계셨다.",
+    "hint": "On arriving home · had made ... and was waiting"
+   },
+   {
+    "ko": "어머니는 둘이서 무슨 이야기를 그렇게 오래 했느냐고 웃으며 물으셨다.",
+    "hint": "ask, laughing, what we had been talking about for so long"
+   },
+   {
+    "ko": "나는 산사자부터 군대 이야기까지, 그날 나눈 대화를 하나하나 들려드렸다.",
+    "hint": "From ... to ..., I recounted ..."
+   },
+   {
+    "ko": "그날 밤 나는, 가족 사이에도 이어 주는 다리가 있어야 멀어지지 않는다는 생각을 하며 잠이 들었다.",
+    "hint": "participle: I drifted off, thinking that families, too, need bridges if they are not to ..."
+   }
+  ]
+ }
+}

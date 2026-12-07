@@ -19,29 +19,128 @@
    "That's the news for today."
   ],
   "sources": [
-   {"name": "AP, 1 Dec 2026", "url": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95"},
-   {"name": "AP, 1 Dec 2026", "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b"},
-   {"name": "Reuters, 2 Dec 2026", "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/"},
-   {"name": "AFP, 2 Dec 2026", "url": "https://www.afp.com/en/kenya-becomes-oil-producing-nation-turkana-launch"}
+   {
+    "name": "AP, 1 Dec 2026",
+    "url": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95"
+   },
+   {
+    "name": "AP, 1 Dec 2026",
+    "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b"
+   },
+   {
+    "name": "Reuters, 2 Dec 2026",
+    "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/"
+   },
+   {
+    "name": "AFP, 2 Dec 2026",
+    "url": "https://www.afp.com/en/kenya-becomes-oil-producing-nation-turkana-launch"
+   }
   ],
   "vocab": [
-   {"en": "state visit (n)", "form": "state visit", "ko": "국빈 방문", "ex": "The French president will make a state visit to Korea next spring."},
-   {"en": "armoured (adj)", "form": "armoured", "ko": "장갑을 두른, 방탄의", "ex": "The money was moved in an armoured van."},
-   {"en": "focus on sth", "form": "focus on", "ko": "~에 초점을 맞추다", "ex": "This week, our class will focus on listening skills."},
-   {"en": "trade ties (n)", "form": "trade ties", "ko": "무역 관계", "ex": "The two countries want to build stronger trade ties."},
-   {"en": "border crossing (n)", "form": "border crossings", "ko": "국경 검문소, 국경 통과 지점", "ex": "There were long queues at the border crossings this morning."},
-   {"en": "sabotage (v/n)", "form": "sabotage", "ko": "(고의로) 파괴하다, 방해 공작", "ex": "Police believe someone tried to sabotage the power station."},
-   {"en": "be behind sth", "form": "was behind", "ko": "~의 배후에 있다", "ex": "Nobody knows who was behind the attack."},
-   {"en": "cap (n)", "form": "cap", "ko": "상한(선)", "ex": "The city put a cap on the number of new taxis."},
-   {"en": "approve (v)", "form": "approved", "ko": "승인하다", "ex": "The school approved our plan for a book club."},
-   {"en": "expire (v)", "form": "expire", "ko": "(기한이) 만료되다", "ex": "My passport will expire next month, so I need a new one."},
-   {"en": "launch (v)", "form": "launched", "ko": "시작하다, 출시하다", "ex": "The company launched a new app last week."},
-   {"en": "commercial (adj)", "form": "commercial", "ko": "상업적인", "ex": "The film was a big commercial success."}
+   {
+    "en": "state visit (n)",
+    "form": "state visit",
+    "ko": "국빈 방문",
+    "ex": "The French president will make a state visit to Korea next spring."
+   },
+   {
+    "en": "armoured (adj)",
+    "form": "armoured",
+    "ko": "장갑을 두른, 방탄의",
+    "ex": "The money was moved in an armoured van."
+   },
+   {
+    "en": "focus on sth",
+    "form": "focus on",
+    "ko": "~에 초점을 맞추다",
+    "ex": "This week, our class will focus on listening skills."
+   },
+   {
+    "en": "trade ties (n)",
+    "form": "trade ties",
+    "ko": "무역 관계",
+    "ex": "The two countries want to build stronger trade ties."
+   },
+   {
+    "en": "border crossing (n)",
+    "form": "border crossings",
+    "ko": "국경 검문소, 국경 통과 지점",
+    "ex": "There were long queues at the border crossings this morning."
+   },
+   {
+    "en": "sabotage (v/n)",
+    "form": "sabotage",
+    "ko": "(고의로) 파괴하다, 방해 공작",
+    "ex": "Police believe someone tried to sabotage the power station."
+   },
+   {
+    "en": "be behind sth",
+    "form": "was behind",
+    "ko": "~의 배후에 있다",
+    "ex": "Nobody knows who was behind the attack."
+   },
+   {
+    "en": "cap (n)",
+    "form": "cap",
+    "ko": "상한(선)",
+    "ex": "The city put a cap on the number of new taxis."
+   },
+   {
+    "en": "approve (v)",
+    "form": "approved",
+    "ko": "승인하다",
+    "ex": "The school approved our plan for a book club."
+   },
+   {
+    "en": "expire (v)",
+    "form": "expire",
+    "ko": "(기한이) 만료되다",
+    "ex": "My passport will expire next month, so I need a new one."
+   },
+   {
+    "en": "launch (v)",
+    "form": "launched",
+    "ko": "시작하다, 출시하다",
+    "ex": "The company launched a new app last week."
+   },
+   {
+    "en": "commercial (adj)",
+    "form": "commercial",
+    "ko": "상업적인",
+    "ex": "The film was a big commercial success."
+   }
   ],
   "questions": [
-   {"q": "How did Kim Jong Un travel to Beijing?", "opts": ["By plane", "By armoured train", "By ship"], "a": 1, "why_ko": "대본에서 장갑 열차(armoured train)를 타고 베이징에 갔다고 했어요."},
-   {"q": "Why did Estonia close its border crossings with Russia?", "opts": ["Because of an attempted sabotage", "Because of heavy snow", "Because of a new trade deal"], "a": 0, "why_ko": "에스토니아 방산 기업을 노린 방해 공작(sabotage) 시도 뒤에 국경을 닫았어요."},
-   {"q": "How long will Germany's fuel price cap last?", "opts": ["One year", "Six weeks", "Three months"], "a": 2, "why_ko": "1월 1일부터 석 달(three months) 동안 시행돼요."}
+   {
+    "q": "How did Kim Jong Un travel to Beijing?",
+    "opts": [
+     "By plane",
+     "By armoured train",
+     "By ship"
+    ],
+    "a": 1,
+    "why_ko": "대본에서 장갑 열차(armoured train)를 타고 베이징에 갔다고 했어요."
+   },
+   {
+    "q": "Why did Estonia close its border crossings with Russia?",
+    "opts": [
+     "Because of an attempted sabotage",
+     "Because of heavy snow",
+     "Because of a new trade deal"
+    ],
+    "a": 0,
+    "why_ko": "에스토니아 방산 기업을 노린 방해 공작(sabotage) 시도 뒤에 국경을 닫았어요."
+   },
+   {
+    "q": "How long will Germany's fuel price cap last?",
+    "opts": [
+     "One year",
+     "Six weeks",
+     "Three months"
+    ],
+    "a": 2,
+    "why_ko": "1월 1일부터 석 달(three months) 동안 시행돼요."
+   }
   ]
  },
  "reading": {
@@ -55,51 +154,567 @@
    "The case is a reminder that ancient sites can be fragile, and that a few minutes of filming can have serious consequences."
   ],
   "sources": [
-   {"name": "AP, 2 Dec 2026", "url": "https://apnews.com/article/french-runners-chile-tarapaca-atacama-desert-geoglyph-shinzo-paris-15b5b2e3d115ef50d48cfe65ac2fd4f4"},
-   {"name": "Reuters via US News, 2 Dec 2026", "url": "https://www.usnews.com/news/world/articles/2026-12-02/chile-fines-french-runners-over-damage-to-ancient-hillside-site"},
-   {"name": "ABC News (Australia), 3 Dec 2026", "url": "https://www.abc.net.au/news/2026-12-03/french-athletes-fined-for-damaging-ancient-chilean-site/107455608"}
+   {
+    "name": "AP, 2 Dec 2026",
+    "url": "https://apnews.com/article/french-runners-chile-tarapaca-atacama-desert-geoglyph-shinzo-paris-15b5b2e3d115ef50d48cfe65ac2fd4f4"
+   },
+   {
+    "name": "Reuters via US News, 2 Dec 2026",
+    "url": "https://www.usnews.com/news/world/articles/2026-12-02/chile-fines-french-runners-over-damage-to-ancient-hillside-site"
+   },
+   {
+    "name": "ABC News (Australia), 3 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-03/french-athletes-fined-for-damaging-ancient-chilean-site/107455608"
+   }
   ],
   "vocab": [
-   {"en": "fine (n)", "form": "fine", "ko": "벌금", "ex": "He had to pay a fine for parking in the wrong place."},
-   {"en": "protected (adj)", "form": "protected", "ko": "보호되는, 보호 구역의", "ex": "You can't build houses in a protected forest."},
-   {"en": "be banned from doing sth", "form": "banned from", "ko": "~하는 것이 금지되다", "ex": "The player was banned from playing for two games."},
-   {"en": "hillside (n)", "form": "hillside", "ko": "산비탈, 언덕 경사면", "ex": "Their house stands on a quiet hillside."},
-   {"en": "prosecutor (n)", "form": "Prosecutors", "ko": "검사, 검찰", "ex": "Prosecutors asked the judge for a longer sentence."},
-   {"en": "ignore (v)", "form": "ignored", "ko": "무시하다", "ex": "She ignored my message all day."},
-   {"en": "footage (n)", "form": "footage", "ko": "(촬영된) 영상", "ex": "The news showed footage of the storm."},
-   {"en": "apologise (v)", "form": "apologised", "ko": "사과하다", "ex": "He apologised for being late."},
-   {"en": "insist (v)", "form": "insisted", "ko": "주장하다, 고집하다", "ex": "My friend insisted that she had locked the door."},
-   {"en": "suspend (v)", "form": "suspended", "ko": "(일시) 중지하다, 유예하다", "ex": "The trains were suspended because of the snow."},
-   {"en": "fragile (adj)", "form": "fragile", "ko": "깨지기 쉬운, 연약한", "ex": "Be careful with that box because the glasses inside are fragile."},
-   {"en": "consequence (n)", "form": "consequences", "ko": "결과, (나쁜) 영향", "ex": "Every decision has consequences."}
+   {
+    "en": "fine (n)",
+    "form": "fine",
+    "ko": "벌금",
+    "ex": "He had to pay a fine for parking in the wrong place."
+   },
+   {
+    "en": "protected (adj)",
+    "form": "protected",
+    "ko": "보호되는, 보호 구역의",
+    "ex": "You can't build houses in a protected forest."
+   },
+   {
+    "en": "be banned from doing sth",
+    "form": "banned from",
+    "ko": "~하는 것이 금지되다",
+    "ex": "The player was banned from playing for two games."
+   },
+   {
+    "en": "hillside (n)",
+    "form": "hillside",
+    "ko": "산비탈, 언덕 경사면",
+    "ex": "Their house stands on a quiet hillside."
+   },
+   {
+    "en": "prosecutor (n)",
+    "form": "Prosecutors",
+    "ko": "검사, 검찰",
+    "ex": "Prosecutors asked the judge for a longer sentence."
+   },
+   {
+    "en": "ignore (v)",
+    "form": "ignored",
+    "ko": "무시하다",
+    "ex": "She ignored my message all day."
+   },
+   {
+    "en": "footage (n)",
+    "form": "footage",
+    "ko": "(촬영된) 영상",
+    "ex": "The news showed footage of the storm."
+   },
+   {
+    "en": "apologise (v)",
+    "form": "apologised",
+    "ko": "사과하다",
+    "ex": "He apologised for being late."
+   },
+   {
+    "en": "insist (v)",
+    "form": "insisted",
+    "ko": "주장하다, 고집하다",
+    "ex": "My friend insisted that she had locked the door."
+   },
+   {
+    "en": "suspend (v)",
+    "form": "suspended",
+    "ko": "(일시) 중지하다, 유예하다",
+    "ex": "The trains were suspended because of the snow."
+   },
+   {
+    "en": "fragile (adj)",
+    "form": "fragile",
+    "ko": "깨지기 쉬운, 연약한",
+    "ex": "Be careful with that box because the glasses inside are fragile."
+   },
+   {
+    "en": "consequence (n)",
+    "form": "consequences",
+    "ko": "결과, (나쁜) 영향",
+    "ex": "Every decision has consequences."
+   }
   ],
   "questions": [
-   {"q": "What must the runners do under the court's conditions?", "opts": ["Spend three years in prison", "Pay a fine and stay away from Chile for three years", "Repair the geoglyph themselves"], "a": 1, "why_ko": "함께 약 5만 달러의 벌금을 내고, 3년 동안 칠레에 다시 올 수 없어요."},
-   {"q": "Why did the runners climb the hill?", "opts": ["To study the geoglyph", "To clean the site", "To film promotional footage for a brand"], "a": 2, "why_ko": "프랑스 스포츠웨어 브랜드의 홍보 영상(promotional footage)을 찍으려고 올라갔어요."},
-   {"q": "What did the runners say in court?", "opts": ["They had not touched the giant figure itself", "They did not want to pay the fine", "They had visited the site many times"], "a": 0, "why_ko": "거인 그림 자체는 건드리지 않았고, 구역 전체가 보호 구역인 줄 몰랐다고 했어요."}
+   {
+    "q": "What must the runners do under the court's conditions?",
+    "opts": [
+     "Spend three years in prison",
+     "Pay a fine and stay away from Chile for three years",
+     "Repair the geoglyph themselves"
+    ],
+    "a": 1,
+    "why_ko": "함께 약 5만 달러의 벌금을 내고, 3년 동안 칠레에 다시 올 수 없어요."
+   },
+   {
+    "q": "Why did the runners climb the hill?",
+    "opts": [
+     "To study the geoglyph",
+     "To clean the site",
+     "To film promotional footage for a brand"
+    ],
+    "a": 2,
+    "why_ko": "프랑스 스포츠웨어 브랜드의 홍보 영상(promotional footage)을 찍으려고 올라갔어요."
+   },
+   {
+    "q": "What did the runners say in court?",
+    "opts": [
+     "They had not touched the giant figure itself",
+     "They did not want to pay the fine",
+     "They had visited the site many times"
+    ],
+    "a": 0,
+    "why_ko": "거인 그림 자체는 건드리지 않았고, 구역 전체가 보호 구역인 줄 몰랐다고 했어요."
+   }
   ]
  },
  "writingTitle": "부산 당일치기 여행과 사막의 거인",
  "writing": [
-  {"ko": "오늘 아침 나는 룸메이트 지수와 함께 부산으로 당일치기 기차 여행을 떠났다.", "hint": "go on a day trip to ~ by train · roommate"},
-  {"ko": "기차 안에서 지수가 휴대폰으로 오늘 뉴스를 읽어 주었다.", "hint": "read ~ out to me · on her phone"},
-  {"ko": "김정은이 장갑 열차를 타고 베이징에 도착했다는 소식이었다.", "hint": "The news was that ... · armoured train"},
-  {"ko": "지수는 \"우리 기차가 그 기차보다 훨씬 더 편할 거야\"라고 농담했다.", "hint": "joke · much more comfortable than"},
-  {"ko": "그다음에 우리는 칠레 사막의 거대한 지상화에 관한 기사를 읽었다.", "hint": "an article about · a huge geoglyph in the Chilean desert"},
-  {"ko": "프랑스 달리기 선수 14명이 보호 구역에 들어갔다가 벌금을 내게 되었다고 했다.", "hint": "It said that ... · enter a protected area · have to pay a fine"},
-  {"ko": "나는 영상 촬영 때문에 그렇게 큰 문제가 생길 수 있다는 것에 놀랐다.", "hint": "be surprised that ... could cause such a big problem"},
-  {"ko": "지수는 여행할 때 표지판을 무시하면 안 된다고 말했다.", "hint": "said that we shouldn't ignore signs when ..."},
-  {"ko": "부산에 도착했을 때 날씨는 생각보다 따뜻했다.", "hint": "When we arrived ... · warmer than I had expected"},
-  {"ko": "우리는 먼저 바다가 내려다보이는 작은 카페에 갔다.", "hint": "relative clause: a small café that looks out over the sea"},
-  {"ko": "거기서 나는 처음으로 영어로 주문을 해 보았다.", "hint": "try ordering in English for the first time"},
-  {"ko": "직원은 외국인 손님이 많아서 메뉴가 영어로도 쓰여 있다고 말했다.", "hint": "passive: the menu is also written in English · because there are many foreign customers"},
-  {"ko": "오후에는 해변을 따라 한 시간 동안 걸었다.", "hint": "walk along the beach for an hour"},
-  {"ko": "걷는 동안 지수는 다음 달에 시험이 있어서 걱정된다고 말했다.", "hint": "While we were walking · be worried because she has an exam"},
-  {"ko": "나는 매일 조금씩 공부하면 괜찮을 거라고 그녀에게 말해 주었다.", "hint": "if she studied a little every day, she would be fine"},
-  {"ko": "사실 나도 매일 영어 뉴스를 듣는 습관을 만들려고 노력하고 있다.", "hint": "be trying to build a habit of -ing"},
-  {"ko": "처음에는 어려웠지만, 지금은 아는 단어가 점점 많아지고 있다.", "hint": "Although it was hard at first · know more and more words"},
-  {"ko": "저녁에는 시장에서 어묵과 떡볶이를 먹었다.", "hint": "fish cakes and tteokbokki · at the market"},
-  {"ko": "서울로 돌아오는 기차에서 우리는 둘 다 금방 잠이 들었다.", "hint": "on the train back to Seoul · both of us · fall asleep"},
-  {"ko": "짧은 여행이었지만, 오래 기억에 남을 하루였다.", "hint": "It was a short trip, but ... a day I will remember for a long time"}
- ]
+  {
+   "ko": "오늘 아침 나는 룸메이트 지수와 함께 부산으로 당일치기 기차 여행을 떠났다.",
+   "hint": "go on a day trip to ~ by train · roommate"
+  },
+  {
+   "ko": "기차 안에서 지수가 휴대폰으로 오늘 뉴스를 읽어 주었다.",
+   "hint": "read ~ out to me · on her phone"
+  },
+  {
+   "ko": "김정은이 장갑 열차를 타고 베이징에 도착했다는 소식이었다.",
+   "hint": "The news was that ... · armoured train"
+  },
+  {
+   "ko": "지수는 \"우리 기차가 그 기차보다 훨씬 더 편할 거야\"라고 농담했다.",
+   "hint": "joke · much more comfortable than"
+  },
+  {
+   "ko": "그다음에 우리는 칠레 사막의 거대한 지상화에 관한 기사를 읽었다.",
+   "hint": "an article about · a huge geoglyph in the Chilean desert"
+  },
+  {
+   "ko": "프랑스 달리기 선수 14명이 보호 구역에 들어갔다가 벌금을 내게 되었다고 했다.",
+   "hint": "It said that ... · enter a protected area · have to pay a fine"
+  },
+  {
+   "ko": "나는 영상 촬영 때문에 그렇게 큰 문제가 생길 수 있다는 것에 놀랐다.",
+   "hint": "be surprised that ... could cause such a big problem"
+  },
+  {
+   "ko": "지수는 여행할 때 표지판을 무시하면 안 된다고 말했다.",
+   "hint": "said that we shouldn't ignore signs when ..."
+  },
+  {
+   "ko": "부산에 도착했을 때 날씨는 생각보다 따뜻했다.",
+   "hint": "When we arrived ... · warmer than I had expected"
+  },
+  {
+   "ko": "우리는 먼저 바다가 내려다보이는 작은 카페에 갔다.",
+   "hint": "relative clause: a small café that looks out over the sea"
+  },
+  {
+   "ko": "거기서 나는 처음으로 영어로 주문을 해 보았다.",
+   "hint": "try ordering in English for the first time"
+  },
+  {
+   "ko": "직원은 외국인 손님이 많아서 메뉴가 영어로도 쓰여 있다고 말했다.",
+   "hint": "passive: the menu is also written in English · because there are many foreign customers"
+  },
+  {
+   "ko": "오후에는 해변을 따라 한 시간 동안 걸었다.",
+   "hint": "walk along the beach for an hour"
+  },
+  {
+   "ko": "걷는 동안 지수는 다음 달에 시험이 있어서 걱정된다고 말했다.",
+   "hint": "While we were walking · be worried because she has an exam"
+  },
+  {
+   "ko": "나는 매일 조금씩 공부하면 괜찮을 거라고 그녀에게 말해 주었다.",
+   "hint": "if she studied a little every day, she would be fine"
+  },
+  {
+   "ko": "사실 나도 매일 영어 뉴스를 듣는 습관을 만들려고 노력하고 있다.",
+   "hint": "be trying to build a habit of -ing"
+  },
+  {
+   "ko": "처음에는 어려웠지만, 지금은 아는 단어가 점점 많아지고 있다.",
+   "hint": "Although it was hard at first · know more and more words"
+  },
+  {
+   "ko": "저녁에는 시장에서 어묵과 떡볶이를 먹었다.",
+   "hint": "fish cakes and tteokbokki · at the market"
+  },
+  {
+   "ko": "서울로 돌아오는 기차에서 우리는 둘 다 금방 잠이 들었다.",
+   "hint": "on the train back to Seoul · both of us · fall asleep"
+  },
+  {
+   "ko": "짧은 여행이었지만, 오래 기억에 남을 하루였다.",
+   "hint": "It was a short trip, but ... a day I will remember for a long time"
+  }
+ ],
+ "c1": {
+  "listening": {
+   "title": "Kim Jong Un makes first state visit to Beijing · Estonia seals its Russian border · Berlin caps fuel prices · Kenya joins the oil producers",
+   "script": [
+    "Good morning. Here is the news.",
+    "The North Korean leader, Kim Jong Un, has arrived in Beijing on what is his first state visit to China.",
+    "He made the journey to the Chinese capital aboard an armoured train.",
+    "According to reports, the discussions are expected to centre on bolstering economic and trade ties between the two neighbours.",
+    "In northern Europe, Estonia has shut all five of its border crossings with Russia.",
+    "The move follows what officials describe as an attempt to sabotage Estonian firms that manufacture defence equipment.",
+    "The country's Internal Security Service has laid the blame squarely at the door of Russian intelligence.",
+    "In Germany, the government has given the green light to a cap on the price of petrol and diesel.",
+    "The measure will remain in force for three months, starting on the first of January.",
+    "It is designed to take over from a cut in fuel tax that is on the point of expiring.",
+    "And Kenya has formally joined the ranks of the world's oil-producing nations.",
+    "President William Ruto presided over the launch of commercial crude production in Turkana County, in the country's north-west.",
+    "In its initial phase, the project is set to yield some twenty thousand barrels a day.",
+    "That's the news for today."
+   ],
+   "sources": [
+    {
+     "name": "AP, 1 Dec 2026",
+     "url": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95"
+    },
+    {
+     "name": "AP, 1 Dec 2026",
+     "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b"
+    },
+    {
+     "name": "Reuters, 2 Dec 2026",
+     "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/"
+    },
+    {
+     "name": "AFP, 2 Dec 2026",
+     "url": "https://www.afp.com/en/kenya-becomes-oil-producing-nation-turkana-launch"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "centre on sth",
+     "form": "centre on",
+     "ko": "~에 초점을 맞추다, ~을 중심으로 하다",
+     "ex": "Today's lecture will centre on climate policy."
+    },
+    {
+     "en": "bolster (v)",
+     "form": "bolstering",
+     "ko": "강화하다, 북돋우다",
+     "ex": "The government is bolstering its support for small firms."
+    },
+    {
+     "en": "lay the blame (on sb / at sb's door)",
+     "form": "laid the blame",
+     "ko": "~에게 책임을 돌리다",
+     "ex": "The report laid the blame on poor management."
+    },
+    {
+     "en": "squarely (adv)",
+     "form": "squarely",
+     "ko": "정면으로, 분명히",
+     "ex": "The blame lies squarely with the organisers."
+    },
+    {
+     "en": "give the green light to sth",
+     "form": "given the green light to",
+     "ko": "~을 승인하다, 허가하다",
+     "ex": "The council has given the green light to a new cycle lane."
+    },
+    {
+     "en": "remain in force",
+     "form": "remain in force",
+     "ko": "(법·규정이) 효력을 유지하다",
+     "ex": "The ban will remain in force until the end of the year."
+    },
+    {
+     "en": "take over from sth",
+     "form": "take over from",
+     "ko": "~을 대신하다, 이어받다",
+     "ex": "Electric buses will gradually take over from diesel ones."
+    },
+    {
+     "en": "on the point of doing sth",
+     "form": "on the point of",
+     "ko": "막 ~하려는 참에",
+     "ex": "I was on the point of leaving when she called."
+    },
+    {
+     "en": "join the ranks of sth",
+     "form": "joined the ranks of",
+     "ko": "~의 대열에 합류하다",
+     "ex": "She has joined the ranks of the country's top chefs."
+    },
+    {
+     "en": "preside over sth",
+     "form": "presided over",
+     "ko": "~을 주재하다, 이끌다",
+     "ex": "The mayor presided over the opening of the new library."
+    },
+    {
+     "en": "initial (adj)",
+     "form": "initial",
+     "ko": "초기의, 처음의",
+     "ex": "The initial results look promising."
+    },
+    {
+     "en": "yield (v)",
+     "form": "yield",
+     "ko": "(수확·이익 등을) 내다, 산출하다",
+     "ex": "The new wells could yield far more oil than expected."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What can be inferred about the main purpose of Kim Jong Un's visit?",
+     "opts": [
+      "It is mainly a private holiday",
+      "It is largely economic in focus",
+      "It concerns a new railway line"
+     ],
+     "a": 1,
+     "why_ko": "회담이 경제·무역 관계 강화(bolstering economic and trade ties)에 초점을 맞출 것이라고 했어요."
+    },
+    {
+     "q": "Why does Estonia hold Russia responsible?",
+     "opts": [
+      "Its security service believes Russian intelligence was involved",
+      "Russia announced the sabotage itself",
+      "Russian companies make Estonia's defence equipment"
+     ],
+     "a": 0,
+     "why_ko": "에스토니아 국내보안국이 러시아 정보기관에 책임을 돌렸어요(laid the blame)."
+    },
+    {
+     "q": "What is the main purpose of Germany's price cap?",
+     "opts": [
+      "To raise more money from fuel tax",
+      "To end the sale of petrol and diesel",
+      "To keep fuel affordable once a tax cut ends"
+     ],
+     "a": 2,
+     "why_ko": "곧 끝나는 유류세 인하를 대신해(take over from) 연료 가격을 묶어 두려는 조치예요."
+    }
+   ]
+  },
+  "reading": {
+   "title": "A Costly Detour: French Runners Pay the Price for Climbing Chile's Desert Giant",
+   "lead": "What began as a quick promotional shoot has ended in a hefty fine, a three-year ban and an uncomfortable lesson about the fragility of the ancient past.",
+   "paras": [
+    "For a group of 14 French runners, a few minutes on a desert hillside in northern Chile have turned into an expensive and embarrassing ordeal. A court in the town of Pozo Almonte released the athletes this week, but only on strict terms: between them they must hand over almost $50,000, and they are barred from returning to Chile for three years. It was, by any measure, a steep price for a photo opportunity.",
+    "At the heart of the case lies the Atacama Giant, also known as the Tarapacá Giant, a vast human-like figure laid out across the slopes of a hill called Cerro Unita. Designs of this kind, created directly on the ground on a monumental scale, are known as geoglyphs, and experts regard this one as the largest pre-Hispanic depiction of a human-like figure anywhere in the world. In other words, it was made long before the Spanish arrived in South America.",
+    "The runners had come to the region to take part in a running event called The Speed Project Atacama. While there, they made their way up the hill to shoot promotional footage for a French sportswear brand, which subsequently posted the images on social media. According to prosecutors, the group went past barriers and paid no heed to signs instructing visitors to keep out.",
+    "The damage was not merely a matter of rules being broken. Specialists from Chile's National Monuments Council who examined the site identified harm to the ground both on the slopes and on the northern summit, where further parts of the geoglyph are located. With an ancient design marked out on such delicate ground, even a few careless footsteps can leave traces that may prove difficult to undo.",
+    "In court, the athletes offered a public apology, while maintaining that they had not touched the giant figure itself and had been unaware that the entire area was protected. Under the agreement that was reached, the criminal proceedings have been suspended for three years. The runners have been given 15 days to pay and must remain in the country until the payment has been confirmed.",
+    "The episode serves as a pointed reminder that archaeological treasures are often far more fragile than they appear, and that, in the age of social media, the quest for a striking image can come at a considerable price."
+   ],
+   "sources": [
+    {
+     "name": "AP, 2 Dec 2026",
+     "url": "https://apnews.com/article/french-runners-chile-tarapaca-atacama-desert-geoglyph-shinzo-paris-15b5b2e3d115ef50d48cfe65ac2fd4f4"
+    },
+    {
+     "name": "Reuters via US News, 2 Dec 2026",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-02/chile-fines-french-runners-over-damage-to-ancient-hillside-site"
+    },
+    {
+     "name": "ABC News (Australia), 3 Dec 2026",
+     "url": "https://www.abc.net.au/news/2026-12-03/french-athletes-fined-for-damaging-ancient-chilean-site/107455608"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "ordeal (n)",
+     "form": "ordeal",
+     "ko": "시련, 고된 경험",
+     "ex": "Waiting for the exam results was a real ordeal."
+    },
+    {
+     "en": "hand over sth",
+     "form": "hand over",
+     "ko": "넘겨주다, 내주다",
+     "ex": "The thief was forced to hand over the stolen phone."
+    },
+    {
+     "en": "be barred from doing sth",
+     "form": "barred from",
+     "ko": "~하는 것이 금지되다",
+     "ex": "Fans were barred from entering the stadium."
+    },
+    {
+     "en": "lay out sth",
+     "form": "laid out",
+     "ko": "(땅 위에) 배치하다, 설계하다",
+     "ex": "The gardens were laid out over two hundred years ago."
+    },
+    {
+     "en": "monumental (adj)",
+     "form": "monumental",
+     "ko": "거대한, 기념비적인",
+     "ex": "Rebuilding the old city was a monumental task."
+    },
+    {
+     "en": "depiction (n)",
+     "form": "depiction",
+     "ko": "묘사, 그림",
+     "ex": "The film offers a realistic depiction of life at sea."
+    },
+    {
+     "en": "subsequently (adv)",
+     "form": "subsequently",
+     "ko": "그 후에, 이어서",
+     "ex": "He was arrested and subsequently released."
+    },
+    {
+     "en": "pay no heed to sth",
+     "form": "paid no heed to",
+     "ko": "~을 전혀 개의치 않다, 무시하다",
+     "ex": "The drivers paid no heed to the warning signs."
+    },
+    {
+     "en": "maintain (v)",
+     "form": "maintaining",
+     "ko": "(사실이라고) 주장하다",
+     "ex": "While maintaining that he was innocent, he agreed to pay."
+    },
+    {
+     "en": "proceedings (n)",
+     "form": "proceedings",
+     "ko": "소송 절차",
+     "ex": "Legal proceedings against the company began last year."
+    },
+    {
+     "en": "pointed (adj)",
+     "form": "pointed",
+     "ko": "날카로운, 뼈 있는",
+     "ex": "Her pointed remarks made the room go quiet."
+    },
+    {
+     "en": "quest (n)",
+     "form": "quest",
+     "ko": "추구, 탐색",
+     "ex": "Their quest for the perfect coffee took them across Africa."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why does the writer point out that the giant was made before the Spanish arrived?",
+     "opts": [
+      "To suggest the runners knew its history",
+      "To criticise colonial rule",
+      "To underline the figure's historical significance"
+     ],
+     "a": 2,
+     "why_ko": "스페인 도착 이전에 만들어진 매우 오래된 유적이라는 중요성을 강조하려는 거예요."
+    },
+    {
+     "q": "What is the runners' main line of defence?",
+     "opts": [
+      "They had been invited by the authorities",
+      "They had not touched the figure and did not know the area was protected",
+      "The signs were written only in Spanish"
+     ],
+     "a": 1,
+     "why_ko": "거인 그림 자체는 건드리지 않았고 보호 구역인 줄 몰랐다고 주장했어요(maintaining)."
+    },
+    {
+     "q": "What wider point does the final paragraph make?",
+     "opts": [
+      "Chasing eye-catching images can carry a heavy cost",
+      "Running events should be banned in deserts",
+      "Social media companies should pay the fines"
+     ],
+     "a": 0,
+     "why_ko": "SNS 시대에 멋진 사진을 좇다 큰 대가를 치를 수 있다는 교훈이에요."
+    }
+   ]
+  },
+  "writingTitle": "여행 동아리 회의와 사막의 거인",
+  "writing": [
+   {
+    "ko": "수요일 저녁, 나는 여행 동아리 회의에 가기 전에 기숙사 휴게실에서 뉴스를 훑어보고 있었다.",
+    "hint": "I was skimming ... before heading to"
+   },
+   {
+    "ko": "김정은이 장갑 열차를 타고 베이징에 도착했다는 기사가 맨 위에 걸려 있었다.",
+    "hint": "inversion: Topping the headlines was a report that ..."
+   },
+   {
+    "ko": "비행기를 두고 굳이 열차를 탄 이유가 궁금했지만, 기사에는 그에 대한 설명이 없었다.",
+    "hint": "Curious as I was about why ..., the article offered no explanation"
+   },
+   {
+    "ko": "회의실에 들어서자, 동아리 회장인 수빈이가 이번 겨울 경주 답사 계획을 발표하고 있었다.",
+    "hint": "On entering ... · was presenting her plan for"
+   },
+   {
+    "ko": "수빈이는 우리가 유적지에서 지켜야 할 규칙부터 정하자고 제안했다.",
+    "hint": "suggest that we (should) agree on ... first"
+   },
+   {
+    "ko": "바로 그때 나는 칠레 사막의 거대한 지상화에 올라갔다가 벌금을 물게 된 프랑스 선수들 이야기를 꺼냈다.",
+    "hint": "cleft: It was then that I brought up ..."
+   },
+   {
+    "ko": "그들이 홍보 영상을 찍으려고 경고 표지판을 무시했다는 말에 다들 혀를 찼다.",
+    "hint": "On hearing that ..., everyone clicked their tongues"
+   },
+   {
+    "ko": "한 후배는 몰랐다면 어쩔 수 없는 것 아니냐고 물었다.",
+    "hint": "ask whether it wasn't excusable if they hadn't known"
+   },
+   {
+    "ko": "하지만 수빈이는 모르고 했다고 해서 훼손이 덜 심각해지는 것은 아니라고 단호하게 말했다.",
+    "hint": "Not knowing ... doesn't make ... any less serious"
+   },
+   {
+    "ko": "결국 우리는 출입이 금지된 곳에는 절대 들어가지 않는다는 규칙을 맨 첫 줄에 적었다.",
+    "hint": "In the end · at the very top · a rule that we would never ..."
+   },
+   {
+    "ko": "다음 문제는 교통편이었는데, 렌터카를 빌릴지 기차를 탈지를 두고 의견이 갈렸다.",
+    "hint": "The next issue was ... · opinions were divided over whether to ..."
+   },
+   {
+    "ko": "기름값이 오를까 봐 걱정하는 사람이 많았다.",
+    "hint": "Many of us were worried that ... might go up"
+   },
+   {
+    "ko": "나는 독일이 1월부터 석 달 동안 휘발유와 경유 가격에 상한을 둔다는 기사를 읽었다고 말했다.",
+    "hint": "mention having read that ... · put a cap on"
+   },
+   {
+    "ko": "누군가 한국에도 그런 제도가 있다면 우리 같은 학생들에게 큰 도움이 될 거라고 말했다.",
+    "hint": "reported second conditional: if there were ..., it would be ..."
+   },
+   {
+    "ko": "오랜 토론 끝에, 우리는 비용도 아끼고 환경에도 좋은 기차를 타기로 했다.",
+    "hint": "After much debate · opt for ..., which would both ... and ..."
+   },
+   {
+    "ko": "회의가 끝났을 때는 이미 밤 10시가 넘어 있었다.",
+    "hint": "By the time ... · had already passed"
+   },
+   {
+    "ko": "수빈이와 나는 편의점에서 삼각김밥을 사 들고 기숙사로 걸어갔다.",
+    "hint": "participle: Having picked up ... · walk back to"
+   },
+   {
+    "ko": "걸으면서 수빈이는 졸업 전에 꼭 남미의 사막에 가 보고 싶다고 털어놓았다.",
+    "hint": "confide that she would love to ... before graduating"
+   },
+   {
+    "ko": "언젠가 그곳에 가게 된다면, 사진보다 그 땅을 존중하는 것을 먼저 생각하자고 우리는 약속했다.",
+    "hint": "inversion: Should we ever go there · put ... before ..."
+   },
+   {
+    "ko": "차가운 밤공기 속에서, 나는 좋은 여행이란 결국 아무 흔적도 남기지 않는 것일지도 모른다고 생각했다.",
+    "hint": "It occurred to me that ... might be about leaving no trace"
+   }
+  ]
+ }
 }
