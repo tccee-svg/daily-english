@@ -1,0 +1,708 @@
+{
+ "date": "2026-12-07",
+ "listening": {
+  "title": "Search for missing Malaysian plane resumes · Trump urges huge rate cut · UK spy chief warns over AI · Iranian women can get motorcycle licences",
+  "script": [
+   "Hello, here is today's news.",
+   "The search for a Malaysia Airlines plane that disappeared in twenty fourteen has started again in the southern Indian Ocean.",
+   "The plane was flying from Kuala Lumpur to Beijing with two hundred and thirty-nine people on board when it vanished from radar.",
+   "Malaysia's transport ministry confirmed on Monday that a deep-sea vessel had resumed the search, which will continue on and off for a total of sixty days.",
+   "The company in charge, Ocean Infinity, will only be paid seventy million dollars if it finds the wreckage.",
+   "In the United States, President Donald Trump has called on the Federal Reserve to make a giant cut to interest rates.",
+   "He said lower rates would help the government reduce its debt and support the struggling housing market.",
+   "However, with inflation at around three point seven per cent, the central bank is widely expected to raise rates instead when it announces its decision on Wednesday.",
+   "The head of Britain's foreign intelligence service, Blaise Metreweli, has warned that artificial intelligence could bring potentially catastrophic risks.",
+   "Speaking at a conference in Doha, she said dangerous groups could use the technology to develop weapons or to attack the vital systems that a country depends on.",
+   "She called on developers to open their models to testing and to keep humans in charge of key decisions.",
+   "And in Iran, women will be able to get a motorcycle licence for the first time.",
+   "The national police chief said on Sunday that there was no longer any legal ban, but female riders will have to wear a headscarf.",
+   "Licence tests for women are due to begin on the twenty-second of December.",
+   "That's the news for today."
+  ],
+  "sources": [
+   {
+    "name": "Al Jazeera, 7 Dec 2026",
+    "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes"
+   },
+   {
+    "name": "Al Jazeera, 6 Dec 2026",
+    "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting"
+   },
+   {
+    "name": "ABC News Australia (AP), 6 Dec 2026",
+    "url": "https://www.abc.net.au/news/2026-12-06/british-spy-chief-blaise-metreweli-warns-of-ai-risks/107467186"
+   },
+   {
+    "name": "Al Jazeera, 6 Dec 2026",
+    "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "disappear (v)",
+    "form": "disappeared",
+    "ko": "사라지다",
+    "ex": "My keys disappeared while I was cooking dinner."
+   },
+   {
+    "en": "vanish (v)",
+    "form": "vanished",
+    "ko": "(갑자기) 사라지다",
+    "ex": "The sun vanished behind the clouds."
+   },
+   {
+    "en": "on board",
+    "form": "on board",
+    "ko": "(배·비행기 등에) 탑승한",
+    "ex": "There were only ten passengers on board the small boat."
+   },
+   {
+    "en": "confirm (v)",
+    "form": "confirmed",
+    "ko": "확인하다, 사실임을 밝히다",
+    "ex": "The airline confirmed that the flight was cancelled."
+   },
+   {
+    "en": "resume (v)",
+    "form": "resumed",
+    "ko": "재개하다, 다시 시작하다",
+    "ex": "The match resumed after a short break for rain."
+   },
+   {
+    "en": "wreckage (n)",
+    "form": "wreckage",
+    "ko": "잔해",
+    "ex": "Divers found the wreckage of an old ship near the coast."
+   },
+   {
+    "en": "call on sb to do sth",
+    "form": "called on",
+    "ko": "~에게 ~하라고 요구하다",
+    "ex": "Students have called on the university to lower rents."
+   },
+   {
+    "en": "interest rate (n)",
+    "form": "interest rates",
+    "ko": "금리, 이자율",
+    "ex": "Many families worry when interest rates go up."
+   },
+   {
+    "en": "inflation (n)",
+    "form": "inflation",
+    "ko": "물가 상승, 인플레이션",
+    "ex": "High inflation makes food more expensive."
+   },
+   {
+    "en": "warn (v)",
+    "form": "has warned",
+    "ko": "경고하다",
+    "ex": "My doctor has warned me to get more sleep."
+   },
+   {
+    "en": "catastrophic (adj)",
+    "form": "catastrophic",
+    "ko": "재앙적인, 파멸적인",
+    "ex": "The flood had catastrophic effects on local farms."
+   },
+   {
+    "en": "licence (n)",
+    "form": "licence",
+    "ko": "면허(증)",
+    "ex": "My brother got his driving licence last month."
+   }
+  ],
+  "questions": [
+   {
+    "q": "How will the company searching for the plane be paid?",
+    "opts": [
+     "It gets money every day",
+     "Only if it finds the wreckage",
+     "The families pay it directly"
+    ],
+    "a": 1,
+    "why_ko": "잔해를 찾을 때만(only if it finds the wreckage) 7천만 달러를 받아요."
+   },
+   {
+    "q": "What is the Federal Reserve widely expected to do?",
+    "opts": [
+     "Raise interest rates",
+     "Make a giant cut",
+     "Delay its decision"
+    ],
+    "a": 0,
+    "why_ko": "트럼프의 요구와 달리 금리를 올릴(raise rates) 것으로 예상된다고 했어요."
+   },
+   {
+    "q": "What must women wear when riding a motorcycle in Iran?",
+    "opts": [
+     "A special jacket",
+     "A helmet with lights",
+     "A headscarf"
+    ],
+    "a": 2,
+    "why_ko": "여성 운전자는 머리 스카프(headscarf)를 써야 해요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "Did Ancient Sailors Take Wallabies to Sea?",
+  "lead": "Bones found on a small Indonesian island suggest that people may have carried live animals across the ocean 42,000 years ago, much earlier than anyone thought.",
+  "paras": [
+   "When archaeologists dug a small trench on a remote Indonesian island in 2022, they found hundreds of tiny pieces of bone. At first, the team thought the bones came from a goat. However, a closer look showed that they belonged to two kinds of wallaby, a smaller relative of the kangaroo. According to carbon dating, the remains are about 42,000 years old.",
+   "The bones were discovered under a rock shelter on Fordata, one of the Tanimbar Islands. Wallabies do not live there today, and there are no historical records of them on the island. At that time, the nearest wallabies probably lived in New Guinea or Australia, about 100 kilometres away across open sea.",
+   "So how did they get there? The researchers, whose study was published in the journal Science, believe that the animals were brought by people in boats. They point out that wallabies are poor swimmers, and two different species would have had to make the long journey. People may have wanted the animals as a reliable source of food, because the island offered little more than lizards and rats. The bones were also broken into very small pieces, which could mean that people crushed them to eat the marrow inside.",
+   "If the researchers are right, this is the oldest known example of humans moving animals across the sea on purpose. It is about 20,000 years older than the previous record. It would also show that people at that time could build boats strong enough to carry both passengers and cargo.",
+   "Not everyone is convinced, however. One scientist who was not involved in the study pointed out that sea levels were lower during the ice age, so the distance may have been much shorter. The team admits that its evidence comes from just one square metre of ground, and it hopes that future digs will reveal more."
+  ],
+  "sources": [
+   {
+    "name": "Science News, 3 Dec 2026",
+    "url": "https://www.sciencenews.org/article/earliest-animal-transport-wallabies-sea"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "dig (v)",
+    "form": "dug",
+    "ko": "파다",
+    "ex": "We dug a small hole and planted the tree."
+   },
+   {
+    "en": "remote (adj)",
+    "form": "remote",
+    "ko": "외딴, 멀리 떨어진",
+    "ex": "She grew up in a remote village in the mountains."
+   },
+   {
+    "en": "belong to sth/sb",
+    "form": "belonged to",
+    "ko": "~의 것이다, ~에 속하다",
+    "ex": "The old bike belonged to my grandfather."
+   },
+   {
+    "en": "relative (n)",
+    "form": "relative",
+    "ko": "친척, 근연종",
+    "ex": "The tiger is a close relative of the lion."
+   },
+   {
+    "en": "remains (n)",
+    "form": "remains",
+    "ko": "유해, 유골, 잔해",
+    "ex": "The remains of a castle stand on the hill."
+   },
+   {
+    "en": "reliable (adj)",
+    "form": "reliable",
+    "ko": "믿을 수 있는, 안정적인",
+    "ex": "I need a reliable laptop for my studies."
+   },
+   {
+    "en": "crush (v)",
+    "form": "crushed",
+    "ko": "으스러뜨리다, 부수다",
+    "ex": "She crushed the garlic with a knife."
+   },
+   {
+    "en": "on purpose",
+    "form": "on purpose",
+    "ko": "일부러, 고의로",
+    "ex": "I'm sure he didn't break the cup on purpose."
+   },
+   {
+    "en": "cargo (n)",
+    "form": "cargo",
+    "ko": "화물",
+    "ex": "The ship was carrying a cargo of rice."
+   },
+   {
+    "en": "be convinced",
+    "form": "convinced",
+    "ko": "확신하다, 납득하다",
+    "ex": "My parents are not convinced that I need a new phone."
+   },
+   {
+    "en": "admit (v)",
+    "form": "admits",
+    "ko": "인정하다",
+    "ex": "He admits that he spends too much time online."
+   },
+   {
+    "en": "reveal (v)",
+    "form": "reveal",
+    "ko": "밝히다, 드러내다",
+    "ex": "The test results will reveal what is wrong."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What did the team first think the bones were?",
+    "opts": [
+     "Kangaroo bones",
+     "Rat bones",
+     "Goat bones"
+    ],
+    "a": 2,
+    "why_ko": "처음에는 염소(goat) 뼈라고 생각했어요."
+   },
+   {
+    "q": "Why do the researchers think people brought the wallabies?",
+    "opts": [
+     "The bones were found inside a boat",
+     "Wallabies are poor swimmers, and two species arrived",
+     "Old records describe the journey"
+    ],
+    "a": 1,
+    "why_ko": "왈라비는 수영을 잘 못하고 두 종이 모두 바다를 건너야 했기 때문이에요."
+   },
+   {
+    "q": "Why is one scientist not convinced?",
+    "opts": [
+     "Lower sea levels may have made the distance shorter",
+     "The bones are too new",
+     "The island has always had wallabies"
+    ],
+    "a": 0,
+    "why_ko": "빙하기에는 해수면이 낮아 거리가 훨씬 짧았을 수 있다고 지적했어요."
+   }
+  ]
+ },
+ "writingTitle": "비 오는 월요일의 아르바이트와 수업",
+ "writing": [
+  {
+   "ko": "월요일 아침, 나는 편의점 아르바이트를 하러 평소보다 일찍 일어났다.",
+   "hint": "get up earlier than usual · to work my shift at a convenience store"
+  },
+  {
+   "ko": "밖에는 눈 대신 차가운 비가 내리고 있었다.",
+   "hint": "past continuous · instead of snow"
+  },
+  {
+   "ko": "손님이 없는 동안 나는 휴대폰으로 영어 뉴스를 들었다.",
+   "hint": "While there were no customers · listen to ... on my phone"
+  },
+  {
+   "ko": "뉴스에서는 12년 전에 사라진 말레이시아 비행기를 찾는 수색이 다시 시작되었다고 했다.",
+   "hint": "reported speech · the search for a plane that disappeared · had started again"
+  },
+  {
+   "ko": "그렇게 오랜 시간이 지났는데도 가족들이 여전히 기다리고 있다는 사실에 마음이 아팠다.",
+   "hint": "It made me sad that ... · even after so many years"
+  },
+  {
+   "ko": "그다음 뉴스는 이란 여성들이 처음으로 오토바이 면허를 딸 수 있게 되었다는 것이었다.",
+   "hint": "The next story was that ... · be able to get a motorcycle licence"
+  },
+  {
+   "ko": "마침 그때, 오토바이를 탄 배달원이 도시락을 가지러 가게에 들어왔다.",
+   "hint": "Just then · a delivery rider · come in to pick up"
+  },
+  {
+   "ko": "일이 끝난 후, 나는 서둘러 버스를 타고 학교로 갔다.",
+   "hint": "After my shift finished · hurry to catch"
+  },
+  {
+   "ko": "영어 수업에서 교수님은 인공지능의 위험에 대해 토론해 보라고 하셨다.",
+   "hint": "ask us to discuss · the risks of AI"
+  },
+  {
+   "ko": "내 짝인 하은이는 AI가 우리 삶을 더 편하게 만들어 준다고 말했다.",
+   "hint": "My partner, Haeun, said that ... · make our lives easier"
+  },
+  {
+   "ko": "하지만 나는 중요한 결정은 계속 사람이 내려야 한다고 생각한다고 말했다.",
+   "hint": "reported speech · should keep making important decisions"
+  },
+  {
+   "ko": "수업이 끝나고 우리는 학교 앞 라멘 가게에서 점심을 먹었다.",
+   "hint": "After class · a ramen restaurant in front of"
+  },
+  {
+   "ko": "밥을 먹으면서 하은이는 아주 오래전 사람들이 왈라비를 배에 태우고 바다를 건넜을지도 모른다는 기사를 보여 주었다.",
+   "hint": "While we were eating · may have crossed · with wallabies on board"
+  },
+  {
+   "ko": "나는 왈라비가 캥거루의 작은 친척이라는 것을 그때 처음 알았다.",
+   "hint": "find out for the first time · a small relative of the kangaroo"
+  },
+  {
+   "ko": "만약 내가 그런 작은 배를 타야 한다면, 너무 무서워서 아무것도 못 할 것이다.",
+   "hint": "second conditional: If I had to get on ..., I would be too scared to ..."
+  },
+  {
+   "ko": "하은이는 웃으면서 다음 방학에 함께 배를 타고 제주도에 가자고 했다.",
+   "hint": "suggest taking a ferry to ... · during the next holiday"
+  },
+  {
+   "ko": "나는 뱃멀미를 하지만, 좋은 생각이라고 대답했다.",
+   "hint": "Although I get seasick · reply that"
+  },
+  {
+   "ko": "저녁에는 엄마에게 전화해서 이번 주말에 집에 가겠다고 말씀드렸다.",
+   "hint": "call my mum · tell her (that) I would come home"
+  },
+  {
+   "ko": "엄마는 내가 제일 좋아하는 김치찌개를 만들어 주시겠다고 하셨다.",
+   "hint": "promise to make · kimchi stew, which is my favourite"
+  },
+  {
+   "ko": "피곤한 월요일이었지만, 영어로 내 생각을 말할 수 있어서 뿌듯한 하루였다.",
+   "hint": "Although it was a tiring Monday · be proud that I could"
+  }
+ ],
+ "c1": {
+  "listening": {
+   "title": "MH370 hunt relaunched · Trump piles pressure on the Fed · MI6 chief sounds the alarm on AI · Iran opens motorcycle licences to women",
+   "script": [
+    "Good morning. Here is the news.",
+    "More than twelve years after it vanished without trace, a Malaysia Airlines jet is once again being sought in the depths of the southern Indian Ocean.",
+    "The Boeing seven seven seven, bound for Beijing from Kuala Lumpur with two hundred and thirty-nine people on board, dropped off radar screens in March twenty fourteen, in what remains one of aviation's most enduring mysteries.",
+    "Malaysia's transport ministry confirmed on Monday that a deep-sea vessel had resumed work in an area of around seven thousand five hundred square kilometres, deemed the most likely resting place of the wreckage.",
+    "The operation, to be carried out intermittently over sixty days, is being conducted on a no-find, no-fee basis, meaning the firm Ocean Infinity will receive seventy million dollars only if it locates the aircraft.",
+    "Earlier searches, the most recent of which began in twenty twenty-five, drew a blank.",
+    "In Washington, President Donald Trump has piled pressure on the Federal Reserve, urging it to deliver what he called a giant cut in interest rates.",
+    "Writing on social media on Sunday, he argued that cheaper borrowing would help the government pay down its debt and revive a flagging housing market.",
+    "His intervention comes just days before the central bank's final meeting of the year, at which, with inflation running at around three point seven per cent, well above its two per cent target, it is widely expected to raise rates rather than lower them.",
+    "The head of Britain's foreign intelligence service, Blaise Metreweli, has sounded the alarm over what she described as the potentially catastrophic risks posed by artificial intelligence.",
+    "In a rare public address at the Doha Forum, she warned that rogue actors could exploit the technology to develop chemical, biological or autonomous weapons, or to target critical national infrastructure.",
+    "Arguing that only a collective global effort could contain the danger, she urged developers to open their models to outside scrutiny and to keep humans in control of key decisions.",
+    "In Iran, women are to be allowed to obtain motorcycle licences for the first time, ending years of legal ambiguity.",
+    "The national police chief said on Sunday that no legal obstacle remained, although applicants will be required to comply with the country's strict dress code, including wearing a headscarf.",
+    "Motorbikes have become an increasingly common sight among Iranian women since the protests of twenty twenty-two, driven partly by traffic congestion and the high cost of cars.",
+    "Licensing exams are set to begin later this month.",
+    "That's the news for today."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera, 7 Dec 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes"
+    },
+    {
+     "name": "Al Jazeera, 6 Dec 2026",
+     "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting"
+    },
+    {
+     "name": "ABC News Australia (AP), 6 Dec 2026",
+     "url": "https://www.abc.net.au/news/2026-12-06/british-spy-chief-blaise-metreweli-warns-of-ai-risks/107467186"
+    },
+    {
+     "name": "Al Jazeera, 6 Dec 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "vanish without trace",
+     "form": "without trace",
+     "ko": "흔적도 없이 사라지다",
+     "ex": "The money seemed to vanish without trace."
+    },
+    {
+     "en": "enduring (adj)",
+     "form": "enduring",
+     "ko": "오래 지속되는, 변치 않는",
+     "ex": "The film's enduring appeal lies in its simple story."
+    },
+    {
+     "en": "deem (v)",
+     "form": "deemed",
+     "ko": "~로 여기다, 간주하다",
+     "ex": "The bridge was deemed unsafe after the storm."
+    },
+    {
+     "en": "intermittently (adv)",
+     "form": "intermittently",
+     "ko": "간헐적으로, 띄엄띄엄",
+     "ex": "It rained intermittently throughout the afternoon."
+    },
+    {
+     "en": "draw a blank",
+     "form": "drew a blank",
+     "ko": "아무 성과를 얻지 못하다",
+     "ex": "Police appeals for witnesses drew a blank."
+    },
+    {
+     "en": "pile pressure on sb",
+     "form": "piled pressure on",
+     "ko": "~에게 압박을 가중시키다",
+     "ex": "Rising costs have piled pressure on small businesses."
+    },
+    {
+     "en": "flagging (adj)",
+     "form": "flagging",
+     "ko": "약해지는, 시들해지는",
+     "ex": "The coach tried to lift his team's flagging spirits."
+    },
+    {
+     "en": "sound the alarm (over sth)",
+     "form": "sounded the alarm",
+     "ko": "(~에 대해) 경종을 울리다",
+     "ex": "Scientists have sounded the alarm over falling bee numbers."
+    },
+    {
+     "en": "rogue (adj)",
+     "form": "rogue",
+     "ko": "통제를 벗어난, 불량한",
+     "ex": "A rogue employee leaked the company's files."
+    },
+    {
+     "en": "scrutiny (n)",
+     "form": "scrutiny",
+     "ko": "면밀한 조사, 감시",
+     "ex": "The plan will face close scrutiny from lawmakers."
+    },
+    {
+     "en": "ambiguity (n)",
+     "form": "ambiguity",
+     "ko": "모호함, 애매함",
+     "ex": "The new rules leave too much room for ambiguity."
+    },
+    {
+     "en": "comply with sth",
+     "form": "comply with",
+     "ko": "(규칙 등을) 준수하다",
+     "ex": "All restaurants must comply with the new hygiene rules."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why does the bulletin mention the no-find, no-fee arrangement?",
+     "opts": [
+      "To show that the company carries the financial risk",
+      "To criticise the Malaysian government",
+      "To explain why the search was delayed"
+     ],
+     "a": 0,
+     "why_ko": "발견하지 못하면 돈을 받지 못하므로 위험을 회사가 떠안는다는 점을 보여 줘요."
+    },
+    {
+     "q": "What does the report imply about Mr Trump's call?",
+     "opts": [
+      "The Fed has already agreed to it",
+      "It runs counter to what the Fed is expected to do",
+      "It has been welcomed by most economists"
+     ],
+     "a": 1,
+     "why_ko": "연준은 오히려 금리를 올릴 것으로 예상되므로 트럼프의 요구와 반대 방향이에요."
+    },
+    {
+     "q": "What lies at the heart of Ms Metreweli's proposals?",
+     "opts": [
+      "Banning AI research altogether",
+      "Letting each country set its own rules",
+      "International cooperation and human oversight"
+     ],
+     "a": 2,
+     "why_ko": "전 세계적 공동 노력과 인간의 통제 유지를 강조했어요."
+    }
+   ]
+  },
+  "reading": {
+   "title": "Passengers with Pouches: Did Wallabies Cross the Sea by Boat?",
+   "lead": "A handful of crushed bones from a remote Indonesian island could push back the earliest known animal voyage by some 20,000 years.",
+   "paras": [
+    "It began with what looked like an unpromising haul. Excavating a trench barely a metre square beneath a rocky overhang on Fordata, a little-studied island in Indonesia's Tanimbar group, archaeologists in 2022 unearthed hundreds of pulverised bone fragments that they initially took to be the remains of a goat. Closer analysis told a very different story: the fragments belonged to two kinds of wallaby, the agile wallaby and a pademelon, and carbon dating placed them at roughly 42,000 years old.",
+    "That in itself is puzzling. Wallabies are absent from Fordata today and appear nowhere in its historical record, and the agile wallaby has long since disappeared from the island. At the time, the nearest population would have lived on New Guinea or in Australia, some 100 kilometres away across open water, a formidable distance for an animal not known for its swimming ability.",
+    "Writing in the journal Science, the team, which includes researchers at the Australian National University, argues that the animals did not get there under their own steam. Not only are wallabies poor long-distance swimmers, but the crossing would have had to be made twice, once by each species. A far likelier explanation, they contend, is that people ferried them across by boat, perhaps to secure a steady supply of meat on an island where the menu otherwise ran to little more than lizards and rats. The heavily fragmented state of the bones, they add, may point to people smashing them open to get at the marrow.",
+    "Should the interpretation hold up, it would mark the earliest known case of humans deliberately transporting animals by sea, predating the previous record-holders, cuscus possums taken to an island off New Guinea and wild boar shipped to Okinawa, by around 20,000 years. It would also imply that the seafarers of the time possessed vessels sturdy enough to carry cargo as well as people, which sits comfortably with current thinking about how humans first reached Australia from Asia.",
+    "Not everyone is ready to rule out a natural crossing, however. An ecologist at Flinders University in Adelaide, who was not involved in the research, notes that sea levels were considerably lower during the last ice age, exposing more land and potentially shortening the journey a great deal. The researchers themselves concede that their evidence comes from a single square metre on a single island.",
+    "Further excavations, they hope, may shed light on precisely how the animals made the journey. Until then, the image of ice-age sailors sharing their boats with wallabies remains an intriguing, if unproven, possibility."
+   ],
+   "sources": [
+    {
+     "name": "Science News, 3 Dec 2026",
+     "url": "https://www.sciencenews.org/article/earliest-animal-transport-wallabies-sea"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "unpromising (adj)",
+     "form": "unpromising",
+     "ko": "가망 없어 보이는, 별 볼 일 없는",
+     "ex": "Despite an unpromising start, the team went on to win the league."
+    },
+    {
+     "en": "unearth (v)",
+     "form": "unearthed",
+     "ko": "발굴하다, 파내다",
+     "ex": "Builders unearthed Roman coins while digging the foundations."
+    },
+    {
+     "en": "formidable (adj)",
+     "form": "formidable",
+     "ko": "만만찮은, 엄청난",
+     "ex": "She faces a formidable opponent in the final."
+    },
+    {
+     "en": "under one's own steam",
+     "form": "under their own steam",
+     "ko": "자력으로, 남의 도움 없이",
+     "ex": "The guests made their way to the hotel under their own steam."
+    },
+    {
+     "en": "contend (v)",
+     "form": "contend",
+     "ko": "주장하다",
+     "ex": "Critics contend that the policy will hurt small farmers."
+    },
+    {
+     "en": "ferry (v)",
+     "form": "ferried",
+     "ko": "(배 등으로) 실어 나르다",
+     "ex": "Volunteers ferried supplies across the river by canoe."
+    },
+    {
+     "en": "hold up (phr v)",
+     "form": "hold up",
+     "ko": "(주장·이론이) 타당성을 유지하다",
+     "ex": "It remains to be seen whether his story will hold up in court."
+    },
+    {
+     "en": "predate (v)",
+     "form": "predating",
+     "ko": "~보다 먼저 존재하다, 앞서다",
+     "ex": "The church, predating the castle by a century, is the oldest building in town."
+    },
+    {
+     "en": "sturdy (adj)",
+     "form": "sturdy",
+     "ko": "튼튼한, 견고한",
+     "ex": "You'll need sturdy boots for the mountain path."
+    },
+    {
+     "en": "rule out sth",
+     "form": "rule out",
+     "ko": "배제하다, 가능성을 없애다",
+     "ex": "Doctors have not been able to rule out an infection."
+    },
+    {
+     "en": "concede (v)",
+     "form": "concede",
+     "ko": "(마지못해) 인정하다",
+     "ex": "The minister was forced to concede that mistakes had been made."
+    },
+    {
+     "en": "shed light on sth",
+     "form": "shed light on",
+     "ko": "~을 밝히다, 해명하다",
+     "ex": "The letters may shed light on the writer's final years."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why does the writer call the initial find 'unpromising'?",
+     "opts": [
+      "The site had already been excavated",
+      "The bones were tiny fragments that seemed to come from a goat",
+      "The dating results were unclear"
+     ],
+     "a": 1,
+     "why_ko": "작게 부서진 뼈 조각이었고 처음엔 염소 뼈로 보였기 때문이에요."
+    },
+    {
+     "q": "What is the purpose of mentioning cuscus possums and wild boar?",
+     "opts": [
+      "To show that wallabies were less important",
+      "To suggest the bones were misidentified",
+      "To give the earlier records that the new find would beat"
+     ],
+     "a": 2,
+     "why_ko": "새 발견이 약 2만 년 앞서게 될 이전 기록들을 소개하려는 거예요."
+    },
+    {
+     "q": "How would you describe the tone of the final paragraph?",
+     "opts": [
+      "Cautiously open-minded",
+      "Dismissive",
+      "Certain"
+     ],
+     "a": 0,
+     "why_ko": "흥미롭지만 아직 증명되지 않았다(intriguing, if unproven)는 신중한 태도예요."
+    }
+   ]
+  },
+  "writingTitle": "금리 뉴스와 AI 에세이로 보낸 일요일 밤",
+  "writing": [
+   {
+    "ko": "일요일 저녁, 본가에서 가족과 저녁을 먹고 있는데 아버지가 텔레비전 뉴스 소리를 키우셨다.",
+    "hint": "I was having dinner ... when · turn up the volume"
+   },
+   {
+    "ko": "미국 대통령이 연준에 금리를 대폭 내리라고 압박하고 있다는 소식이었다.",
+    "hint": "The report was that ... · pile pressure on · slash interest rates"
+   },
+   {
+    "ko": "은행에서 30년 가까이 일해 오신 아버지는 그 말을 듣자마자 고개를 저으셨다.",
+    "hint": "relative clause + present perfect continuous · No sooner had he heard ... than"
+   },
+   {
+    "ko": "물가가 이렇게 높은 상황에서 금리를 내리는 것은 불에 기름을 붓는 격이라는 것이 아버지의 생각이었다.",
+    "hint": "cleft: What my father believed was that ... · pour fuel on the fire"
+   },
+   {
+    "ko": "대출을 받아 원룸을 구하려던 사촌 누나는 금리가 조금이라도 내려가기를 바란다고 털어놓았다.",
+    "hint": "confess that she wished ... would come down · who had been planning to take out a loan"
+   },
+   {
+    "ko": "두 사람의 이야기를 듣고 있자니, 같은 뉴스라도 처지에 따라 전혀 다르게 들린다는 사실이 새삼 와닿았다.",
+    "hint": "participle clause: Listening to them, it struck me that ... · depending on one's circumstances"
+   },
+   {
+    "ko": "저녁을 먹고 나서, 나는 내일까지 내야 하는 영어 에세이를 쓰려고 방으로 들어갔다.",
+    "hint": "Having finished dinner · which was due"
+   },
+   {
+    "ko": "주제는 인공지능이 인간에게 기회인가, 위협인가였다.",
+    "hint": "The topic was whether ... or ..."
+   },
+   {
+    "ko": "마침 영국 정보기관 수장이 AI가 재앙적인 위험을 가져올 수 있다고 경고했다는 기사를 읽은 참이었다.",
+    "hint": "As it happened, I had just read ... · warn of catastrophic risks"
+   },
+   {
+    "ko": "그 기사를 인용하면 내 주장에 무게가 실릴 것 같았다.",
+    "hint": "Quoting ... would lend weight to my argument"
+   },
+   {
+    "ko": "그런데 몇 줄 쓰기도 전에 친구 도현이에게서 전화가 왔다.",
+    "hint": "inversion: Hardly had I written ... when"
+   },
+   {
+    "ko": "도현이는 자기도 같은 에세이를 쓰고 있는데 AI 도구를 써도 되는지 모르겠다고 했다.",
+    "hint": "wasn't sure whether he was allowed to use"
+   },
+   {
+    "ko": "AI의 위험에 관한 에세이를 AI로 쓴다는 것이 아이러니하다며 우리는 한참을 웃었다.",
+    "hint": "laugh about how ironic it would be to"
+   },
+   {
+    "ko": "결국 우리는 도구는 자료를 찾는 데만 쓰고, 글은 직접 쓰기로 했다.",
+    "hint": "In the end, we agreed to use ... only for ... and to write ... ourselves"
+   },
+   {
+    "ko": "전화를 끊고 나니, 지난주에 에세이를 미리 시작했더라면 지금 이렇게 허둥대지 않을 텐데 하는 생각이 들었다.",
+    "hint": "mixed conditional: If I had started ... last week, I wouldn't be ... now"
+   },
+   {
+    "ko": "자정이 가까워질 무렵, 어머니가 따뜻한 유자차 한 잔을 가져다주셨다.",
+    "hint": "As midnight approached · a cup of yuja tea"
+   },
+   {
+    "ko": "어머니는 밤을 새우느니 차라리 일찍 자고 새벽에 일어나는 게 낫다고 하셨다.",
+    "hint": "would rather + bare infinitive ... than stay up all night"
+   },
+   {
+    "ko": "어머니의 말씀대로, 나는 마지막 문단만 남겨 두고 불을 껐다.",
+    "hint": "Taking my mother's advice · leave only ... unfinished"
+   },
+   {
+    "ko": "이불 속에서, 나는 내 글이 기계가 아닌 나 자신의 목소리로 들리기를 바랐다.",
+    "hint": "I hoped (that) my essay would sound like ... rather than"
+   },
+   {
+    "ko": "바로 그 바람이 이번 에세이에서 내가 말하고 싶었던 결론이라는 것을 그제야 깨달았다.",
+    "hint": "cleft: It was only then that I realised (that) ... was the very conclusion"
+   }
+  ]
+ }
+}
