@@ -1,0 +1,210 @@
+{
+"date": "2026-12-08",
+"listening": {
+"title": "Gambia's Barrow wins a third term · Pro-unity party tops Northern Cyprus vote · Nigeria declared Ebola-free · Tokyo has its wettest year on record",
+"script": [
+"Hello, here is today's news.",
+"President Adama Barrow of the Gambia has been re-elected for a third term.",
+"The electoral commission said on Sunday that he had won about thirty-nine per cent of the vote, while his main rival, Ousainou Darboe, received around thirty-four per cent.",
+"Mr Barrow has faced criticism because he once promised to serve only two terms.",
+"In the Gambia, people vote by dropping a marble into a drum that shows a picture of the person they want to support.",
+"In Northern Cyprus, an opposition party that wants to reunite the divided island has won the most seats in a parliamentary election.",
+"The Republican Turkish Party took twenty-five of the fifty seats, just one seat short of a majority.",
+"Its leader, Sila Usar Incirli, has promised to start forming a government.",
+"Nigeria has declared itself free of Ebola after forty-two days without a new infection.",
+"The country's only case was a Swiss woman who had caught the virus in Uganda.",
+"She was flown to Switzerland in October and has since recovered.",
+"And central Tokyo has had its wettest year since records began in eighteen seventy-five.",
+"Japan's weather agency said that two thousand two hundred and thirty millimetres of rain had fallen, which beats the previous record from nineteen thirty-eight.",
+"In September alone, almost three times the usual amount of rain fell, and the city also had thirty-seven days of rain in a row.",
+"That's the news for today."
+],
+"sources": [
+{"name": "Al Jazeera, 6 Dec 2026", "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"},
+{"name": "France 24 (AFP), 7 Dec 2026", "url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election"},
+{"name": "Al Jazeera, 7 Dec 2026", "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection"},
+{"name": "France 24 (AFP), 8 Dec 2026", "url": "https://www.france24.com/en/live-news/20261208-central-tokyo-logs-record-annual-rainfall-japan-weather-agency"}
+],
+"vocab": [
+{"en": "re-elect (v)", "form": "re-elected", "ko": "재선하다, 다시 선출하다", "ex": "The mayor was re-elected with a large majority."},
+{"en": "rival (n)", "form": "rival", "ko": "경쟁자, 라이벌", "ex": "Our team beat its biggest rival on Saturday."},
+{"en": "face criticism", "form": "faced criticism", "ko": "비판을 받다", "ex": "The company has faced criticism for its high prices."},
+{"en": "divided (adj)", "form": "divided", "ko": "분단된, 나뉜", "ex": "The class was divided over the new timetable."},
+{"en": "majority (n)", "form": "majority", "ko": "과반수, 다수", "ex": "The majority of students live near the campus."},
+{"en": "be (one) short of sth", "form": "short of", "ko": "~에 (하나) 모자라다", "ex": "We were two players short of a full team."},
+{"en": "form a government", "form": "forming a government", "ko": "정부를 구성하다", "ex": "The parties spent weeks forming a government after the election."},
+{"en": "be free of sth", "form": "free of", "ko": "~이 없다, ~에서 벗어나다", "ex": "The city has been free of snow all winter."},
+{"en": "catch (a virus/cold)", "form": "caught", "ko": "(병에) 걸리다", "ex": "I caught a cold during the exam week."},
+{"en": "recover (v)", "form": "recovered", "ko": "회복하다", "ex": "My grandmother has fully recovered from her operation."},
+{"en": "since records began", "form": "since records began", "ko": "기록이 시작된 이래로", "ex": "This has been the hottest summer since records began."},
+{"en": "in a row", "form": "in a row", "ko": "연속으로", "ex": "It has rained for five days in a row."}
+],
+"questions": [
+{"q": "Why has Mr Barrow faced criticism?", "opts": ["He lost the vote in the capital", "He once promised to serve only two terms", "He refused to let people vote with marbles"], "a": 1, "why_ko": "두 번만 임기를 하겠다고 약속했었는데 세 번째 임기에 나섰기 때문이에요."},
+{"q": "How many more seats did the Republican Turkish Party need for a majority?", "opts": ["One", "Five", "Twenty-five"], "a": 0, "why_ko": "50석 중 25석을 얻어 과반에 한 석(one seat) 모자랐어요."},
+{"q": "Where did Nigeria's only Ebola patient catch the virus?", "opts": ["In Nigeria", "In Switzerland", "In Uganda"], "a": 2, "why_ko": "스위스 여성 환자는 우간다(Uganda)에서 감염되었어요."}
+]
+},
+"reading": {
+"title": "NASA's New Telescope Sends Back Its First Pictures",
+"lead": "A powerful new space telescope has shared its first science images, and NASA says they are only a small taste of what is to come.",
+"paras": [
+"On 7 December, NASA shared the first seven science images from its new Nancy Grace Roman Space Telescope. The pictures were presented at a large science meeting in San Francisco. The telescope, which cost $4.3 billion, went into space on a SpaceX rocket on 30 August and now orbits about 1.5 million kilometres from Earth.",
+"One of the images shows part of the Carina Nebula, a huge cloud of gas and dust about 7,600 light-years away. A light-year is the distance that light travels in one year. The picture contains about 2.5 million stars and is made up of 1.3 billion pixels. Remarkably, it took only about nine hours to put together, and NASA's chief, Jared Isaacman, described it as fairly small by Roman's standards.",
+"Another image shows the crowded centre of our own galaxy, the Milky Way. It was created by joining 28 separate views, and it includes around 300 million stars. The team also released a picture of the Large Magellanic Cloud, a small neighbouring galaxy about 163,000 light-years away.",
+"Roman's main mirror is the same size as the one on the Hubble Space Telescope, but it can see a much wider area of the sky. According to NASA, its field of view is at least 100 times larger than Hubble's, and it can survey the sky more than 1,000 times faster. Its main camera has 300 megapixels and takes infrared pictures, which means it detects a kind of light that human eyes cannot see.",
+"Scientists hope the telescope will help them understand dark matter and dark energy, two mysterious parts of the universe that are still poorly understood. NASA also believes it could discover more than 100,000 planets outside our solar system. Regular science work is due to start in early January, and the telescope carries enough fuel for at least 22 years."
+],
+"sources": [
+{"name": "Space.com, 7 Dec 2026", "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"},
+{"name": "ABC News, 7 Dec 2026", "url": "https://abcnews.com/US/nasa-unveils-1st-images-new-roman-space-telescope/story?id=138730361"}
+],
+"vocab": [
+{"en": "orbit (v)", "form": "orbits", "ko": "(궤도를 따라) 돌다", "ex": "The Moon orbits the Earth about once a month."},
+{"en": "contain (v)", "form": "contains", "ko": "담고 있다, 포함하다", "ex": "This box contains old family photos."},
+{"en": "be made up of sth", "form": "made up of", "ko": "~로 구성되다", "ex": "Our team is made up of students from five countries."},
+{"en": "put sth together", "form": "put together", "ko": "조립하다, 만들어 내다", "ex": "It took us two hours to put together the new desk."},
+{"en": "remarkably (adv)", "form": "Remarkably", "ko": "놀랍게도", "ex": "Remarkably, nobody was hurt in the accident."},
+{"en": "crowded (adj)", "form": "crowded", "ko": "붐비는, 빽빽한", "ex": "The train was so crowded that I had to stand."},
+{"en": "neighbouring (adj)", "form": "neighbouring", "ko": "이웃의, 인접한", "ex": "We often visit the neighbouring town for its market."},
+{"en": "the same size as sth", "form": "the same size as", "ko": "~와 같은 크기인", "ex": "My room is about the same size as yours."},
+{"en": "detect (v)", "form": "detects", "ko": "감지하다, 탐지하다", "ex": "This app detects when you fall asleep."},
+{"en": "mysterious (adj)", "form": "mysterious", "ko": "불가사의한, 신비한", "ex": "A mysterious letter arrived at our house yesterday."},
+{"en": "discover (v)", "form": "discover", "ko": "발견하다", "ex": "Scientists hope to discover new species in the forest."},
+{"en": "be due to do sth", "form": "due to", "ko": "~할 예정이다", "ex": "The new library is due to open next month."}
+],
+"questions": [
+{"q": "What did Jared Isaacman say about the Carina image?", "opts": ["It was the best image Roman will ever take", "It was fairly small by Roman's standards", "It took several months to make"], "a": 1, "why_ko": "로먼의 기준으로는 꽤 작은(fairly small) 이미지라고 했어요."},
+{"q": "How is Roman different from Hubble?", "opts": ["It can see a much wider area of the sky", "It has a much bigger mirror", "It only takes black-and-white pictures"], "a": 0, "why_ko": "거울 크기는 같지만 훨씬 넓은 하늘을 볼 수 있어요."},
+{"q": "When will regular science work begin?", "opts": ["Next summer", "In 22 years", "In early January"], "a": 2, "why_ko": "정규 과학 관측은 1월 초(early January)에 시작될 예정이에요."}
+]
+},
+"writingTitle": "비 오는 화요일과 250만 개의 별",
+"writing": [
+{"ko": "화요일 아침, 나는 알람이 울리기도 전에 창문을 두드리는 빗소리에 잠이 깼다.", "hint": "be woken up by the sound of rain · before my alarm went off"},
+{"ko": "언니와 함께 사는 작은 아파트에서 나는 아침을 먹으며 영어 뉴스를 들었다.", "hint": "In the small flat (that) I share with · while having breakfast"},
+{"ko": "도쿄가 1875년 이후 가장 비가 많이 온 해를 기록했다는 소식이 나왔다.", "hint": "The news said that ... had had its wettest year since"},
+{"ko": "언니는 올해 서울도 유난히 비가 많이 왔다고 말했다.", "hint": "reported speech · it had been unusually rainy"},
+{"ko": "나는 우산을 챙겨서 평소보다 일찍 집을 나섰다.", "hint": "take an umbrella · leave home earlier than usual"},
+{"ko": "버스 안에서 나는 감비아 사람들이 구슬을 통에 넣어 투표한다는 기사를 읽었다.", "hint": "an article saying that · by dropping marbles into drums"},
+{"ko": "나는 그렇게 특이한 투표 방법에 대해 한 번도 들어 본 적이 없었다.", "hint": "past perfect: had never heard of such an unusual way of"},
+{"ko": "첫 수업이 끝난 후, 나는 친구 유나와 도서관 카페에서 만났다.", "hint": "After my first class · meet sb at the library café"},
+{"ko": "천문학 동아리 회원인 유나는 NASA의 새 망원경이 찍은 사진을 보여 주었다.", "hint": "relative clause: who is a member of · photos taken by"},
+{"ko": "사진 한 장에 250만 개의 별이 담겨 있다는 것이 믿기지 않았다.", "hint": "I couldn't believe that · contain 2.5 million stars"},
+{"ko": "유나는 그 망원경이 허블보다 훨씬 더 넓은 하늘을 볼 수 있다고 설명했다.", "hint": "explain that · a much wider area of the sky than"},
+{"ko": "만약 내가 과학자라면, 다른 행성에 사는 생명체를 찾아보고 싶을 것이다.", "hint": "second conditional: If I were ..., I would like to look for"},
+{"ko": "유나는 다음 주 토요일에 동아리에서 별 보기 행사가 있다고 말했다.", "hint": "there is going to be · a stargazing event"},
+{"ko": "나는 날씨가 맑으면 함께 가겠다고 약속했다.", "hint": "promise · first conditional: if the sky is clear"},
+{"ko": "오후에는 중학생에게 영어를 가르치는 과외를 하러 갔다.", "hint": "go to give a private English lesson to a middle school student"},
+{"ko": "그 학생은 비 때문에 축구를 못 해서 기분이 좋지 않았다.", "hint": "be in a bad mood because · couldn't play ... because of"},
+{"ko": "나는 그에게 우주 사진을 보여 주면서 영어 단어 몇 개를 가르쳐 주었다.", "hint": "while showing him · teach sb a few words"},
+{"ko": "사진을 본 후에 그는 평소보다 훨씬 더 열심히 공부했다.", "hint": "After + -ing · much harder than usual"},
+{"ko": "집에 돌아오는 길에 비가 그치고 구름 사이로 별 하나가 보였다.", "hint": "On my way home · stop raining · could be seen (passive) between the clouds"},
+{"ko": "그 작은 별을 바라보며, 나는 벌써 다음 주 토요일이 기다려졌다.", "hint": "While looking at · be already looking forward to"}
+],
+"c1": {
+"listening": {
+"title": "Barrow secures a third term in the Gambia · Pro-reunification party tops Northern Cyprus poll · Nigeria declared Ebola-free · Tokyo logs its wettest year on record",
+"script": [
+"Good morning. Here is the news.",
+"Adama Barrow has won a third term as president of the Gambia, despite having once pledged to step down after two.",
+"According to the electoral commission, he took around thirty-nine per cent of the vote, ahead of the main opposition candidate, Ousainou Darboe, on roughly thirty-four per cent.",
+"Attempts by his government to write a two-term limit into the constitution have twice foundered in parliament, a failure Mr Barrow attributes to the opposition.",
+"Rising food prices, prolonged power cuts and youth unemployment have fuelled frustration in the small West African nation.",
+"In Northern Cyprus, the centre-left Republican Turkish Party, which favours reunifying the island, has topped the poll in Sunday's parliamentary election.",
+"It won twenty-five of the fifty seats, leaving it one short of an outright majority, while the nationalist party of the outgoing prime minister trailed with eighteen.",
+"The result comes just days before a meeting in New York between the United Nations secretary-general and the leaders of the island's two communities.",
+"Nigeria has been declared free of Ebola, forty-two days after its sole patient left the country.",
+"The patient, a Swiss woman who had contracted the virus in Uganda, was evacuated to Switzerland in October and has since recovered.",
+"The head of the World Health Organization credited health workers and public vigilance, while warning that fighting in the east of the Democratic Republic of the Congo had made the outbreak there nearly impossible to contain.",
+"And central Tokyo has recorded its wettest year since records began in eighteen seventy-five.",
+"Japan's weather agency said rainfall in the capital had reached two thousand two hundred and thirty millimetres, eclipsing a high set in nineteen thirty-eight.",
+"It has been a year of extremes: September alone brought nearly three times its usual rainfall, and the city endured an unprecedented thirty-seven consecutive days of rain.",
+"That's the news for today."
+],
+"sources": [
+{"name": "Al Jazeera, 6 Dec 2026", "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"},
+{"name": "France 24 (AFP), 7 Dec 2026", "url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election"},
+{"name": "Al Jazeera, 7 Dec 2026", "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection"},
+{"name": "France 24 (AFP), 8 Dec 2026", "url": "https://www.france24.com/en/live-news/20261208-central-tokyo-logs-record-annual-rainfall-japan-weather-agency"}
+],
+"vocab": [
+{"en": "pledge (v)", "form": "pledged", "ko": "서약하다, 공약하다", "ex": "The minister pledged to cut hospital waiting times."},
+{"en": "founder (v)", "form": "foundered", "ko": "(계획 등이) 좌초되다, 실패하다", "ex": "Peace talks foundered over the question of borders."},
+{"en": "attribute sth to sth", "form": "attributes", "ko": "~을 ~의 탓(덕)으로 돌리다", "ex": "She attributes her success to sheer persistence."},
+{"en": "fuel (v)", "form": "fuelled", "ko": "(감정·상황을) 부채질하다, 키우다", "ex": "Rumours of job cuts have fuelled anxiety among staff."},
+{"en": "favour (v)", "form": "favours", "ko": "지지하다, 선호하다", "ex": "The new mayor favours cheaper public transport."},
+{"en": "top the poll", "form": "topped the poll", "ko": "득표 1위를 하다", "ex": "The young candidate topped the poll in her home town."},
+{"en": "outright (adj)", "form": "outright", "ko": "완전한, 명백한", "ex": "No party won an outright majority in the last election."},
+{"en": "trail (v)", "form": "trailed", "ko": "(경쟁에서) 뒤처지다", "ex": "The home side trailed by two goals at half-time."},
+{"en": "contract (v)", "form": "contracted", "ko": "(병에) 걸리다", "ex": "He contracted malaria while travelling in the region."},
+{"en": "vigilance (n)", "form": "vigilance", "ko": "경계, 조심", "ex": "Police have urged vigilance during the holiday season."},
+{"en": "eclipse (v)", "form": "eclipsing", "ko": "능가하다, 넘어서다", "ex": "The film is fast eclipsing last year's box-office hit."},
+{"en": "unprecedented (adj)", "form": "unprecedented", "ko": "전례 없는", "ex": "The storm caused unprecedented disruption to air travel."}
+],
+"questions": [
+{"q": "What does the bulletin imply about Mr Barrow's third term?", "opts": ["It contradicts an earlier promise he made", "It was won by a landslide", "It was rejected by the electoral commission"], "a": 0, "why_ko": "두 번만 하고 물러나겠다고 공약했었기(pledged) 때문에 약속과 어긋나요."},
+{"q": "Why is the timing of the Northern Cyprus result significant?", "opts": ["It coincides with a new tax", "It comes shortly before a meeting with the UN secretary-general", "It delays the next election"], "a": 1, "why_ko": "며칠 뒤 유엔 사무총장과 양측 지도자의 뉴욕 회담이 예정되어 있어요."},
+{"q": "What is the purpose of mentioning the Democratic Republic of the Congo?", "opts": ["To show that Nigeria's outbreak began there", "To praise Congolese health workers", "To contrast Nigeria's success with a far harder situation elsewhere"], "a": 2, "why_ko": "전투 때문에 확산 억제가 거의 불가능한 콩고와 나이지리아의 성공을 대비시켜요."}
+]
+},
+"reading": {
+"title": "A Wider Eye on the Cosmos: Roman Telescope Unveils Its First Views",
+"lead": "NASA's $4.3 billion survey telescope has delivered its debut science images, and if the agency is to be believed, the best is yet to come.",
+"paras": [
+"Space agencies rarely undersell their own achievements, yet NASA went out of its way this week to suggest that the pictures it had just unveiled offered only a modest foretaste of what lies ahead. The seven images, the first science observations from the Nancy Grace Roman Space Telescope, were presented on 7 December at the American Geophysical Union's meeting in San Francisco, a little over three months after the observatory was carried into space aboard a SpaceX Falcon Heavy rocket.",
+"The headline image captures the so-called Cosmic Cliffs, part of the Carina Nebula, a vast cloud of gas and dust some 7,600 light-years from Earth. Stitched together from 1.3 billion pixels and featuring roughly 2.5 million stars, it was assembled in around nine hours, yet NASA's administrator, Jared Isaacman, characterised it as relatively modest by the telescope's own standards. The other images range from a mosaic of the crowded heart of the Milky Way, comprising about 300 million stars drawn from 28 separate fields of view, to a portrait of the Large Magellanic Cloud, a small galaxy lying around 163,000 light-years away.",
+"What sets Roman apart is less the sharpness of its vision than its breadth. Its primary mirror, 2.4 metres across, matches Hubble's and was handed to NASA by the National Reconnaissance Office, a US intelligence agency, back in 2011. Yet its field of view is at least a hundredfold larger than Hubble's, and it can scan the sky more than 1,000 times faster. Whereas Hubble and the James Webb Space Telescope zoom in on individual objects, Roman is designed to map vast swathes of the cosmos, picking out targets that its more narrowly focused counterparts can then study in detail.",
+"Its scientific ambitions are correspondingly broad. Equipped with a 300-megapixel infrared camera capable of imaging a patch of sky larger than the full Moon, it is expected to help astronomers get to grips with dark matter and dark energy, the unseen ingredients of the universe that continue to baffle cosmologists. A second instrument, known as a coronagraph, blocks the glare of individual stars so that faint planets orbiting them can be glimpsed, and NASA believes the mission could uncover more than 100,000 worlds beyond our solar system.",
+"The project has had a long gestation. Conceived in 2010 under the far less evocative name WFIRST, it was renamed in 2020 in honour of Nancy Grace Roman. Now stationed about 1.5 million kilometres from Earth, the 42-foot observatory carries enough fuel to keep operating for at least 22 years.",
+"Routine science operations are scheduled to begin in early January. If the first images are anything to go by, Julie McEnery, the mission's senior project scientist, may well be right that the universe has a richer imagination than those who study it."
+],
+"sources": [
+{"name": "Space.com, 7 Dec 2026", "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"},
+{"name": "ABC News, 7 Dec 2026", "url": "https://abcnews.com/US/nasa-unveils-1st-images-new-roman-space-telescope/story?id=138730361"}
+],
+"vocab": [
+{"en": "undersell (v)", "form": "undersell", "ko": "과소평가하다, 낮춰 말하다", "ex": "Don't undersell your skills in the interview."},
+{"en": "go out of one's way to do sth", "form": "went out of its way", "ko": "일부러 애써 ~하다", "ex": "The council went out of its way to consult local residents."},
+{"en": "foretaste (n)", "form": "foretaste", "ko": "예고편, 맛보기", "ex": "The warm weekend was a foretaste of summer."},
+{"en": "stitch sth together", "form": "Stitched together", "ko": "(여러 조각을) 이어 붙이다", "ex": "Stitched together from old interviews, the documentary feels surprisingly fresh."},
+{"en": "characterise sth as sth", "form": "characterised", "ko": "~을 ~라고 규정하다, 묘사하다", "ex": "Critics characterised the plan as reckless."},
+{"en": "breadth (n)", "form": "breadth", "ko": "폭, 넓이, 범위", "ex": "The breadth of her knowledge impressed the panel."},
+{"en": "swathe (n)", "form": "swathes", "ko": "넓은 지역, 광범위한 부분", "ex": "Wildfires have destroyed huge swathes of forest."},
+{"en": "counterpart (n)", "form": "counterparts", "ko": "상대, 대응하는 것", "ex": "The minister met his European counterparts in Brussels."},
+{"en": "correspondingly (adv)", "form": "correspondingly", "ko": "그에 상응하여", "ex": "The risks are high, and the rewards are correspondingly large."},
+{"en": "baffle (v)", "form": "baffle", "ko": "당혹스럽게 하다, 어리둥절하게 하다", "ex": "The disappearance continues to baffle investigators."},
+{"en": "glimpse (v)", "form": "glimpsed", "ko": "언뜻 보다", "ex": "We glimpsed a deer between the trees."},
+{"en": "gestation (n)", "form": "gestation", "ko": "(계획 등의) 준비 기간, 구상 기간", "ex": "The novel had a long gestation of nearly ten years."}
+],
+"questions": [
+{"q": "Why does the writer mention Isaacman's comment about the Carina image?", "opts": ["To suggest that far more impressive images are expected", "To criticise the image's poor quality", "To explain why the image took so long"], "a": 0, "why_ko": "이 정도도 로먼 기준으로는 소박하다는 말은 앞으로 더 대단한 이미지가 나올 것임을 암시해요."},
+{"q": "According to the article, what chiefly distinguishes Roman from Hubble?", "opts": ["A larger mirror", "The width of sky it can survey", "Its closer orbit to Earth"], "a": 1, "why_ko": "거울 크기는 같고, 차이는 시야의 넓이(breadth)라고 했어요."},
+{"q": "What is the tone of the final paragraph?", "opts": ["Sceptical", "Indifferent", "Quietly enthusiastic"], "a": 2, "why_ko": "첫 이미지를 보면 우주가 더 풍부한 상상력을 지녔다는 말이 맞을 수 있다며 조용히 기대감을 드러내요."}
+]
+},
+"writingTitle": "발표 준비로 늦어진 월요일 밤",
+"writing": [
+{"ko": "월요일 밤, 나는 국제정치 세미나 발표를 준비하느라 학과 휴게실에 남아 있었다.", "hint": "participle: stay behind in the department lounge, preparing for"},
+{"ko": "발표 주제는 '선거가 민주주의를 보장하는가'였는데, 마침 감비아 대선 결과가 막 발표된 참이었다.", "hint": "As luck would have it · had just been announced"},
+{"ko": "두 번만 연임하겠다고 약속했던 대통령이 세 번째 임기를 따냈다는 사실이 아이러니하게 느껴졌다.", "hint": "It struck me as ironic that a president who had pledged ... should have won"},
+{"ko": "같이 발표를 맡은 태양이는 그 결과를 개헌 실패라는 맥락에서 봐야 한다고 주장했다.", "hint": "argue that ... should be seen in the context of"},
+{"ko": "의회가 개헌안을 통과시켰더라면 이런 논란은 애초에 없었을 것이라는 게 그의 생각이었다.", "hint": "inverted third conditional: Had parliament passed ..., there would have been no"},
+{"ko": "반면 내 관심을 끈 것은 구슬로 투표하는 감비아의 독특한 방식이었다.", "hint": "cleft: What caught my attention, by contrast, was"},
+{"ko": "글을 읽지 못하는 유권자를 위해 만들어진 그 방식이 지금까지 쓰이고 있다는 점이 인상적이었다.", "hint": "participle: Designed for voters who could not read, the system ... still in use"},
+{"ko": "이어서 우리는 북키프로스 총선 결과를 사례로 추가할지를 두고 한참 고민했다.", "hint": "agonise over whether to add ... as a case study"},
+{"ko": "통일을 지지하는 정당이 1위를 차지했다는 점은 분단국가에서 온 우리에게 남다르게 다가왔다.", "hint": "For us, coming from a divided country, ... resonated in a particular way"},
+{"ko": "자정 무렵, 간호사인 어머니에게서 아직 안 자냐는 문자가 왔다.", "hint": "Around midnight · a text from my mother, a nurse, asking whether I was still up"},
+{"ko": "나는 어머니에게 나이지리아가 에볼라 종식을 선언했다는 뉴스를 보셨냐고 물었다.", "hint": "ask whether she had seen · declare itself free of"},
+{"ko": "어머니는 환자가 단 한 명뿐이었더라도 의료진은 한시도 마음을 놓을 수 없었을 거라고 답하셨다.", "hint": "even if there had been only one patient · could not have let their guard down"},
+{"ko": "나는 WHO 사무총장이 의료진과 시민들의 경계심을 칭찬했다는 이야기를 전해 드렸다.", "hint": "pass on · credit health workers and the public's vigilance"},
+{"ko": "어머니는 바로 이런 소식이 힘든 일을 버티게 해 준다고 하셨다.", "hint": "cleft: it is news like this that keeps sb going"},
+{"ko": "문자를 주고받다 보니, 어머니가 밤새 병원에서 일하던 날들을 내가 제대로 헤아린 적이 없었다는 생각이 들었다.", "hint": "It dawned on me that I had never fully appreciated"},
+{"ko": "발표 준비를 계속하느니 차라리 집에 가서 어머니 얼굴을 보는 게 낫겠다 싶었다.", "hint": "would rather + bare infinitive ... than"},
+{"ko": "태양이도 지쳤던지, 남은 부분은 내일 아침에 마무리하자는 내 제안에 흔쾌히 동의했다.", "hint": "concessive/inference: Tired as he must have been · readily agree to"},
+{"ko": "휴게실 불을 끄고 나오니, 차가운 밤공기 속에서 별들이 유난히 선명하게 보였다.", "hint": "Having switched off · strikingly clear in the cold night air"},
+{"ko": "별빛을 올려다보며, 먼 나라의 뉴스도 결국 누군가의 일상과 맞닿아 있다는 것을 다시금 깨달았다.", "hint": "participle: Gazing up at ..., I was reminded that ... is bound up with"},
+{"ko": "다음 날 발표를 바로 그 생각으로 시작하기로 마음먹고, 나는 집으로 가는 버스에 올랐다.", "hint": "participle: Resolving to open ... with that very thought, I"}
+]
+}
+}
