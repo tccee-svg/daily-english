@@ -1,0 +1,217 @@
+{
+ "date": "2026-12-10",
+ "listening": {
+  "title": "Samsung agrees record deal for US cooling firm · Far-right AfD to lead a German state · Switzerland elects a new minister",
+  "script": [
+   "Hello, here is today's news.",
+   "South Korea's Samsung Electronics has agreed to buy the American company Modexus Solutions for about fourteen and a half billion dollars.",
+   "Modexus makes cooling systems, which stop the powerful computers in data centres from overheating.",
+   "It will be the biggest purchase in Samsung's history, much larger than its eight-billion-dollar deal for Harman International in twenty seventeen.",
+   "Samsung said it wanted to expand its cooling business for data centres that run artificial intelligence.",
+   "After the news, Modexus shares jumped by more than twenty-three per cent, while Samsung's shares fell by two and a half per cent.",
+   "The deal is expected to be completed in the middle of twenty twenty-seven.",
+   "In Germany, the far-right party Alternative for Germany, or AfD, will lead a state government for the first time.",
+   "On Tuesday, lawmakers in Saxony-Anhalt elected the party's Ulrich Siegmund as state premier in a second round of voting.",
+   "He received forty-four of the eighty-three votes, which suggests that a few members of other parties secretly supported him.",
+   "Chancellor Friedrich Merz called it a profound turning point, and protesters clashed with police in the city of Magdeburg.",
+   "In Switzerland, parliament has elected Marco Chiesa to the Federal Council, the country's seven-member government.",
+   "He will replace Guy Parmelin, who is stepping down at the end of the year.",
+   "For the first time, two of the seven ministers will come from Ticino, the Italian-speaking part of the country.",
+   "That's the news for today."
+  ],
+  "sources": [
+   {"name": "CNBC, 9 Dec 2026", "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"},
+   {"name": "The Korea Times, 9 Dec 2026", "url": "https://www.koreatimes.co.kr/business/companies/20261209/samsung-to-acquire-data-center-cooling-system-firm-modexus-in-largest-deal"},
+   {"name": "Al Jazeera, 8 Dec 2026", "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"},
+   {"name": "Euronews, 8 Dec 2026", "url": "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests"},
+   {"name": "Reuters via Yahoo News, 9 Dec 2026", "url": "https://www.yahoo.com/news/world/articles/swiss-elect-marco-chiesa-winger-085938270.html"}
+  ],
+  "vocab": [
+   {"en": "agree to do sth", "form": "agreed to", "ko": "~하기로 합의하다, 동의하다", "ex": "My brother agreed to help me move house."},
+   {"en": "overheat (v)", "form": "overheating", "ko": "과열되다", "ex": "My laptop keeps overheating when I play games."},
+   {"en": "purchase (n)", "form": "purchase", "ko": "구매, 매입", "ex": "A new bike was my biggest purchase this year."},
+   {"en": "expand (v)", "form": "expand", "ko": "확장하다, 넓히다", "ex": "The café wants to expand into the shop next door."},
+   {"en": "share (n)", "form": "shares", "ko": "주식", "ex": "She bought shares in a small technology company."},
+   {"en": "jump (v)", "form": "jumped", "ko": "급등하다, 뛰어오르다", "ex": "Ticket sales jumped after the band appeared on TV."},
+   {"en": "complete (v)", "form": "completed", "ko": "완료하다, 마무리하다", "ex": "The new bridge will be completed next year."},
+   {"en": "for the first time", "form": "for the first time", "ko": "처음으로", "ex": "I tried kimchi pancakes for the first time last night."},
+   {"en": "elect (v)", "form": "elected", "ko": "선출하다", "ex": "Our class elected Minji as its leader."},
+   {"en": "secretly (adv)", "form": "secretly", "ko": "몰래, 비밀리에", "ex": "He secretly planned a party for his sister."},
+   {"en": "clash with sb", "form": "clashed with", "ko": "~와 충돌하다", "ex": "Fans clashed with police outside the stadium."},
+   {"en": "step down", "form": "stepping down", "ko": "(자리에서) 물러나다", "ex": "Our coach is stepping down after ten years."}
+  ],
+  "questions": [
+   {"q": "What does Modexus make?", "opts": ["Computer chips", "Cooling systems for data centres", "Electric cars"], "a": 1, "why_ko": "데이터 센터의 컴퓨터가 과열되지 않게 하는 냉각 시스템(cooling systems)을 만들어요."},
+   {"q": "What happened to Samsung's shares after the news?", "opts": ["They fell by two and a half per cent", "They rose by twenty-three per cent", "They did not change"], "a": 0, "why_ko": "모덱서스 주가는 올랐지만 삼성 주가는 2.5% 떨어졌어요."},
+   {"q": "Who will Marco Chiesa replace?", "opts": ["Ulrich Siegmund", "Friedrich Merz", "Guy Parmelin"], "a": 2, "why_ko": "연말에 물러나는 기 파르믈랭(Guy Parmelin)의 자리를 이어받아요."}
+  ]
+ },
+ "reading": {
+  "title": "A Soup Dish Worth Sixteen Million Dollars",
+  "lead": "An 18th-century silver soup dish covered in tiny animals and vegetables has become the most expensive silver object ever sold at auction.",
+  "paras": [
+   "A silver dish made for serving soup has set a new world record at auction. On 1 December, it was sold at Christie's in London for £12.1 million, or about $15.9 million. Experts had expected it to sell for much less, but the bidding went on for around 15 minutes. Christie's has not said who bought it.",
+   "This kind of large covered bowl is called a tureen. This one was made in Paris in the 1730s by Juste-Aurèle Meissonnier, a French goldsmith and designer. He worked in the rococo style, a decorative style that was popular in 18th-century Europe and used lots of curves and shapes from nature.",
+   "What makes the tureen special is its decoration. The bowl is shaped like a shell, and its lid is covered with silver models of a duck, a crab, a fish, an oyster and a snail, which are surrounded by artichokes and other vegetables. Even the handles are made to look like celery, onions and carrot leaves. The whole piece weighs about 20 kilograms and is more than 45 centimetres long.",
+   "The tureen has had several famous owners. It was ordered by a British duke, and later it was owned by Russian statesmen and by the American banker J.P. Morgan. This time, it was sold by the family of two wealthy Argentine collectors. Meissonnier actually made two matching tureens, and the other one has been in the Cleveland Museum of Art in the United States since 1977.",
+   "According to reports, no silver object has ever sold for more at auction. That is not bad for a dish that was made simply to serve soup!"
+  ],
+  "sources": [
+   {"name": "AP via KSL, 2 Dec 2026", "url": "https://www.ksl.com/article/51649309/a-silver-soup-dish-smashes-records-and-sells-for-almost-16m-at-auction"},
+   {"name": "AP via CTV News, 2 Dec 2026", "url": "https://www.ctvnews.ca/lifestyle/article/a-silver-soup-dish-smashes-records-and-sells-for-almost-us16-million-at-auction/"},
+   {"name": "Enfilade, 9 Dec 2026", "url": "https://enfilade18thc.com/2026/12/09/at-christies-meissonnier-silver-tureen-sells-for-12-million"}
+  ],
+  "vocab": [
+   {"en": "set a record", "form": "set a new world record", "ko": "기록을 세우다", "ex": "The runner set a new world record in Tokyo."},
+   {"en": "auction (n)", "form": "auction", "ko": "경매", "ex": "They sold their grandmother's ring at an auction."},
+   {"en": "expect sth to do sth", "form": "expected", "ko": "~할 것으로 예상하다", "ex": "We expected the film to be boring, but it was great."},
+   {"en": "bidding (n)", "form": "bidding", "ko": "입찰, 호가 경쟁", "ex": "The bidding started at fifty dollars."},
+   {"en": "decorative (adj)", "form": "decorative", "ko": "장식적인, 장식용의", "ex": "She bought some decorative plates for the kitchen."},
+   {"en": "be shaped like sth", "form": "shaped like", "ko": "~ 모양이다", "ex": "The cake was shaped like a football."},
+   {"en": "be covered with sth", "form": "covered with", "ko": "~로 덮여 있다", "ex": "The hills were covered with snow."},
+   {"en": "be surrounded by sth", "form": "surrounded by", "ko": "~에 둘러싸여 있다", "ex": "The house is surrounded by tall trees."},
+   {"en": "weigh (v)", "form": "weighs", "ko": "무게가 ~이다", "ex": "My suitcase weighs twenty kilograms."},
+   {"en": "wealthy (adj)", "form": "wealthy", "ko": "부유한", "ex": "A wealthy businessman paid for the new hospital."},
+   {"en": "matching (adj)", "form": "matching", "ko": "짝을 이루는, 똑같은", "ex": "The twins wore matching jackets."},
+   {"en": "according to sth", "form": "According to", "ko": "~에 따르면", "ex": "According to the forecast, it will snow tomorrow."}
+  ],
+  "questions": [
+   {"q": "How long did the bidding last?", "opts": ["About five minutes", "About fifteen minutes", "About an hour"], "a": 1, "why_ko": "입찰 경쟁이 약 15분 동안(around 15 minutes) 이어졌어요."},
+   {"q": "What do the tureen's handles look like?", "opts": ["Vegetables", "Gold coins", "Birds"], "a": 0, "why_ko": "손잡이는 셀러리, 양파, 당근 잎 모양으로 만들어졌어요."},
+   {"q": "Where is the second matching tureen?", "opts": ["In a private home in Argentina", "At Christie's in London", "In a museum in Cleveland"], "a": 2, "why_ko": "짝을 이루는 다른 하나는 1977년부터 클리블랜드 미술관에 있어요."}
+  ]
+ },
+ "writingTitle": "오빠와 함께한 목요일 저녁",
+ "writing": [
+  {"ko": "목요일 저녁, 나는 기말 과제를 끝내고 오랜만에 오빠와 저녁을 먹었다.", "hint": "After finishing my end-of-term assignment · for the first time in ages"},
+  {"ko": "오빠는 2년 전부터 반도체 회사에서 엔지니어로 일하고 있다.", "hint": "present perfect continuous: has been working as ... for two years"},
+  {"ko": "식당에서 오빠는 삼성이 미국의 냉각 시스템 회사를 산다는 뉴스를 이야기해 주었다.", "hint": "tell me about the news that · agree to buy · cooling systems"},
+  {"ko": "나는 컴퓨터를 식히는 것이 왜 그렇게 중요한지 물었다.", "hint": "reported question: I asked why cooling ... was so important"},
+  {"ko": "오빠는 인공지능을 위한 데이터 센터가 엄청난 열을 낸다고 설명했다.", "hint": "explain that · produce a huge amount of heat"},
+  {"ko": "컴퓨터가 너무 뜨거워지면 제대로 작동하지 않을 거라고 했다.", "hint": "reported first conditional: if computers got too hot, they wouldn't work properly"},
+  {"ko": "그 말을 듣자 시험 기간에 자꾸 꺼지던 내 낡은 노트북이 생각났다.", "hint": "remind me of · my old laptop, which kept switching off"},
+  {"ko": "우리는 김이 나는 순두부찌개를 먹으며 독일 선거 이야기도 했다.", "hint": "while eating steaming soft tofu stew · also talk about"},
+  {"ko": "오빠는 극우 정당이 처음으로 주 정부를 이끌게 되었다는 사실에 놀랐다고 말했다.", "hint": "be surprised that · a far-right party · lead a state government for the first time"},
+  {"ko": "식사가 끝난 후, 오빠는 내게 재미있는 기사를 하나 보여 주었다.", "hint": "After the meal · show me an interesting article"},
+  {"ko": "그것은 1,600만 달러에 팔린 은 수프 그릇에 관한 기사였다.", "hint": "passive + relative clause: a silver soup dish that was sold for"},
+  {"ko": "그릇 뚜껑 위의 오리와 게는 진짜처럼 보이도록 만들어져 있었다.", "hint": "passive: be made to look real · duck, crab, lid"},
+  {"ko": "나는 그렇게 비싼 그릇으로 수프를 먹는다면 너무 긴장돼서 맛도 모를 거라고 말했다.", "hint": "second conditional: If I ate ..., I would be too nervous to taste"},
+  {"ko": "오빠는 웃으면서 엄마의 낡은 냄비가 그 그릇보다 훨씬 더 소중하다고 말했다.", "hint": "laugh · much more precious than"},
+  {"ko": "그러고 보니 엄마의 된장국을 먹어 본 지 한 달이 넘었다.", "hint": "It has been more than a month since I last ..."},
+  {"ko": "그래서 우리는 이번 주말에 함께 부모님 댁에 가기로 했다.", "hint": "decide to visit our parents' house together"},
+  {"ko": "집에 돌아오는 길에 눈이 내리기 시작했다.", "hint": "On the way home · it started to snow"},
+  {"ko": "오빠는 내가 감기에 걸리지 않도록 자기 목도리를 내 목에 둘러 주었다.", "hint": "so that I wouldn't catch a cold · wrap his scarf around my neck"},
+  {"ko": "그 순간 나는 오빠가 있어서 정말 다행이라고 생각했다.", "hint": "At that moment · feel lucky to have"},
+  {"ko": "다음 주 시험은 여전히 걱정되지만, 오늘 밤만큼은 마음이 따뜻했다.", "hint": "Although I'm still worried about ... · tonight, at least"}
+ ],
+ "c1": {
+  "listening": {
+   "title": "Samsung strikes its biggest-ever deal · AfD takes power in a German state · Swiss parliament picks a new minister",
+   "script": [
+    "Good morning. Here is the news.",
+    "Samsung Electronics has struck a deal to acquire the American cooling specialist Modexus Solutions for around fourteen and a half billion dollars, the largest takeover in the South Korean giant's history.",
+    "Formerly known as Modine, Modexus produces the air and liquid cooling equipment that keeps power-hungry data centres running.",
+    "The acquisition dwarfs Samsung's eight-billion-dollar purchase of Harman International in twenty seventeen, and builds on its takeover of the German firm FläktGroup.",
+    "Its chief executive described cooling as essential to the company's future growth, as the race to build infrastructure for artificial intelligence gathers pace.",
+    "Investors gave the deal a mixed reception: Modexus shares soared by more than twenty-three per cent in after-hours trading, while Samsung's slipped by two and a half per cent, with one analyst suggesting that the premium was on the generous side.",
+    "Subject to approval by shareholders and regulators, the deal is expected to close in the middle of twenty twenty-seven.",
+    "In Germany, a far-right party is to lead a state government for the first time since the Second World War.",
+    "Ulrich Siegmund of the Alternative for Germany was elected premier of Saxony-Anhalt on Tuesday, having fallen just short in the first round of a secret ballot.",
+    "His forty-four votes in the eighty-three-seat chamber exceeded his party's own number of seats by five, implying that a handful of lawmakers from rival parties had quietly backed him.",
+    "The result, which Chancellor Friedrich Merz described as a profound turning point, sparked clashes between protesters and police in the state capital, Magdeburg.",
+    "Analysts say it shows that the so-called firewall, the refusal of mainstream parties to cooperate with the AfD, is beginning to crumble.",
+    "In Switzerland, parliament has elected Marco Chiesa, a former leader of the right-wing Swiss People's Party, to the seven-member Federal Council.",
+    "He was preferred to the party's parliamentary leader, Thomas Aeschi, whose candidacy had been overshadowed by a scuffle with police in twenty twenty-four.",
+    "Mr Chiesa, who will succeed Guy Parmelin at the end of the year, is regarded as a more conciliatory figure at a time when Switzerland is weighing closer ties with the European Union.",
+    "His election means that Ticino, the Italian-speaking south, will have two ministers for the first time, while French speakers will hold just one seat for the first time in over fifty years.",
+    "That's the news for today."
+   ],
+   "sources": [
+    {"name": "CNBC, 9 Dec 2026", "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"},
+    {"name": "The Korea Times, 9 Dec 2026", "url": "https://www.koreatimes.co.kr/business/companies/20261209/samsung-to-acquire-data-center-cooling-system-firm-modexus-in-largest-deal"},
+    {"name": "Benzinga, 9 Dec 2026", "url": "https://www.benzinga.com/markets/tech/26/12/63982549/samsung-agrees-to-buy-modexus-data-center-cooling-deal-shares-skyrocket"},
+    {"name": "Al Jazeera, 8 Dec 2026", "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"},
+    {"name": "Euronews, 8 Dec 2026", "url": "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests"},
+    {"name": "Reuters via Yahoo News, 9 Dec 2026", "url": "https://www.yahoo.com/news/world/articles/swiss-elect-marco-chiesa-winger-085938270.html"}
+   ],
+   "vocab": [
+    {"en": "strike a deal", "form": "struck a deal", "ko": "거래를 성사시키다, 합의하다", "ex": "The two firms struck a deal after months of talks."},
+    {"en": "power-hungry (adj)", "form": "power-hungry", "ko": "전력을 많이 소모하는", "ex": "Older fridges are surprisingly power-hungry machines."},
+    {"en": "dwarf (v)", "form": "dwarfs", "ko": "작아 보이게 하다, 압도하다", "ex": "The new stadium dwarfs the old one."},
+    {"en": "build on sth", "form": "builds on", "ko": "~을 발판으로 삼다, ~을 토대로 하다", "ex": "The sequel builds on the success of the first film."},
+    {"en": "gather pace", "form": "gathers pace", "ko": "속도가 붙다, 탄력을 받다", "ex": "The campaign gathers pace as the election approaches."},
+    {"en": "a mixed reception", "form": "mixed reception", "ko": "엇갈린 반응", "ex": "The new album received a mixed reception from critics."},
+    {"en": "slip (v)", "form": "slipped", "ko": "(수치가) 소폭 하락하다", "ex": "Sales slipped slightly in the third quarter."},
+    {"en": "subject to sth", "form": "Subject to", "ko": "~을 조건으로, ~에 따라", "ex": "Subject to approval, the work will start in May."},
+    {"en": "imply (v)", "form": "implying", "ko": "암시하다, 시사하다", "ex": "He left early, implying that he was bored."},
+    {"en": "spark (v)", "form": "sparked", "ko": "촉발하다, 불러일으키다", "ex": "The decision sparked protests across the country."},
+    {"en": "crumble (v)", "form": "crumble", "ko": "무너지다, 허물어지다", "ex": "Support for the plan began to crumble."},
+    {"en": "conciliatory (adj)", "form": "conciliatory", "ko": "회유적인, 화해를 추구하는", "ex": "The minister struck a conciliatory tone."}
+   ],
+   "questions": [
+    {"q": "What does the bulletin suggest about how investors viewed the Samsung deal?", "opts": ["They welcomed it without reservation", "Some felt Samsung was paying a lot", "They expected it to be blocked"], "a": 1, "why_ko": "삼성 주가는 떨어졌고, 한 분석가는 프리미엄이 후하다고(on the generous side) 했어요."},
+    {"q": "What can be inferred from Mr Siegmund's forty-four votes?", "opts": ["Some lawmakers outside his party supported him", "All AfD members abstained", "The vote will have to be repeated"], "a": 0, "why_ko": "당 의석보다 5표가 많으니 다른 당 의원 몇 명이 몰래 지지했다는 뜻이에요."},
+    {"q": "Why does the bulletin mention Thomas Aeschi's scuffle with police?", "opts": ["To show that Mr Chiesa has a criminal record", "To explain Switzerland's ties with the EU", "To suggest why parliament preferred Mr Chiesa"], "a": 2, "why_ko": "경쟁자의 경찰과의 몸싸움 논란이 치에사가 선택된 배경임을 암시해요."}
+   ]
+  },
+  "reading": {
+   "title": "Rococo and Riches: A Soup Tureen Rewrites the Record Books",
+   "lead": "Crowned with a silver duck, crab and snail, an 18th-century soup tureen has become the costliest piece of silver ever to be sold at auction.",
+   "paras": [
+    "For most people, a soup tureen is a humble, if slightly old-fashioned, piece of tableware. The one that went under the hammer at Christie's in London on the evening of 1 December is in a different league altogether. After a bidding contest that dragged on for some 15 minutes, the silver vessel fetched £12.1 million, roughly $15.9 million, comfortably surpassing its pre-sale estimate and becoming the most expensive piece of silver ever sold at auction. The identity of the buyer has not been disclosed.",
+    "The tureen is the work of Juste-Aurèle Meissonnier, a French goldsmith and designer who was among the leading exponents of the rococo, the exuberant 18th-century style that delighted in sweeping curves and forms borrowed from nature. Crafted in Paris in the 1730s, it was commissioned by the second Duke of Kingston-upon-Hull, an English aristocrat.",
+    "It is the sheer theatricality of the decoration that sets it apart. Fashioned in the shape of a shell, the bowl is topped by a lid on which a duck, a crab, a fish, an oyster and a snail appear to have been tossed among artichokes and other vegetables, all rendered in silver with startling realism. Even the handles take the form of bunches of celery, onions and carrot leaves. Weighing around 20 kilograms, it is less a serving dish than a sculpture that happens to hold soup.",
+    "Its provenance, the record of who has owned it, reads like a roll call of privilege. Having passed through the hands of British aristocrats and Russian statesmen, it eventually found its way into the collection of the American financier J.P. Morgan. This time it was consigned by the heirs of Nelly Arrieta de Blaquier and Carlos Pedro Blaquier, a wealthy Argentine couple whose collection was offered over two days of sales.",
+    "Nor is the piece entirely one of a kind. Meissonnier produced it as one of a pair, and its twin has been in the Cleveland Museum of Art in Ohio since 1977, the year in which the two were sold at Christie's for $1.1 million, at the time a record for silver. Fittingly, the museum is currently staging an exhibition devoted to Meissonnier.",
+    "That a vessel designed for something as ordinary as soup should now rank as the most valuable piece of silver ever auctioned says a good deal about the lavish tastes of the 18th-century elite, and about the appetite of today's collectors for objects that combine craftsmanship with a colourful past."
+   ],
+   "sources": [
+    {"name": "AP via KSL, 2 Dec 2026", "url": "https://www.ksl.com/article/51649309/a-silver-soup-dish-smashes-records-and-sells-for-almost-16m-at-auction"},
+    {"name": "AP via CTV News, 2 Dec 2026", "url": "https://www.ctvnews.ca/lifestyle/article/a-silver-soup-dish-smashes-records-and-sells-for-almost-us16-million-at-auction/"},
+    {"name": "Enfilade, 9 Dec 2026", "url": "https://enfilade18thc.com/2026/12/09/at-christies-meissonnier-silver-tureen-sells-for-12-million"}
+   ],
+   "vocab": [
+    {"en": "go under the hammer", "form": "went under the hammer", "ko": "경매에 부쳐지다", "ex": "The singer's guitar went under the hammer for a huge sum."},
+    {"en": "in a different league", "form": "in a different league", "ko": "차원이 다른, 수준이 다른", "ex": "Her cooking is in a different league from mine."},
+    {"en": "fetch (v)", "form": "fetched", "ko": "(경매 등에서) ~에 팔리다", "ex": "The painting fetched twice its estimate."},
+    {"en": "surpass (v)", "form": "surpassing", "ko": "능가하다, 넘어서다", "ex": "Sales rose sharply, surpassing all expectations."},
+    {"en": "disclose (v)", "form": "disclosed", "ko": "공개하다, 밝히다", "ex": "The terms of the deal were not disclosed."},
+    {"en": "exponent (n)", "form": "exponents", "ko": "(양식·사상의) 대표 주자, 옹호자", "ex": "He is one of the best-known exponents of jazz piano."},
+    {"en": "exuberant (adj)", "form": "exuberant", "ko": "화려한, 넘쳐흐르는", "ex": "The garden was full of exuberant colour."},
+    {"en": "commission (v)", "form": "commissioned", "ko": "(작품을) 의뢰하다, 주문 제작하다", "ex": "The city commissioned a statue of the poet."},
+    {"en": "sheer (adj)", "form": "sheer", "ko": "순전한, 엄청난", "ex": "I was amazed by the sheer size of the crowd."},
+    {"en": "set sth apart", "form": "sets it apart", "ko": "~을 돋보이게 하다, 차별화하다", "ex": "Its friendly staff is what sets it apart from other hotels."},
+    {"en": "provenance (n)", "form": "provenance", "ko": "(미술품의) 출처, 소장 이력", "ex": "The museum checked the provenance of every painting."},
+    {"en": "consign (v)", "form": "consigned", "ko": "(판매를) 위탁하다", "ex": "The family consigned the jewels to a London auction house."}
+   ],
+   "questions": [
+    {"q": "Why does the writer begin by calling soup tureens 'humble'?", "opts": ["To contrast ordinary tureens with this extraordinary one", "To criticise the buyer's taste", "To suggest that the price was too low"], "a": 0, "why_ko": "평범한 수프 그릇과 차원이 다른 이 작품을 대비시키려는 거예요."},
+    {"q": "What does the writer mean by calling the tureen 'less a serving dish than a sculpture'?", "opts": ["It is too small to hold soup", "Its artistic value outweighs its practical use", "It was never finished"], "a": 1, "why_ko": "실용적인 그릇이라기보다 예술 작품에 가깝다는 뜻이에요."},
+    {"q": "What point does the final paragraph make?", "opts": ["Soup was rarely served in the 18th century", "Silver has lost its value over time", "The sale reveals something about both past and present wealth"], "a": 2, "why_ko": "18세기 엘리트의 사치스러운 취향과 오늘날 수집가의 욕구를 함께 보여 준다고 해요."}
+   ]
+  },
+  "writingTitle": "찜질방에서 떠올린 할머니의 놋그릇",
+  "writing": [
+   {"ko": "토요일 오후, 기말 발표를 마친 나는 친구 하린이와 동네 찜질방에 가서 지친 몸을 녹이기로 했다.", "hint": "Having finished my final presentation · decide to thaw out at a local jjimjilbang"},
+   {"ko": "따끈한 바닥에 누워 휴대폰을 보던 하린이가, 스위스 의회가 새 각료를 뽑았다는 기사를 읽어 주었다.", "hint": "participle: Lying on the heated floor, ... read out an article saying that"},
+   {"ko": "내가 가장 흥미롭게 느낀 것은 이탈리아어권 지역에서 처음으로 각료가 두 명 나오게 되었다는 대목이었다.", "hint": "cleft: What I found most intriguing was the part about"},
+   {"ko": "인구의 8퍼센트도 안 되는 언어권이 그만큼 대표된다는 것이 놀라웠다.", "hint": "That a language group making up less than 8 per cent ... should be so well represented ..."},
+   {"ko": "하린이는 한국에서도 지방의 목소리가 그만큼 무게 있게 다뤄졌으면 좋겠다고 말했다.", "hint": "wish (that) ... would be given as much weight"},
+   {"ko": "대화는 자연스럽게 독일 선거로 넘어갔는데, 극우 정당 후보가 비밀 투표에서 다른 당 의원들의 표까지 얻었다는 사실이 우리를 씁쓸하게 했다.", "hint": "drift on to · It left a bitter taste that ..."},
+   {"ko": "분위기를 바꾸려는 듯, 하린이는 경매에서 1,600만 달러에 팔린 은 수프 그릇 사진을 내밀었다.", "hint": "As if to lighten the mood · hold out a photo of"},
+   {"ko": "뚜껑 위의 오리와 게가 어찌나 생생한지, 금방이라도 움직일 것만 같았다.", "hint": "inversion: So lifelike were ... that they looked as if they might"},
+   {"ko": "수프 그릇 하나가 그런 가격에 팔렸다는 것은 믿기 어려웠지만, 그토록 정교한 것을 보니 이해가 가기도 했다.", "hint": "concessive: Hard as it was to believe ..., given how intricate it was"},
+   {"ko": "바로 그때, 할머니가 명절마다 꺼내 닦으시던 놋그릇이 떠올랐다.", "hint": "cleft: It was then that I thought of · which she would polish before every holiday"},
+   {"ko": "어렸을 때 나는 그 무거운 그릇을 닦는 일이 귀찮은 일로만 여겨졌다.", "hint": "As a child · regard ... as nothing but a chore"},
+   {"ko": "그 그릇들에 담긴 의미를 알았더라면, 할머니를 좀 더 기꺼이 도와드렸을 것이다.", "hint": "inverted third conditional: Had I known ..., I would have helped ... more willingly"},
+   {"ko": "하린이는 물건의 가치는 가격보다는 그것에 얽힌 이야기에 있다고 말했다.", "hint": "lie not so much in ... as in the stories attached to it"},
+   {"ko": "찜질방을 나서자 차가운 바람이 볼을 스쳤지만, 몸은 여전히 따뜻했다.", "hint": "participle: Stepping out of ... · brush against my cheeks"},
+   {"ko": "편의점에서 산 군고구마를 먹으며, 우리는 겨울 방학 계획을 세웠다.", "hint": "participle: Munching on ... we drew up plans for"},
+   {"ko": "하린이는 방학 동안 할머니 댁에 내려가 시간을 보내 보라고 권했다.", "hint": "suggest that I (should) spend"},
+   {"ko": "혼자 서울에 남아 아르바이트만 하느니, 차라리 할머니 곁에서 지내고 싶었다.", "hint": "would rather + bare infinitive ... than"},
+   {"ko": "집에 도착하자마자 나는 할머니께 전화를 드렸다.", "hint": "inversion: No sooner had I got home than I"},
+   {"ko": "할머니는 놋그릇을 반짝반짝 닦아 놓고 기다리겠다며 웃으셨다.", "hint": "promise, laughing, to have ... polished and waiting"},
+   {"ko": "전화를 끊으며, 나는 올겨울 가장 값진 것은 경매장이 아니라 할머니의 부엌에 있다는 것을 깨달았다.", "hint": "participle: Hanging up, I realised that ... lies not in ... but in"}
+  ]
+ }
+}
