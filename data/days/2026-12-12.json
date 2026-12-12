@@ -1,0 +1,724 @@
+{
+ "date": "2026-12-12",
+ "listening": {
+  "title": "Indonesia swears in a new vice president · Canada to create a foreign spy service · Britain bans visitor visas for Eritreans · Brazil opens a jaguar reserve",
+  "script": [
+   "Hello, here is today's news.",
+   "Indonesia has a new vice president, after Andi Amran Sulaiman was sworn in at a special session of parliament in Jakarta.",
+   "Mr Sulaiman, who was the agriculture minister, replaces Gibran Rakabuming Raka, who resigned in November after legal challenges over his academic qualifications.",
+   "There was no vote, because the only other candidate withdrew and members chose Mr Sulaiman by consensus, which means general agreement.",
+   "He will serve until the end of the current term in twenty twenty-nine.",
+   "Canada's prime minister, Mark Carney, has announced that the country will set up its first service for gathering intelligence abroad.",
+   "Canada is the only member of the Group of Seven leading economies that does not have a foreign spy service of this kind.",
+   "The new service will be part of Canada's existing security agency, and Mr Carney said its officers would only collect information.",
+   "The decision comes during a trade war with the United States, which has encouraged Canada to rely less on its neighbour.",
+   "Britain has banned people from Eritrea, a country in East Africa, from getting visitor visas.",
+   "The government says Eritrea has refused to take back its citizens who have no right to stay in the country.",
+   "It is the first time that Britain has stopped all visitor visas for an entire country.",
+   "And in Brazil, a new nature reserve has been created in the Pantanal wetlands to protect jaguars.",
+   "The reserve covers forty-five thousand hectares and connects other protected areas, forming a wildlife corridor with Bolivia that is larger than Belgium.",
+   "That's the news for today."
+  ],
+  "sources": [
+   {
+    "name": "ANTARA News, 11 Dec 2026",
+    "url": "https://en.antaranews.com/news/449411/andi-amran-sulaiman-sworn-in-as-new-vp"
+   },
+   {
+    "name": "Al Jazeera, 11 Dec 2026",
+    "url": "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency"
+   },
+   {
+    "name": "The Japan Times, 11 Dec 2026",
+    "url": "https://www.japantimes.co.jp/news/2026/12/11/world/canada-foreign-spy-agency/"
+   },
+   {
+    "name": "Al Jazeera, 10 Dec 2026",
+    "url": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees"
+   },
+   {
+    "name": "Phys.org (AFP), 11 Dec 2026",
+    "url": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "resign (v)",
+    "form": "resigned",
+    "ko": "사임하다, 물러나다",
+    "ex": "The coach resigned after his team lost six games in a row."
+   },
+   {
+    "en": "qualification (n)",
+    "form": "qualifications",
+    "ko": "자격, 학위·자격증",
+    "ex": "You need good qualifications to get a job at that bank."
+   },
+   {
+    "en": "candidate (n)",
+    "form": "candidate",
+    "ko": "후보자",
+    "ex": "Each candidate has two minutes to answer the question."
+   },
+   {
+    "en": "withdraw (v)",
+    "form": "withdrew",
+    "ko": "(경쟁·출마에서) 물러나다, 철회하다",
+    "ex": "She withdrew from the race because of a knee injury."
+   },
+   {
+    "en": "consensus (n)",
+    "form": "consensus",
+    "ko": "합의, 의견 일치",
+    "ex": "After a long discussion, the group reached a consensus on the trip."
+   },
+   {
+    "en": "term (n)",
+    "form": "term",
+    "ko": "임기, 기간",
+    "ex": "The president's term lasts five years."
+   },
+   {
+    "en": "set up sth",
+    "form": "set up",
+    "ko": "세우다, 설립하다",
+    "ex": "My uncle set up a small café near the station."
+   },
+   {
+    "en": "gather (v)",
+    "form": "gathering",
+    "ko": "모으다, 수집하다",
+    "ex": "The police are gathering information about the accident."
+   },
+   {
+    "en": "intelligence (n)",
+    "form": "intelligence",
+    "ko": "(국가의) 정보, 첩보",
+    "ex": "The army received intelligence about the enemy's plans."
+   },
+   {
+    "en": "ban sb from doing sth",
+    "form": "banned",
+    "ko": "~가 ~하는 것을 금지하다",
+    "ex": "He was banned from driving for a year."
+   },
+   {
+    "en": "refuse to do sth",
+    "form": "refused",
+    "ko": "~하기를 거부하다",
+    "ex": "The shop refused to give me my money back."
+   },
+   {
+    "en": "reserve (n)",
+    "form": "reserve",
+    "ko": "보호구역",
+    "ex": "We saw wild elephants in a nature reserve in Kenya."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why did Andi Amran Sulaiman become vice president without a vote?",
+    "opts": [
+     "Parliament was closed",
+     "The other candidate withdrew",
+     "The president cancelled the election"
+    ],
+    "a": 1,
+    "why_ko": "다른 후보가 물러나서(withdrew) 합의로 선출됐어요."
+   },
+   {
+    "q": "What will Canada's new service do?",
+    "opts": [
+     "Gather intelligence abroad",
+     "Guard Canada's borders",
+     "Run the country's trade talks"
+    ],
+    "a": 0,
+    "why_ko": "해외에서 정보를 수집하는(gathering intelligence abroad) 기관이에요."
+   },
+   {
+    "q": "Why has Britain stopped visitor visas for Eritreans?",
+    "opts": [
+     "Eritrea asked it to",
+     "Too many tourists stayed too long",
+     "Eritrea refused to take back its citizens"
+    ],
+    "a": 2,
+    "why_ko": "에리트레아가 체류 자격 없는 자국민을 돌려받기를 거부했기 때문이에요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "The Shipwreck Lock That Kept Its Secret for 400 Years",
+  "lead": "A brass lock from a ship that sank in 1583 has finally been opened, and nobody had to break it.",
+  "paras": [
+   "More than 400 years after it sank to the bottom of the sea, a small brass lock has finally given up its secret. Experts in Wales have worked out the code that opens it without forcing the lock or taking it apart. Instead, they used a special scanner to look inside.",
+   "The lock comes from the Ann Francis, a merchant ship that was sailing home from Spain on the evening of 28 December 1583. A storm pushed the ship off course, and it was wrecked on Margam Beach, near Port Talbot in south Wales. According to old records, some local people blamed the storm on a woman they believed was a witch.",
+   "For centuries, the wreck stayed hidden under the sand. Then, over more than 20 years until 2017, a metal detectorist called Peter Hughes recovered most of its cargo, as storms and dredging, which means digging sand from the seabed, slowly moved the sand away. The treasure included more than 800 gold and silver coins, as well as compasses and cutlery.",
+   "The lock has four turning rings with letters on them. To find the combination, David Williams, an engineer at Cardiff University who usually scans bones, used micro-CT, a type of X-ray scanning that creates detailed 3D images. The pictures showed how the small notches inside lined up with the letters. The code was ANCE, and when museum staff tried it that evening, the lock opened.",
+   "Nobody knows what the word meant or what exactly the lock protected. It was probably used on a small chest, perhaps one that held documents or cloth. Alastair Willis, a curator at Museum Wales, said the team now wondered whether the code had a special meaning for its owner. Visitors can see the lock at the National Waterfront Museum in Swansea until September 2027."
+  ],
+  "sources": [
+   {
+    "name": "ScienceDaily (Cardiff University), 5 Dec 2026",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm"
+   },
+   {
+    "name": "Popular Science, 4 Nov 2026",
+    "url": "https://www.popsci.com/technology/shipwreck-combination-lock-ann-francis/"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "sink (v)",
+    "form": "sank",
+    "ko": "가라앉다",
+    "ex": "The small boat sank in the storm, but everyone was rescued."
+   },
+   {
+    "en": "work out sth",
+    "form": "worked out",
+    "ko": "알아내다, 풀다",
+    "ex": "I finally worked out how to use the new coffee machine."
+   },
+   {
+    "en": "force (v)",
+    "form": "forcing",
+    "ko": "억지로 열다, 강제로 하다",
+    "ex": "The thieves got in by forcing the back door."
+   },
+   {
+    "en": "off course",
+    "form": "off course",
+    "ko": "항로를 벗어나",
+    "ex": "Strong winds blew the plane off course."
+   },
+   {
+    "en": "blame sth on sb",
+    "form": "blamed",
+    "ko": "~을 ~의 탓으로 돌리다",
+    "ex": "He blamed the mistake on his assistant."
+   },
+   {
+    "en": "hidden (adj)",
+    "form": "hidden",
+    "ko": "숨겨진",
+    "ex": "We found an old photo hidden inside the book."
+   },
+   {
+    "en": "recover (v)",
+    "form": "recovered",
+    "ko": "되찾다, 회수하다",
+    "ex": "Divers recovered the phone from the bottom of the lake."
+   },
+   {
+    "en": "cargo (n)",
+    "form": "cargo",
+    "ko": "화물, 적재물",
+    "ex": "The ship was carrying a cargo of rice."
+   },
+   {
+    "en": "combination (n)",
+    "form": "combination",
+    "ko": "(자물쇠의) 비밀번호, 조합",
+    "ex": "I forgot the combination for my bike lock."
+   },
+   {
+    "en": "line up (with sth)",
+    "form": "lined up",
+    "ko": "나란히 맞춰지다, 정렬되다",
+    "ex": "Make sure the two holes are lined up before you add the screw."
+   },
+   {
+    "en": "chest (n)",
+    "form": "chest",
+    "ko": "(뚜껑 달린) 상자, 궤",
+    "ex": "Grandma keeps old letters in a wooden chest."
+   },
+   {
+    "en": "wonder (v)",
+    "form": "wondered",
+    "ko": "궁금해하다",
+    "ex": "I wondered why she hadn't called me back."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why was the Ann Francis wrecked?",
+    "opts": [
+     "A storm pushed it off course",
+     "It hit another ship",
+     "It was attacked by pirates"
+    ],
+    "a": 0,
+    "why_ko": "폭풍 때문에 항로를 벗어나(off course) 해변에 좌초했어요."
+   },
+   {
+    "q": "How did the experts find the code?",
+    "opts": [
+     "They tried every possible word",
+     "They used a scanner to see inside the lock",
+     "They found it written on a chest"
+    ],
+    "a": 1,
+    "why_ko": "마이크로 CT 스캐너로 자물쇠 내부를 들여다봤어요."
+   },
+   {
+    "q": "What is still unknown about the lock?",
+    "opts": [
+     "Where it was found",
+     "How old it is",
+     "What the word ANCE meant"
+    ],
+    "a": 2,
+    "why_ko": "ANCE라는 단어가 무슨 뜻인지는 아직 아무도 몰라요."
+   }
+  ]
+ },
+ "writingTitle": "방탈출 카페에서 보낸 토요일",
+ "writing": [
+  {
+   "ko": "토요일 아침, 나는 늦잠을 자고 있다가 친구 민지의 전화에 잠이 깼다.",
+   "hint": "past continuous: was sleeping in when ... phone call woke me up"
+  },
+  {
+   "ko": "민지는 오후에 같이 방탈출 카페에 가자고 했다.",
+   "hint": "reported: suggested that we (should) go to an escape room café"
+  },
+  {
+   "ko": "나는 방탈출 게임을 한 번도 해 본 적이 없어서 조금 긴장됐다.",
+   "hint": "past perfect: had never tried ..., so I felt"
+  },
+  {
+   "ko": "준비하는 동안, 나는 400년 된 자물쇠의 비밀번호가 풀렸다는 영어 기사를 읽었다.",
+   "hint": "While I was getting ready · an article saying that the code of ... had been cracked"
+  },
+  {
+   "ko": "과학자들은 자물쇠를 부수지 않고 스캐너를 이용해 그 안을 들여다봤다고 한다.",
+   "hint": "without + -ing · by using a scanner · apparently"
+  },
+  {
+   "ko": "그 기사는 오늘 게임을 위한 완벽한 준비 운동처럼 느껴졌다.",
+   "hint": "feel like the perfect warm-up for"
+  },
+  {
+   "ko": "우리는 카페 근처 분식집에서 떡볶이와 김밥으로 점심을 먹었다.",
+   "hint": "have ... for lunch · a snack bar near"
+  },
+  {
+   "ko": "밥을 먹으면서 민지는 캐나다가 처음으로 해외 정보기관을 만든다는 뉴스를 이야기했다.",
+   "hint": "While we were eating · the news that Canada is going to set up"
+  },
+  {
+   "ko": "민지는 자기가 스파이라면 방탈출을 1분 만에 끝낼 거라고 농담했다.",
+   "hint": "reported second conditional: joked that if she were ..., she would"
+  },
+  {
+   "ko": "방탈출 게임의 주제는 바다에 가라앉은 해적선이었다.",
+   "hint": "The theme of ... was · a pirate ship that had sunk"
+  },
+  {
+   "ko": "우리는 60분 안에 자물쇠 다섯 개를 열어야 했다.",
+   "hint": "had to · within sixty minutes"
+  },
+  {
+   "ko": "처음 두 개는 생각보다 쉬웠지만, 세 번째 자물쇠는 정말 어려웠다.",
+   "hint": "comparative: easier than we (had) expected, but"
+  },
+  {
+   "ko": "민지가 벽에 숨겨진 지도를 찾지 못했다면, 우리는 거기서 포기했을 것이다.",
+   "hint": "third conditional: If ... hadn't found · hidden on the wall · would have given up"
+  },
+  {
+   "ko": "결국 우리는 2분을 남기고 탈출에 성공했다.",
+   "hint": "In the end · manage to escape · with two minutes to spare"
+  },
+  {
+   "ko": "카페 직원은 우리 기록이 이번 주에 세 번째로 빨랐다고 말해 주었다.",
+   "hint": "reported: told us (that) our time was the third fastest"
+  },
+  {
+   "ko": "저녁에 기숙사로 돌아오는 길은 바람이 불고 무척 추웠다.",
+   "hint": "On the way back to · windy and freezing"
+  },
+  {
+   "ko": "방에 와서 나는 브라질에 재규어를 보호하기 위한 새 보호구역이 만들어졌다는 뉴스를 들었다.",
+   "hint": "passive: a new reserve has been created to protect"
+  },
+  {
+   "ko": "언젠가 그곳에 가서 야생 재규어를 내 눈으로 직접 보고 싶다.",
+   "hint": "would love to · one day · with my own eyes"
+  },
+  {
+   "ko": "자기 전에 민지는 다음 주에 더 어려운 방에 도전하자는 메시지를 보냈다.",
+   "hint": "Before going to bed · a message suggesting that we try a harder room"
+  },
+  {
+   "ko": "나는 이번에는 내가 먼저 단서를 찾겠다고 다짐하며 잠이 들었다.",
+   "hint": "fall asleep promising myself that I would be the first to find a clue"
+  }
+ ],
+ "c1": {
+  "listening": {
+   "title": "Indonesia installs a vice president by consensus · Canada moves to spy abroad · Britain hits Eritrea with a blanket visa ban · A missing link for Brazil's jaguars",
+   "script": [
+    "Good morning. Here is the news.",
+    "Indonesia has a new vice president, with the former agriculture minister Andi Amran Sulaiman taking the oath of office before the People's Consultative Assembly in Jakarta.",
+    "The post fell vacant in November, when Gibran Rakabuming Raka stepped down amid legal challenges over his academic credentials.",
+    "In the event, no ballot was required: the rival nominee, the senior minister Sugiono, withdrew, leaving the assembly to settle on Mr Sulaiman by consensus.",
+    "The assembly's speaker hailed the appointment as historic, and Mr Sulaiman will now see out the remainder of a term that runs until twenty twenty-nine.",
+    "Canada is to establish a foreign human intelligence service, ending its status as the only Group of Seven nation without one.",
+    "Announcing the plan, the prime minister, Mark Carney, said the new arm would sit within the Canadian Security Intelligence Service, with legislation expected early next year.",
+    "He was at pains to stress that its officers would be limited to gathering information and would carry no licence to kill.",
+    "The move comes against the backdrop of a trade war with the Trump administration, which has prompted Ottawa to lessen its reliance on Washington.",
+    "Britain has imposed a blanket ban on visitor visas for nationals of Eritrea, the first measure of its kind to target an entire country.",
+    "The Home Secretary, Shabana Mahmood, said Asmara had brushed aside an ultimatum, issued in October, to take back citizens with no right to remain in the United Kingdom.",
+    "The ban is set to stay in place until Eritrea demonstrates lasting progress on returns.",
+    "Its embassy in London has condemned the measures as heavy-handed, warning that Eritrea could respond with reciprocal steps.",
+    "And in Brazil, a forty-five-thousand-hectare reserve has been created in the Pantanal wetlands to protect the habitat of the jaguar.",
+    "Completed after the purchase of two cattle ranches, it is described by conservationists as the missing link in a corridor of three and a half million hectares stretching into Bolivia.",
+    "The region was devastated by wildfires in twenty twenty, which burned almost a third of the Pantanal.",
+    "That's the news for today."
+   ],
+   "sources": [
+    {
+     "name": "ANTARA News, 11 Dec 2026",
+     "url": "https://en.antaranews.com/news/449411/andi-amran-sulaiman-sworn-in-as-new-vp"
+    },
+    {
+     "name": "Al Jazeera, 11 Dec 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency"
+    },
+    {
+     "name": "The Japan Times, 11 Dec 2026",
+     "url": "https://www.japantimes.co.jp/news/2026/12/11/world/canada-foreign-spy-agency/"
+    },
+    {
+     "name": "Al Jazeera, 10 Dec 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees"
+    },
+    {
+     "name": "Phys.org (AFP), 11 Dec 2026",
+     "url": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "fall vacant",
+     "form": "fell vacant",
+     "ko": "(자리·직책이) 공석이 되다",
+     "ex": "The post fell vacant when the director retired unexpectedly."
+    },
+    {
+     "en": "step down",
+     "form": "stepped down",
+     "ko": "(직책에서) 물러나다",
+     "ex": "The chairman stepped down after a bitter row with the board."
+    },
+    {
+     "en": "credentials (n pl)",
+     "form": "credentials",
+     "ko": "자격 (증명), 경력",
+     "ex": "Journalists were asked to show their press credentials at the door."
+    },
+    {
+     "en": "in the event",
+     "form": "In the event",
+     "ko": "결국, 실제로는 (예상과 달리)",
+     "ex": "In the event, the meeting was called off at the last minute."
+    },
+    {
+     "en": "settle on sth",
+     "form": "settle on",
+     "ko": "(고민 끝에) ~으로 정하다",
+     "ex": "It took the couple months to settle on a venue for the wedding."
+    },
+    {
+     "en": "see out sth",
+     "form": "see out",
+     "ko": "(임기·기간을) 끝까지 채우다",
+     "ex": "The manager is expected to see out the season before leaving."
+    },
+    {
+     "en": "be at pains to do sth",
+     "form": "at pains to",
+     "ko": "~하려고 무척 애쓰다",
+     "ex": "The minister was at pains to stress that no decision had been made."
+    },
+    {
+     "en": "against the backdrop of sth",
+     "form": "against the backdrop of",
+     "ko": "~을 배경으로, ~ 상황 속에서",
+     "ex": "The talks took place against the backdrop of rising prices."
+    },
+    {
+     "en": "reliance on sth (n)",
+     "form": "reliance",
+     "ko": "의존",
+     "ex": "The country is trying to cut its reliance on imported gas."
+    },
+    {
+     "en": "blanket (adj)",
+     "form": "blanket",
+     "ko": "전면적인, 일괄적인",
+     "ex": "The council has rejected calls for a blanket ban on fireworks."
+    },
+    {
+     "en": "brush aside sth",
+     "form": "brushed aside",
+     "ko": "무시하다, 일축하다",
+     "ex": "She brushed aside questions about her future in the party."
+    },
+    {
+     "en": "heavy-handed (adj)",
+     "form": "heavy-handed",
+     "ko": "고압적인, 지나치게 강압적인",
+     "ex": "Critics described the police response as heavy-handed."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the phrase 'In the event' suggest about the Indonesian appointment?",
+     "opts": [
+      "A vote had been expected but proved unnecessary",
+      "The vote was postponed until next year",
+      "The result was disputed by the assembly"
+     ],
+     "a": 0,
+     "why_ko": "'In the event'는 예상과 달리 실제로는 투표가 필요 없었다는 뉘앙스예요."
+    },
+    {
+     "q": "Why does the bulletin mention Carney's remark about a 'licence to kill'?",
+     "opts": [
+      "To show that the agents will be armed",
+      "To stress that the service will only collect information",
+      "To compare Canada with Britain's spies"
+     ],
+     "a": 1,
+     "why_ko": "요원들은 정보 수집만 한다는 점을 강조하려는 발언이에요."
+    },
+    {
+     "q": "What does Eritrea's warning about 'reciprocal steps' imply?",
+     "opts": [
+      "It will soon accept the returns",
+      "It plans to close its embassy",
+      "It may retaliate with measures of its own"
+     ],
+     "a": 2,
+     "why_ko": "상응 조치(reciprocal steps)는 영국에 맞대응할 수 있다는 경고예요."
+    }
+   ]
+  },
+  "reading": {
+   "title": "Open Sesame, Four Centuries Late: Scanners Crack a Shipwreck's Code",
+   "lead": "Without so much as a scratch, researchers in Wales have deduced the combination of a brass lock lost in a storm in 1583, though the word it spells remains a mystery.",
+   "paras": [
+    "Combination locks are hardly the stuff of headlines, but one recovered from a Welsh beach has captured imaginations, not least because it had kept its secret for more than four centuries. Using imaging technology more commonly applied to bones, researchers from Cardiff University and Amgueddfa Cymru – Museum Wales have deduced the code that opens it, without prising the mechanism apart.",
+    "The lock's story begins on the evening of 28 December 1583, when the Ann Francis, a merchant vessel returning from Spain, was driven off course by a storm and wrecked on Margam Beach, near Port Talbot. The loss evidently caused a stir at the time: archival records suggest that some locals laid the blame for the storm at the door of a woman branded a witch, whose fate is unknown.",
+    "Thereafter the wreck lay buried for more than four hundred years. Its recovery owed much to the persistence of Peter Hughes, a metal detectorist who, over more than two decades ending in 2017, retrieved the bulk of the hoard as storms and dredging gradually shifted the sand and exposed the cargo. Among the finds were more than 800 gold and silver coins from Germany, Spain and Portugal, alongside compasses, ship's equipment and cutlery. Hughes has recalled being astonished by the lock's workmanship, its ring dials still turning freely after so long in the sand.",
+    "Rather than risk damaging the brass padlock, the team turned to micro-computed tomography, or micro-CT, which builds a detailed three-dimensional image of an object's interior. The scans, analysed by David Williams, a biomechanics engineer whose work normally involves bones, revealed how the notches on each dial aligned with the letters, yielding a four-letter combination: ANCE. Williams has described the task as a first for his team; museum staff tested the code that same evening and found that it worked.",
+    "Yet solving one puzzle has merely deepened another. The padlock, found close to Spanish silver coins and a pair of coin weights, probably secured a small chest, although that chest may equally have held perishable goods such as documents or textiles. Nor is it clear whether ANCE meant anything in particular. Alastair Willis, the museum's senior curator for numismatics, the study of coins, has noted that the lock is exceptionally well preserved and is tied to a precisely dated wreck, and that the team is now left wondering whether the word held some significance for its owner.",
+    "For now, visitors can draw their own conclusions: the lock is on display in the Tides of Treasure exhibition at the National Waterfront Museum in Swansea until September 2027, alongside rare gold coins from the reign of Ferdinand and Isabella of Spain."
+   ],
+   "sources": [
+    {
+     "name": "ScienceDaily (Cardiff University), 5 Dec 2026",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm"
+    },
+    {
+     "name": "Popular Science, 4 Nov 2026",
+     "url": "https://www.popsci.com/technology/shipwreck-combination-lock-ann-francis/"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "not least",
+     "form": "not least",
+     "ko": "특히, 무엇보다도",
+     "ex": "The plan was unpopular, not least because of its cost."
+    },
+    {
+     "en": "deduce (v)",
+     "form": "deduced",
+     "ko": "추론하다, 알아내다",
+     "ex": "From the mud on his boots, she deduced that he had walked home."
+    },
+    {
+     "en": "prise sth apart/open",
+     "form": "prising",
+     "ko": "(지렛대처럼) 비틀어 열다, 뜯어내다",
+     "ex": "He spent ten minutes prising the lid off the paint tin."
+    },
+    {
+     "en": "cause a stir",
+     "form": "caused a stir",
+     "ko": "파문을 일으키다, 화제가 되다",
+     "ex": "Her speech caused a stir among the delegates."
+    },
+    {
+     "en": "lay the blame (for sth) at sb's door",
+     "form": "laid the blame",
+     "ko": "~의 책임을 ~에게 돌리다",
+     "ex": "Fans laid the blame for the defeat firmly at the manager's door."
+    },
+    {
+     "en": "brand sb (as) sth",
+     "form": "branded",
+     "ko": "~에게 (부정적) 낙인을 찍다",
+     "ex": "The senator was branded a traitor by his former allies."
+    },
+    {
+     "en": "persistence (n)",
+     "form": "persistence",
+     "ko": "끈기, 집요함",
+     "ex": "Her persistence finally paid off when the company offered her a job."
+    },
+    {
+     "en": "the bulk of sth",
+     "form": "bulk",
+     "ko": "~의 대부분",
+     "ex": "The bulk of the money will be spent on new hospitals."
+    },
+    {
+     "en": "hoard (n)",
+     "form": "hoard",
+     "ko": "(귀중품의) 비축물, 매장물",
+     "ex": "A hoard of Roman coins was unearthed by a farmer."
+    },
+    {
+     "en": "yield (v)",
+     "form": "yielding",
+     "ko": "(결과·정보를) 내다, 산출하다",
+     "ex": "The excavation is yielding fresh clues about early settlers."
+    },
+    {
+     "en": "perishable (adj)",
+     "form": "perishable",
+     "ko": "쉽게 썩는, 부패하기 쉬운",
+     "ex": "The lorry was carrying perishable goods such as fruit and fish."
+    },
+    {
+     "en": "well preserved (adj)",
+     "form": "well preserved",
+     "ko": "보존 상태가 좋은",
+     "ex": "The castle walls are remarkably well preserved."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why does the writer say combination locks are 'hardly the stuff of headlines'?",
+     "opts": [
+      "To stress how unusual this particular story is",
+      "To suggest that the discovery has been exaggerated",
+      "To criticise the way the media covers science"
+     ],
+     "a": 0,
+     "why_ko": "평범한 물건이라는 통념과 대비해 이 이야기가 특별하다는 점을 강조해요."
+    },
+    {
+     "q": "What does the reference to a woman 'branded a witch' suggest?",
+     "opts": [
+      "She was responsible for the wreck",
+      "The wreck made a strong impression on the local community",
+      "Witch trials were rare in Wales at the time"
+     ],
+     "a": 1,
+     "why_ko": "누군가에게 책임을 돌릴 만큼 지역 사회에 큰 파문(caused a stir)이 있었다는 뜻이에요."
+    },
+    {
+     "q": "What is implied by 'solving one puzzle has merely deepened another'?",
+     "opts": [
+      "The code turned out to be wrong",
+      "The lock can no longer be opened",
+      "Knowing the code raises new questions about its meaning and use"
+     ],
+     "a": 2,
+     "why_ko": "비밀번호는 풀렸지만 단어의 의미와 무엇을 지켰는지는 더 큰 수수께끼가 됐어요."
+    }
+   ]
+  },
+  "writingTitle": "시험 기간, 카페에서 리암과 나눈 대화",
+  "writing": [
+   {
+    "ko": "기말고사를 앞두고 도서관 자리를 맡으려고 일찍 집을 나섰지만, 도착해 보니 이미 자리가 꽉 차 있었다.",
+    "hint": "Determined to get a seat ... ahead of finals · set off early, only to find"
+   },
+   {
+    "ko": "하는 수 없이 나는 캐나다에서 온 교환학생 리암과 학교 앞 카페에서 공부하기로 했다.",
+    "hint": "Left with no choice · exchange student · decide to"
+   },
+   {
+    "ko": "자리에 앉자마자 리암은 캐나다가 처음으로 해외 정보기관을 만든다는 소식을 꺼냈다.",
+    "hint": "inversion: No sooner had we sat down than ... brought up the news that"
+   },
+   {
+    "ko": "그는 G7 국가 중 캐나다만 그런 기관이 없었다는 사실을 이번에야 알았다고 털어놓았다.",
+    "hint": "admit that it was only now that he had learnt · the only ... without one"
+   },
+   {
+    "ko": "내가 농담 삼아 너도 스파이 아니냐고 묻자, 그는 스파이가 됐더라면 지금 커피값 때문에 쩔쩔매고 있지는 않을 거라며 웃었다.",
+    "hint": "mixed conditional: if he had become ..., he wouldn't be struggling to afford"
+   },
+   {
+    "ko": "대화는 자연스럽게 영국이 에리트레아 국민에게 방문 비자 발급을 전면 중단했다는 뉴스로 넘어갔다.",
+    "hint": "The conversation drifted to · a blanket suspension of visitor visas"
+   },
+   {
+    "ko": "리암은 이민 정책이 아무리 필요하더라도 평범한 가족 방문까지 막는 것은 지나치다고 주장했다.",
+    "hint": "concessive: However necessary ... may be, ... goes too far"
+   },
+   {
+    "ko": "반면 나는 다른 방법을 모두 써 본 뒤라면 어쩔 수 없는 마지막 수단일 수도 있다고 말했다.",
+    "hint": "For my part · having exhausted every other option · a last resort"
+   },
+   {
+    "ko": "둘 다 물러서지 않는 사이, 시계는 벌써 오후 세 시를 가리키고 있었다.",
+    "hint": "With neither of us willing to back down · it was already"
+   },
+   {
+    "ko": "공부에 집중하려고 아무리 애써도, 옆 테이블의 수다 때문에 도저히 집중이 되지 않았다.",
+    "hint": "concessive: Try as I might to concentrate · the chatter from"
+   },
+   {
+    "ko": "결국 우리는 헤드폰을 끼고 한 시간 동안 말없이 각자 공부하기로 했다.",
+    "hint": "In the end · settle on · in silence · each on our own"
+   },
+   {
+    "ko": "쉬는 시간에 리암은 브라질의 재규어 보호구역 기사를 보여 주며, 판타나우에 가 보는 것이 오랜 꿈이라고 했다.",
+    "hint": "During a break · it had long been his dream to"
+   },
+   {
+    "ko": "내가 정말 부러웠던 것은 그의 꿈 자체라기보다, 그것을 이루려고 매달 돈을 모으는 끈기였다.",
+    "hint": "cleft: What I really envied was not so much ... as the persistence with which"
+   },
+   {
+    "ko": "나도 하고 싶은 일을 '나중에'로 미루지 말았어야 했다는 생각이 들었다.",
+    "hint": "It occurred to me that · should not have put off ... until 'later'"
+   },
+   {
+    "ko": "그러다 문득 400년 동안 비밀을 지킨 난파선 자물쇠 이야기가 떠올랐다.",
+    "hint": "Then it came back to me · a shipwreck lock that had kept its secret for"
+   },
+   {
+    "ko": "열쇠 대신 스캐너로 자물쇠를 연 과학자들처럼, 문제를 다른 각도에서 보면 답이 보일지도 모른다.",
+    "hint": "Much like the scientists who ... · look at ... from a different angle"
+   },
+   {
+    "ko": "그 생각에 용기를 얻은 나는 막혀 있던 통계 과제를 처음부터 다시 풀어 보았다.",
+    "hint": "participle: Encouraged by this thought · tackle ... from scratch"
+   },
+   {
+    "ko": "놀랍게도 한 시간도 채 안 되어 며칠째 헤매던 문제의 답이 보이기 시작했다.",
+    "hint": "To my surprise · in under an hour · had been struggling with for days"
+   },
+   {
+    "ko": "카페를 나설 무렵 눈이 내리기 시작했고, 리암은 캐나다의 눈에 비하면 이건 아무것도 아니라며 웃었다.",
+    "hint": "By the time we left · compared with ..., this was nothing"
+   },
+   {
+    "ko": "이런 날에는 차라리 시험이 없었으면 좋겠다고 생각하며, 나는 눈 덮인 길을 따라 집으로 걸어갔다.",
+    "hint": "wish there were no exams · walk home along · snow-covered"
+   }
+  ]
+ }
+}
