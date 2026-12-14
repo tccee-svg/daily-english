@@ -1,0 +1,749 @@
+{
+ "date": "2026-12-09",
+ "listening": {
+  "title": "Canadians protest major projects bill · US strips bar association of accreditation role · Philippine court orders senator's arrest · Deadly storm hits Paraguay",
+  "script": [
+   "Hello, here is today's news.",
+   "In Canada, thousands of people have protested in the capital, Ottawa, against a new law on major projects.",
+   "The bill would make it faster to approve large infrastructure and energy projects.",
+   "Many of the protesters were from Indigenous groups, who say the plan ignores their rights and could harm the environment.",
+   "The government says the law is needed to attract investment and reduce Canada's dependence on the United States.",
+   "In the US, the Department of Education has stripped the American Bar Association of its power to accredit law schools.",
+   "To accredit a school means to officially approve that it meets certain standards.",
+   "The department says the association's accrediting body failed to act independently, but it adds that students' loans will not be affected immediately.",
+   "In the Philippines, a special anti-corruption court has ordered the arrest of Senator Loren Legarda and her son, a congressman.",
+   "They face charges linked to solar energy contracts worth thirty-five point eight billion pesos.",
+   "Both deny any wrongdoing and say the case is political.",
+   "And in Paraguay, a violent storm has left at least eleven people dead and cut power across the capital, Asunción.",
+   "Around eight hundred thousand people were also left without drinking water.",
+   "That's the news for today."
+  ],
+  "sources": [
+   {
+    "name": "Al Jazeera, 9 Dec 2026",
+    "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects"
+   },
+   {
+    "name": "CP24, 7 Dec 2026",
+    "url": "https://www.cp24.com/news/canada/2026/12/07/youth-lead-day-of-action-against-bill-c-39-during-assembly-of-first-nations-gathering/"
+   },
+   {
+    "name": "Reuters, 9 Dec 2026",
+    "url": "https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/"
+   },
+   {
+    "name": "ABA Journal, Dec 2026",
+    "url": "https://www.abajournal.com/web/article/department-of-education-strips-aba-council-of-accreditation-powers"
+   },
+   {
+    "name": "Reuters, 9 Dec 2026",
+    "url": "https://www.reuters.com/world/asia-pacific/philippine-court-orders-senators-arrest-ahead-duterte-impeachment-verdict-2026-12-09/"
+   },
+   {
+    "name": "GMA News, 9 Dec 2026",
+    "url": "https://www.gmanetwork.com/news/topstories/nation/1012101/sandiganbayan-orders-arrest-of-loren-legarda-leandro-leviste-alfonso-cusi/story/"
+   },
+   {
+    "name": "Al Jazeera, 9 Dec 2026",
+    "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "protest (v)",
+    "form": "protested",
+    "ko": "항의하다, 시위하다",
+    "ex": "Hundreds of students protested against the rise in fees."
+   },
+   {
+    "en": "infrastructure (n)",
+    "form": "infrastructure",
+    "ko": "기반 시설",
+    "ex": "The city needs to spend more on its infrastructure, such as roads and bridges."
+   },
+   {
+    "en": "Indigenous (adj)",
+    "form": "Indigenous",
+    "ko": "원주민의, 토착의",
+    "ex": "Indigenous people have lived in this area for thousands of years."
+   },
+   {
+    "en": "harm (v)",
+    "form": "harm",
+    "ko": "해치다, 손상시키다",
+    "ex": "Too much sun can harm your skin."
+   },
+   {
+    "en": "attract (v)",
+    "form": "attract",
+    "ko": "끌어들이다, 유치하다",
+    "ex": "The new park is expected to attract many visitors."
+   },
+   {
+    "en": "dependence (n)",
+    "form": "dependence",
+    "ko": "의존",
+    "ex": "The country wants to cut its dependence on imported oil."
+   },
+   {
+    "en": "strip sb of sth",
+    "form": "stripped",
+    "ko": "~에게서 (권한·자격을) 박탈하다",
+    "ex": "The athlete was stripped of his medal after the test."
+   },
+   {
+    "en": "accredit (v)",
+    "form": "accredit",
+    "ko": "(공식) 인증하다, 인가하다",
+    "ex": "Only a few bodies can accredit medical schools."
+   },
+   {
+    "en": "standard (n)",
+    "form": "standards",
+    "ko": "기준, 수준",
+    "ex": "The food did not meet basic safety standards."
+   },
+   {
+    "en": "independently (adv)",
+    "form": "independently",
+    "ko": "독립적으로, 혼자서",
+    "ex": "Each student must complete the task independently."
+   },
+   {
+    "en": "charge (n)",
+    "form": "charges",
+    "ko": "혐의, 기소",
+    "ex": "The police dropped all charges against him."
+   },
+   {
+    "en": "wrongdoing (n)",
+    "form": "wrongdoing",
+    "ko": "잘못, 비리",
+    "ex": "The company denied any wrongdoing."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why are many Indigenous groups against Canada's new bill?",
+    "opts": [
+     "They want more projects to be built",
+     "They say it ignores their rights and could harm the environment",
+     "They think it is too expensive"
+    ],
+    "a": 1,
+    "why_ko": "원주민 단체들은 이 법이 자신들의 권리를 무시하고 환경을 해칠 수 있다고 말해요."
+   },
+   {
+    "q": "What does the Department of Education say about students?",
+    "opts": [
+     "Their loans will not be affected immediately",
+     "They must move to new schools",
+     "They will lose their degrees"
+    ],
+    "a": 0,
+    "why_ko": "학생 대출에는 당장 영향이 없다고(not be affected immediately) 했어요."
+   },
+   {
+    "q": "What happened in Paraguay?",
+    "opts": [
+     "An earthquake hit the north",
+     "A new dam opened",
+     "A violent storm caused deaths and power cuts"
+    ],
+    "a": 2,
+    "why_ko": "강한 폭풍으로 최소 11명이 숨지고 수도 전체에 전기가 끊겼어요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "Looters' Tunnels Lead to Untouched Royal Tombs",
+  "lead": "Archaeologists in Guatemala have turned the damage done by looters into a way to reach two royal tombs that nobody had disturbed for around 1,600 years.",
+  "paras": [
+   "For decades, looters have dug tunnels into the ancient Maya cities of northern Guatemala, looking for treasures they could sell. Now a team of archaeologists has found a clever way to use that damage. By crawling through the looters' tunnels and trenches, they have reached two royal tombs that the thieves never found.",
+   "The team is led by Francisco Estrada-Belli, an archaeologist at Tulane University in the United States. The tombs are at La Honradez, a site that was once the capital of a Maya royal family. They are about 1,600 years old, and both were completely untouched when the researchers entered them.",
+   "Inside, the researchers found thirteen pottery vessels, a necklace made of seashells and a jade pendant showing Chaak, the Maya god of rain. One simple object has received special attention: a comal, a flat clay plate used for cooking tortillas. It is believed to be the oldest one ever found in the Maya lowlands.",
+   "Estrada-Belli thinks the griddle and the burials are evidence that people from Teotihuacan, a powerful ancient city in what is now central Mexico, were present in the Maya lowlands at least a generation earlier than experts had thought. At a nearby site called Chochkitam, the team also discovered a deep shaft full of burned human remains.",
+   "Tests on the human bones are still being carried out, so the conclusions may change. But the project shows that even sites that have been badly damaged by thieves can still hold important secrets, and that a problem can sometimes become an opportunity."
+  ],
+  "sources": [
+   {
+    "name": "Smithsonian Magazine, Dec 2026",
+    "url": "https://www.smithsonianmag.com/smart-news/decades-after-looters-ransakced-these-ancient-maya-sites-in-guatemala-archaeologists-are-using-the-same-tunnels-to-reach-untouched-royal-tombs-180989996/"
+   },
+   {
+    "name": "Live Science, Dec 2026",
+    "url": "https://livescience.com/archaeology/americas/hes-almost-remedying-a-past-evil-archaeologist-uses-tunnels-made-by-looters-to-find-royal-maya-tombs-in-guatemala"
+   },
+   {
+    "name": "Archaeology Magazine, Dec 2026",
+    "url": "https://archaeologymag.com/2026/12/maya-tombs-in-guatemala-early-teotihuacan-presence/"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "looter (n)",
+    "form": "looters",
+    "ko": "약탈자, 도굴꾼",
+    "ex": "The museum was attacked by looters during the war."
+   },
+   {
+    "en": "dig (v)",
+    "form": "dug",
+    "ko": "파다",
+    "ex": "The children dug a big hole in the sand."
+   },
+   {
+    "en": "treasure (n)",
+    "form": "treasures",
+    "ko": "보물",
+    "ex": "The museum holds many treasures from ancient Egypt."
+   },
+   {
+    "en": "clever (adj)",
+    "form": "clever",
+    "ko": "영리한, 기발한",
+    "ex": "That's a clever way to save money."
+   },
+   {
+    "en": "crawl (v)",
+    "form": "crawling",
+    "ko": "기어가다",
+    "ex": "The baby has just started crawling."
+   },
+   {
+    "en": "untouched (adj)",
+    "form": "untouched",
+    "ko": "손대지 않은, 그대로인",
+    "ex": "She left her dinner untouched."
+   },
+   {
+    "en": "pottery (n)",
+    "form": "pottery",
+    "ko": "도자기, 토기",
+    "ex": "I'm taking a pottery class on Saturdays."
+   },
+   {
+    "en": "pendant (n)",
+    "form": "pendant",
+    "ko": "펜던트, 목걸이 장식",
+    "ex": "She wore a silver pendant that her grandmother gave her."
+   },
+   {
+    "en": "be believed to be sth",
+    "form": "is believed to be",
+    "ko": "~인 것으로 여겨지다",
+    "ex": "The painting is believed to be over 300 years old."
+   },
+   {
+    "en": "remains (n)",
+    "form": "remains",
+    "ko": "유해, 유적",
+    "ex": "Human remains were found near the old castle."
+   },
+   {
+    "en": "carry out sth",
+    "form": "carried out",
+    "ko": "실시하다, 수행하다",
+    "ex": "The survey was carried out last month."
+   },
+   {
+    "en": "conclusion (n)",
+    "form": "conclusions",
+    "ko": "결론",
+    "ex": "Don't jump to conclusions before you know the facts."
+   }
+  ],
+  "questions": [
+   {
+    "q": "How did the archaeologists reach the tombs?",
+    "opts": [
+     "By using tunnels dug by looters",
+     "By using a robot",
+     "By digging from the top of the temple"
+    ],
+    "a": 0,
+    "why_ko": "도굴꾼들이 판 터널과 구덩이를 기어서 지나가 무덤에 닿았어요."
+   },
+   {
+    "q": "Why is the comal important?",
+    "opts": [
+     "It was made of gold",
+     "It is believed to be the oldest found in the Maya lowlands",
+     "It was used to store water"
+    ],
+    "a": 1,
+    "why_ko": "마야 저지대에서 발견된 가장 오래된 토르티야 접시로 여겨져요."
+   },
+   {
+    "q": "Why might the conclusions change?",
+    "opts": [
+     "The site will be closed",
+     "The tombs were damaged",
+     "Tests on the human bones are still being carried out"
+    ],
+    "a": 2,
+    "why_ko": "사람 뼈에 대한 검사가 아직 진행 중이라 결론이 바뀔 수 있어요."
+   }
+  ]
+ },
+ "writingTitle": "타코 가게에서 보낸 수요일 저녁",
+ "writing": [
+  {
+   "ko": "수요일 수업이 끝난 뒤, 나는 같은 조 친구 지훈이와 도서관에서 발표 자료를 만들었다.",
+   "hint": "After my classes on Wednesday · group project · make slides"
+  },
+  {
+   "ko": "우리 발표 주제는 세계의 자연재해였다.",
+   "hint": "The topic of our presentation was"
+  },
+  {
+   "ko": "지훈이는 파라과이에 강한 폭풍이 와서 수도의 전기가 끊겼다는 기사를 찾았다.",
+   "hint": "find an article saying that ... · the power was cut"
+  },
+  {
+   "ko": "80만 명이 마실 물도 없이 지내고 있다는 사실이 가장 충격적이었다.",
+   "hint": "The most shocking thing was that ... without drinking water"
+  },
+  {
+   "ko": "우리는 그 내용을 첫 번째 슬라이드에 넣기로 했다.",
+   "hint": "decide to put ... on the first slide"
+  },
+  {
+   "ko": "두 시간쯤 일하고 나니 둘 다 배가 너무 고팠다.",
+   "hint": "After working for about two hours"
+  },
+  {
+   "ko": "지훈이는 학교 근처에 새로 생긴 타코 가게에 가 보자고 했다.",
+   "hint": "suggest going to · new taco place"
+  },
+  {
+   "ko": "가게 안에서는 직원이 둥근 철판에 토르티야를 굽고 있었다.",
+   "hint": "past continuous · a round metal plate"
+  },
+  {
+   "ko": "그걸 보자 나는 오늘 아침에 읽은 마야 유적 기사가 생각났다.",
+   "hint": "It reminded me of the article I had read"
+  },
+  {
+   "ko": "과학자들이 도굴꾼들이 판 터널을 통해 왕의 무덤에 들어갔다는 내용이었다.",
+   "hint": "through tunnels that looters had dug"
+  },
+  {
+   "ko": "그 무덤에서 토르티야를 굽는 아주 오래된 접시가 발견되었다고 나는 지훈이에게 말해 주었다.",
+   "hint": "passive: an ancient plate for cooking tortillas had been found"
+  },
+  {
+   "ko": "지훈이는 1,600년 전 사람들도 우리처럼 토르티야를 먹었다는 게 신기하다고 했다.",
+   "hint": "It's amazing that people ... ate tortillas just like us"
+  },
+  {
+   "ko": "나는 타코 세 개를 시켰는데, 생각보다 훨씬 매웠다.",
+   "hint": "much spicier than I had expected"
+  },
+  {
+   "ko": "지훈이는 매운 음식을 잘 못 먹어서 물을 계속 마셨다.",
+   "hint": "Because he can't handle spicy food · kept drinking"
+  },
+  {
+   "ko": "저녁을 먹으면서 우리는 발표에서 누가 어느 부분을 맡을지 정했다.",
+   "hint": "While we were eating · who would do which part"
+  },
+  {
+   "ko": "내가 영어로 발표를 시작하고, 지훈이가 마무리하기로 했다.",
+   "hint": "I would start ... and Jihun would finish"
+  },
+  {
+   "ko": "발표를 잘하면 교수님께 좋은 점수를 받을 수 있을 것이다.",
+   "hint": "first conditional: If we do well, we will get ..."
+  },
+  {
+   "ko": "가게를 나왔을 때 밖에는 비가 조금씩 내리고 있었다.",
+   "hint": "When we left ... it was raining lightly"
+  },
+  {
+   "ko": "우산이 하나밖에 없어서 우리는 같이 쓰고 기숙사까지 걸었다.",
+   "hint": "Because we only had one umbrella · share it"
+  },
+  {
+   "ko": "바쁜 하루였지만, 맛있는 음식 덕분에 기분 좋게 하루를 마칠 수 있었다.",
+   "hint": "Thanks to · end the day in a good mood"
+  }
+ ],
+ "c1": {
+  "listening": {
+   "title": "Ottawa protest over fast-track bill · Bar association loses accreditation role · Arrest warrants for Philippine senator · Storm plunges Asunción into darkness",
+   "script": [
+    "Good morning. Here is the news.",
+    "Thousands of demonstrators, many of them from Indigenous communities, have taken to the streets of Ottawa in protest at a government bill designed to fast-track major projects.",
+    "The legislation would create special zones in which large industrial and infrastructure schemes could win approval far more quickly.",
+    "Opponents contend that it would trample on Indigenous rights and weaken environmental safeguards.",
+    "Prime Minister Mark Carney's government, however, insists the measures are essential if Canada is to attract investment and lessen its reliance on the United States amid an ongoing trade war.",
+    "In Washington, the Department of Education has revoked the American Bar Association's role as the federally recognised accreditor of law schools, with immediate effect.",
+    "The association's accrediting council had held the role since nineteen fifty-two.",
+    "Officials argue that the council failed to operate independently of the wider organisation, though they stress there will be no immediate impact on students' federal loans.",
+    "The association's president has warned that the decision will sow confusion among students and schools alike.",
+    "In the Philippines, an anti-graft court has issued arrest warrants for Senator Loren Legarda, her son, the congressman Leandro Leviste, and the former energy secretary Alfonso Cusi.",
+    "The case revolves around solar energy contracts said to be worth thirty-five point eight billion pesos.",
+    "Ms Legarda and her son, both reportedly abroad, have dismissed the charges as political persecution.",
+    "And in Paraguay, a ferocious overnight storm has claimed at least eleven lives and plunged much of the capital, Asunción, into darkness.",
+    "With some eight hundred thousand people also cut off from drinking water, the president has declared a state of emergency.",
+    "That's the news for today."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera, 9 Dec 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects"
+    },
+    {
+     "name": "CP24, 7 Dec 2026",
+     "url": "https://www.cp24.com/news/canada/2026/12/07/youth-lead-day-of-action-against-bill-c-39-during-assembly-of-first-nations-gathering/"
+    },
+    {
+     "name": "Reuters, 9 Dec 2026",
+     "url": "https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/"
+    },
+    {
+     "name": "WJLA, Dec 2026",
+     "url": "https://wjla.com/news/nation-world/education-dept-terminates-american-bar-associations-authority-to-accredit-law-schools-dei-supreme-court-rrt"
+    },
+    {
+     "name": "Reuters, 9 Dec 2026",
+     "url": "https://www.reuters.com/world/asia-pacific/philippine-court-orders-senators-arrest-ahead-duterte-impeachment-verdict-2026-12-09/"
+    },
+    {
+     "name": "GMA News, 9 Dec 2026",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1012101/sandiganbayan-orders-arrest-of-loren-legarda-leandro-leviste-alfonso-cusi/story/"
+    },
+    {
+     "name": "Al Jazeera, 9 Dec 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay"
+    },
+    {
+     "name": "MercoPress, 10 Dec 2026",
+     "url": "https://en.mercopress.com/2026/12/10/storm-kills-at-least-11-in-paraguay-as-alliana-declares-emergency"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "take to the streets",
+     "form": "taken to the streets",
+     "ko": "거리로 나서다, 시위에 나서다",
+     "ex": "Farmers have taken to the streets to demand better prices."
+    },
+    {
+     "en": "fast-track (v)",
+     "form": "fast-track",
+     "ko": "신속 처리하다",
+     "ex": "The council plans to fast-track the new housing scheme."
+    },
+    {
+     "en": "contend (v)",
+     "form": "contend",
+     "ko": "주장하다",
+     "ex": "Some economists contend that the tax will hurt small firms."
+    },
+    {
+     "en": "trample on sth",
+     "form": "trample on",
+     "ko": "(권리 등을) 짓밟다",
+     "ex": "The new rules trample on the rights of workers."
+    },
+    {
+     "en": "safeguard (n)",
+     "form": "safeguards",
+     "ko": "보호 장치, 안전장치",
+     "ex": "The app has strong safeguards to protect users' data."
+    },
+    {
+     "en": "revoke (v)",
+     "form": "revoked",
+     "ko": "취소하다, 철회하다",
+     "ex": "His licence was revoked after the accident."
+    },
+    {
+     "en": "with immediate effect",
+     "form": "with immediate effect",
+     "ko": "즉시 효력을 갖고, 즉각",
+     "ex": "The manager resigned with immediate effect."
+    },
+    {
+     "en": "sow confusion",
+     "form": "sow confusion",
+     "ko": "혼란을 일으키다",
+     "ex": "Changing the rules so late could sow confusion among voters."
+    },
+    {
+     "en": "revolve around sth",
+     "form": "revolves around",
+     "ko": "~을 중심으로 돌아가다, ~에 관한 것이다",
+     "ex": "The film revolves around a family secret."
+    },
+    {
+     "en": "dismiss sth as sth",
+     "form": "dismissed",
+     "ko": "~라며 일축하다",
+     "ex": "She dismissed the report as pure fiction."
+    },
+    {
+     "en": "plunge sth into sth",
+     "form": "plunged",
+     "ko": "(어떤 상태로) 빠뜨리다",
+     "ex": "The power cut plunged the whole street into darkness."
+    },
+    {
+     "en": "claim (v) (lives)",
+     "form": "claimed",
+     "ko": "(목숨을) 앗아가다",
+     "ex": "The fire claimed three lives."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the government's main justification for the Canadian bill?",
+     "opts": [
+      "It will strengthen Indigenous rights",
+      "It is needed to draw investment and reduce reliance on the US",
+      "It will protect the environment"
+     ],
+     "a": 1,
+     "why_ko": "투자를 끌어오고 미국 의존을 줄이는 데 꼭 필요하다는 게 정부 입장이에요."
+    },
+    {
+     "q": "What is the Department of Education's main criticism of the ABA's council?",
+     "opts": [
+      "It charged law schools too much",
+      "It approved too few schools",
+      "It was not sufficiently independent of the ABA"
+     ],
+     "a": 2,
+     "why_ko": "인증 위원회가 변호사협회 본체로부터 독립적으로 운영되지 못했다는 점을 문제 삼았어요."
+    },
+    {
+     "q": "How do Ms Legarda and her son characterise the case against them?",
+     "opts": [
+      "As politically motivated",
+      "As a misunderstanding about contracts",
+      "As justified but exaggerated"
+     ],
+     "a": 0,
+     "why_ko": "혐의를 정치적 박해(political persecution)라며 일축했어요."
+    }
+   ]
+  },
+  "reading": {
+   "title": "From Plunder to Discovery: How Looters' Tunnels Led to Royal Maya Tombs",
+   "lead": "In the forests of northern Guatemala, archaeologists have found an unlikely ally in the tunnels left behind by the very people who did the damage.",
+   "paras": [
+    "Looting has long been the scourge of Maya archaeology. Across the lowlands of northern Guatemala, ancient temples and palaces are riddled with tunnels and trenches hacked out by treasure hunters in search of saleable artefacts. For archaeologists, such damage usually means that crucial evidence has been lost for good. Objects removed in this way are cut off from the context that gives them meaning, making it impossible to know exactly where, or with whom, they were buried.",
+    "At La Honradez, once the seat of an ancient Maya dynasty, a team led by Francisco Estrada-Belli of Tulane University has turned that bleak reality to its advantage. Rather than digging fresh trenches, the researchers made their way through the passages the looters had left behind, penetrating deep into the structures. It was painstaking work, but it allowed the team to explore without inflicting further damage on the ancient buildings. Their persistence paid off: they came upon two royal tombs, dating from roughly the fourth and fifth centuries AD, which had somehow escaped the attention of the plunderers altogether.",
+    "The burials contained thirteen ceramic vessels, a necklace fashioned from seashells and a jade pendant bearing the image of Chaak, the Maya rain deity. Yet it is a humbler object that has caught the eye of specialists: a comal, the flat griddle on which tortillas are cooked. Thought to be the earliest example yet found in the Maya lowlands, it hints at cooking practices, and perhaps people, arriving from elsewhere.",
+    "That elsewhere may well be Teotihuacan, the great ancient metropolis of central Mexico. Estrada-Belli argues that the finds point to a Teotihuacan presence in the Maya lowlands at least a generation earlier than previously believed. At the nearby site of Chochkitam, his team also uncovered a deep shaft packed with cremated human remains, a discovery that could add weight to that interpretation.",
+    "Caution is nonetheless called for. Analysis of the human remains is still under way, and the conclusions will remain provisional until the results are in. There is also a certain irony in the method itself: as Estrada-Belli's work demonstrates, the scars left by looting can, in skilled hands, become a route to knowledge rather than merely a record of loss.",
+    "For a region where so much has already been carried off, it is a rare piece of good news, and a reminder that even ravaged sites may still have stories to tell."
+   ],
+   "sources": [
+    {
+     "name": "Smithsonian Magazine, Dec 2026",
+     "url": "https://www.smithsonianmag.com/smart-news/decades-after-looters-ransakced-these-ancient-maya-sites-in-guatemala-archaeologists-are-using-the-same-tunnels-to-reach-untouched-royal-tombs-180989996/"
+    },
+    {
+     "name": "Live Science, Dec 2026",
+     "url": "https://livescience.com/archaeology/americas/hes-almost-remedying-a-past-evil-archaeologist-uses-tunnels-made-by-looters-to-find-royal-maya-tombs-in-guatemala"
+    },
+    {
+     "name": "Archaeology Magazine, Dec 2026",
+     "url": "https://archaeologymag.com/2026/12/maya-tombs-in-guatemala-early-teotihuacan-presence/"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "scourge (n)",
+     "form": "scourge",
+     "ko": "골칫거리, 재앙",
+     "ex": "Unemployment remains the scourge of many small towns."
+    },
+    {
+     "en": "be riddled with sth",
+     "form": "riddled with",
+     "ko": "~투성이다, ~로 가득하다",
+     "ex": "The report was riddled with errors."
+    },
+    {
+     "en": "for good",
+     "form": "for good",
+     "ko": "영원히, 완전히",
+     "ex": "She left the country for good in 2019."
+    },
+    {
+     "en": "bleak (adj)",
+     "form": "bleak",
+     "ko": "암울한, 절망적인",
+     "ex": "The economic outlook for next year looks bleak."
+    },
+    {
+     "en": "turn sth to one's advantage",
+     "form": "to its advantage",
+     "ko": "~을 유리하게 이용하다",
+     "ex": "The small team turned its lack of money to its advantage."
+    },
+    {
+     "en": "pay off (v)",
+     "form": "paid off",
+     "ko": "성과를 거두다, 결실을 맺다",
+     "ex": "All those hours of practice finally paid off."
+    },
+    {
+     "en": "fashion (v)",
+     "form": "fashioned",
+     "ko": "(손으로) 만들다, 빚다",
+     "ex": "The bowl was fashioned from a single piece of wood."
+    },
+    {
+     "en": "catch sb's eye",
+     "form": "caught the eye",
+     "ko": "~의 눈길을 끌다",
+     "ex": "A small blue painting caught the eye of the collector."
+    },
+    {
+     "en": "hint at sth",
+     "form": "hints at",
+     "ko": "~을 암시하다",
+     "ex": "The minister's speech hints at a change of policy."
+    },
+    {
+     "en": "add weight to sth",
+     "form": "add weight to",
+     "ko": "~에 힘을 실어 주다, 뒷받침하다",
+     "ex": "New evidence may add weight to the theory."
+    },
+    {
+     "en": "under way",
+     "form": "under way",
+     "ko": "진행 중인",
+     "ex": "Repairs to the bridge are already under way."
+    },
+    {
+     "en": "ravaged (adj)",
+     "form": "ravaged",
+     "ko": "황폐해진, 파괴된",
+     "ex": "Aid has begun arriving in the ravaged region."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the writer's attitude towards looting in the first paragraph?",
+     "opts": [
+      "Neutral, since looters help archaeologists",
+      "Strongly negative, as it destroys evidence",
+      "Approving, because artefacts reach museums"
+     ],
+     "a": 1,
+     "why_ko": "도굴을 마야 고고학의 재앙(scourge)이라 부르며 증거가 영원히 사라진다고 했어요."
+    },
+    {
+     "q": "What does 'elsewhere' in the fourth paragraph refer back to?",
+     "opts": [
+      "A possible outside origin of the griddle and the people who used it",
+      "The place where the looters came from",
+      "Other sites in Guatemala"
+     ],
+     "a": 0,
+     "why_ko": "앞 문단에서 말한, 토르티야 접시와 사람들이 온 '다른 곳'이 테오티우아칸일 수 있다는 뜻이에요."
+    },
+    {
+     "q": "What irony does the writer point out?",
+     "opts": [
+      "Royal tombs contained only simple objects",
+      "The university paid the looters",
+      "Damage caused by looters has helped scientists make discoveries"
+     ],
+     "a": 2,
+     "why_ko": "약탈이 남긴 상처가 오히려 지식에 이르는 길이 되었다는 아이러니예요."
+    }
+   ]
+  },
+  "writingTitle": "로스쿨을 꿈꾸는 선배와의 점심",
+  "writing": [
+   {
+    "ko": "수요일 점심, 학생식당에서 로스쿨을 준비하는 서진 선배와 우연히 마주쳤다.",
+    "hint": "I happened to bump into ..., who is preparing for law school"
+   },
+   {
+    "ko": "선배는 미국 로스쿨에 지원할 생각인데 오늘 아침 뉴스 때문에 머리가 복잡하다고 했다.",
+    "hint": "Saying that she was planning to apply ..., she admitted ..."
+   },
+   {
+    "ko": "미국 교육부가 변호사협회의 로스쿨 인증 권한을 박탈했다는 소식이었다.",
+    "hint": "The news was that ... had been stripped of"
+   },
+   {
+    "ko": "지원하려던 학교가 인증을 잃게 되면 학위가 어떻게 되는지 걱정된다는 것이었다.",
+    "hint": "inversion: what would happen to ... were the school to lose ..."
+   },
+   {
+    "ko": "나는 당장 학생들에게는 영향이 없다고 하니 너무 걱정하지 말라고 했다.",
+    "hint": "Given that there will be no immediate impact, ..."
+   },
+   {
+    "ko": "그래도 선배는 확실해질 때까지 계획을 미루는 편이 낫겠다고 했다.",
+    "hint": "would rather put off ... until things become clearer"
+   },
+   {
+    "ko": "화제를 바꾸려고 나는 캐나다 오타와에서 벌어진 대규모 시위 이야기를 꺼냈다.",
+    "hint": "To change the subject, I brought up"
+   },
+   {
+    "ko": "원주민 공동체가 앞장선 시위였다는 점이 특히 인상 깊었다고 말했다.",
+    "hint": "cleft: What struck me most was that ..."
+   },
+   {
+    "ko": "선배는 개발을 빨리 하는 것과 누군가의 권리를 지키는 것 사이에서 균형을 잡기란 쉽지 않다고 했다.",
+    "hint": "Striking a balance between ... and ... is no easy matter"
+   },
+   {
+    "ko": "법을 공부하고 싶은 이유가 바로 그런 문제 때문이라고 선배는 덧붙였다.",
+    "hint": "cleft: It is precisely such issues that ..."
+   },
+   {
+    "ko": "그 말을 듣자 나는 내가 무엇을 위해 영어를 공부하는지 스스로에게 묻게 되었다.",
+    "hint": "Hearing that, I found myself asking ..."
+   },
+   {
+    "ko": "솔직히 지금까지는 그저 좋은 점수를 받기 위해서였던 것 같다.",
+    "hint": "Up until now · seem to have been merely"
+   },
+   {
+    "ko": "좀 더 일찍 목표를 정했더라면, 지금 훨씬 더 의욕적으로 공부하고 있을 것이다.",
+    "hint": "mixed conditional: If I had set ... earlier, I would now be ..."
+   },
+   {
+    "ko": "선배는 목표는 공부하면서 찾아도 늦지 않다고 나를 다독였다.",
+    "hint": "reassure me that it was not too late to ..."
+   },
+   {
+    "ko": "점심을 다 먹고 우리는 캠퍼스를 한 바퀴 걸었다.",
+    "hint": "Having finished lunch"
+   },
+   {
+    "ko": "잎이 다 떨어진 나무들 사이로 차가운 바람이 불었다.",
+    "hint": "participle: ... blowing through the bare trees"
+   },
+   {
+    "ko": "헤어지기 전에 선배는 나에게 영어 원서 한 권을 빌려주겠다고 약속했다.",
+    "hint": "Before we parted · promise to lend"
+   },
+   {
+    "ko": "선배가 대학원에 합격한다면, 나는 누구보다 먼저 축하해 주고 싶다.",
+    "hint": "inversion: Should she get into ..., I would like to be the first to ..."
+   },
+   {
+    "ko": "강의실로 돌아가는 길에, 나는 오늘의 대화가 내게 작은 방향을 제시해 주었다고 느꼈다.",
+    "hint": "On my way back · give me a sense of direction"
+   },
+   {
+    "ko": "언젠가 나도 누군가에게 그런 선배가 되고 싶다는 생각이 들었다.",
+    "hint": "It occurred to me that I would like to ..."
+   }
+  ]
+ }
+}

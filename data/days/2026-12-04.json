@@ -1,0 +1,754 @@
+{
+ "date": "2026-12-04",
+ "listening": {
+  "title": "Top court upholds ex-first lady's sentence · Denmark signs nuclear deal with France · Ethiopia to have a powerful president · Pretorius makes cricket history",
+  "script": [
+   "Hello, here is today's news.",
+   "South Korea's Supreme Court has upheld a five-year prison sentence for the former first lady, Kim Keon Hee.",
+   "She was found guilty of accepting luxury gifts, including jewellery and a designer bag, in return for favours.",
+   "The new term is added to a separate four-year sentence, so she now faces nine years in prison in total.",
+   "In Europe, Denmark has signed an agreement to work with France on nuclear deterrence.",
+   "Deterrence means having weapons that stop an enemy from attacking in the first place.",
+   "France will keep full control of its own nuclear weapons, and Denmark's ban on nuclear weapons on its soil in peacetime will stay in place.",
+   "In Africa, Ethiopia's parliament has approved changes to the constitution that create a powerful new president.",
+   "The president will lead both the state and the government for a six-year term.",
+   "Prime Minister Abiy Ahmed is widely expected to take the new role in April next year.",
+   "And in cricket, South Africa's Lhuan-dre Pretorius has made history at the age of just twenty.",
+   "He scored one hundred and twenty-four runs in a one-day match against Bangladesh.",
+   "That makes him the youngest man to score a century in all three international formats of the game.",
+   "That's the news for today."
+  ],
+  "sources": [
+   {
+    "name": "AP, 3 Dec 2026",
+    "url": "https://apnews.com/article/south-korea-kim-keon-hee-prison-gifts-874fa43cb39ad60ebffcd7fc0a6b8951"
+   },
+   {
+    "name": "Korea JoongAng Daily, 3 Dec 2026",
+    "url": "https://www.koreajoongangdaily.com/korea/supreme-court-upholds-kim-keon-hees-fiveyear-sentence-in-luxury-gifts-case/13004536"
+   },
+   {
+    "name": "Reuters, 3 Dec 2026",
+    "url": "https://www.reuters.com/world/europe/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france-2026-12-03/"
+   },
+   {
+    "name": "Élysée joint statement, 3 Dec 2026",
+    "url": "https://www.elysee.fr/en/emmanuel-macron/2026/12/03/joint-statement-on-strengthening-franco-danish-cooperation-on-forward-deterrence"
+   },
+   {
+    "name": "Reuters, 3 Dec 2026",
+    "url": "https://www.reuters.com/world/africa/ethiopias-prime-minister-abiy-become-president-following-constitutional-changes-2026-12-03/"
+   },
+   {
+    "name": "Al Jazeera, 3 Dec 2026",
+    "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul"
+   },
+   {
+    "name": "AFP, 4 Dec 2026",
+    "url": "https://www.afp.com/en/pretorius-completes-full-house-international-centuries-20"
+   },
+   {
+    "name": "TimesLIVE, 4 Dec 2026",
+    "url": "https://www.timeslive.co.za/sport/cricket/2026-12-04-pretorius-and-stubbs-power-proteas-to-series-victory/"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "uphold (v)",
+    "form": "upheld",
+    "ko": "(판결을) 확정하다, 유지하다",
+    "ex": "The court upheld the decision of the lower court."
+   },
+   {
+    "en": "sentence (n)",
+    "form": "sentence",
+    "ko": "형, 형벌",
+    "ex": "The judge gave him a two-year sentence."
+   },
+   {
+    "en": "in return for sth",
+    "form": "in return for",
+    "ko": "~의 대가로",
+    "ex": "She helped me move house in return for dinner."
+   },
+   {
+    "en": "in total",
+    "form": "in total",
+    "ko": "모두 합쳐서, 총",
+    "ex": "We spent forty dollars in total."
+   },
+   {
+    "en": "deterrence (n)",
+    "form": "deterrence",
+    "ko": "억지(력), 제지",
+    "ex": "Some people believe that high fines work as a form of deterrence."
+   },
+   {
+    "en": "in the first place",
+    "form": "in the first place",
+    "ko": "애초에, 처음부터",
+    "ex": "If you didn't want to come, why did you agree in the first place?"
+   },
+   {
+    "en": "stay in place",
+    "form": "stay in place",
+    "ko": "(제도·규칙이) 그대로 유지되다",
+    "ex": "The new rules will stay in place until next summer."
+   },
+   {
+    "en": "constitution (n)",
+    "form": "constitution",
+    "ko": "헌법",
+    "ex": "Changing the constitution needs the support of most lawmakers."
+   },
+   {
+    "en": "term (n)",
+    "form": "term",
+    "ko": "임기, (형의) 기간",
+    "ex": "The mayor is now in her second term."
+   },
+   {
+    "en": "be widely expected to do sth",
+    "form": "widely expected",
+    "ko": "~할 것으로 널리 예상되다",
+    "ex": "The new phone is widely expected to sell well."
+   },
+   {
+    "en": "make history",
+    "form": "made history",
+    "ko": "역사를 쓰다, 역사에 남다",
+    "ex": "She made history as the first woman to win the race."
+   },
+   {
+    "en": "century (n)",
+    "form": "century",
+    "ko": "(크리켓) 한 경기 100점; 100년",
+    "ex": "He scored a century in his first match for the team."
+   }
+  ],
+  "questions": [
+   {
+    "q": "How long is the new sentence for Kim Keon Hee?",
+    "opts": [
+     "Four years",
+     "Five years",
+     "Nine years"
+    ],
+    "a": 1,
+    "why_ko": "대법원이 확정한 이번 형은 5년이에요. 앞선 4년형과 합치면 총 9년이에요."
+   },
+   {
+    "q": "What will stay the same under Denmark's deal with France?",
+    "opts": [
+     "Denmark's ban on nuclear weapons on its soil in peacetime",
+     "Denmark's control of French weapons",
+     "France's plan to leave Europe"
+    ],
+    "a": 0,
+    "why_ko": "평시에 덴마크 땅에 핵무기를 두지 않는 원칙은 그대로 유지돼요(stay in place)."
+   },
+   {
+    "q": "Why is Pretorius's achievement special?",
+    "opts": [
+     "He played for Bangladesh",
+     "He scored two hundred runs",
+     "He is the youngest man to score centuries in all three formats"
+    ],
+    "a": 2,
+    "why_ko": "세 가지 국제 경기 형식 모두에서 100점을 낸 가장 어린 남자 선수가 됐어요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "A Tiny Passenger Under the Skin of the Sea Pig",
+  "lead": "Scientists in Japan have found a new kind of bacterium living inside one of the strangest animals on the deep-sea floor.",
+  "paras": [
+   "Deep at the bottom of the ocean lives a strange animal called the sea pig. Despite its name, it is not a pig at all. It is a kind of sea cucumber, a soft, slow animal that moves across the sea floor and feeds on bits of dead material in the mud. Now scientists in Japan have found that sea pigs carry a surprising passenger under their skin.",
+   "Researchers from the University of Tokyo studied eight sea pigs collected from the deep sea off northern Japan. When they examined the DNA inside the animals' body walls, they discovered a type of bacterium that nobody had described before. They have given it the name Abyssoplasma scotoplanesicola. In the animals they studied, this single bacterium made up more than seventy per cent of all the bacterial DNA beneath the skin.",
+   "The bacterium is unusual in several ways. Its genome, the full set of its genetic instructions, is tiny: about one-seventh the size of the genome of E. coli, a common bacterium. Because it has so few genes, it probably cannot make many of the things it needs to survive. Instead, it seems to depend on its host for basic materials such as amino acids and fats. At the same time, some of the proteins on its surface are huge, many times longer than an average bacterial protein.",
+   "Scientists do not yet know whether the bacterium helps or harms the sea pig. One idea is that it may protect its host from dangerous microbes, but this has not been proven. The team now wants to find out why this one bacterium is so successful and how it affects the animal's health.",
+   "Sea pigs matter more than most people realise. By eating and recycling material on the sea floor, they help to keep the deep-sea ecosystem healthy. Learning about the tiny life inside them could help us understand one of the least explored places on Earth."
+  ],
+  "sources": [
+   {
+    "name": "Nautilus, Nov 2026",
+    "url": "https://nautil.us/scientists-just-found-something-strange-under-the-skin-of-sea-pigs-1286685"
+   },
+   {
+    "name": "BBC Wildlife (Discover Wildlife), Nov 2026",
+    "url": "https://discoverwildlife.com/animal-facts/marine-animals/sea-pigs-bacteria"
+   },
+   {
+    "name": "Phys.org, Nov 2026",
+    "url": "https://phys.org/visualstories/2026-11-sea-pigs-abyss-host-unusual.amp"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "despite (prep)",
+    "form": "Despite",
+    "ko": "~에도 불구하고",
+    "ex": "Despite the rain, we went for a walk by the river."
+   },
+   {
+    "en": "passenger (n)",
+    "form": "passenger",
+    "ko": "승객; (비유) 함께 다니는 존재",
+    "ex": "I was the only passenger on the last bus."
+   },
+   {
+    "en": "collect (v)",
+    "form": "collected",
+    "ko": "모으다, 채집하다",
+    "ex": "The samples were collected from five different lakes."
+   },
+   {
+    "en": "examine (v)",
+    "form": "examined",
+    "ko": "조사하다, 검사하다",
+    "ex": "The doctor examined my knee carefully."
+   },
+   {
+    "en": "make up sth",
+    "form": "made up",
+    "ko": "(비율을) 차지하다, 구성하다",
+    "ex": "Women made up half of the team."
+   },
+   {
+    "en": "unusual (adj)",
+    "form": "unusual",
+    "ko": "특이한, 흔치 않은",
+    "ex": "It is unusual to see snow in this city."
+   },
+   {
+    "en": "depend on sth/sb",
+    "form": "depend on",
+    "ko": "~에 의존하다",
+    "ex": "Many small shops depend on tourists in summer."
+   },
+   {
+    "en": "host (n)",
+    "form": "host",
+    "ko": "숙주; 주인",
+    "ex": "The virus cannot survive long without a host."
+   },
+   {
+    "en": "protect sb/sth from sth",
+    "form": "protect",
+    "ko": "~로부터 보호하다",
+    "ex": "Sunscreen helps protect your skin from the sun."
+   },
+   {
+    "en": "recycle (v)",
+    "form": "recycling",
+    "ko": "재활용하다, 순환시키다",
+    "ex": "Our dorm has started recycling plastic bottles."
+   },
+   {
+    "en": "ecosystem (n)",
+    "form": "ecosystem",
+    "ko": "생태계",
+    "ex": "Pollution can damage the whole river ecosystem."
+   },
+   {
+    "en": "realise (v)",
+    "form": "realise",
+    "ko": "깨닫다, 알아차리다",
+    "ex": "I didn't realise how late it was."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is a sea pig?",
+    "opts": [
+     "A small deep-sea pig",
+     "A kind of sea cucumber",
+     "A type of bacterium"
+    ],
+    "a": 1,
+    "why_ko": "이름과 달리 돼지가 아니라 해삼(sea cucumber)의 한 종류예요."
+   },
+   {
+    "q": "Why does the bacterium probably depend on the sea pig?",
+    "opts": [
+     "Its genome is too small to make everything it needs",
+     "It cannot swim",
+     "It is afraid of other microbes"
+    ],
+    "a": 0,
+    "why_ko": "유전체가 아주 작아서 살아가는 데 필요한 것을 스스로 많이 만들지 못해요."
+   },
+   {
+    "q": "What do scientists still not know?",
+    "opts": [
+     "Where sea pigs live",
+     "What sea pigs eat",
+     "Whether the bacterium helps or harms the sea pig"
+    ],
+    "a": 2,
+    "why_ko": "박테리아가 바다돼지에게 도움이 되는지 해가 되는지는 아직 몰라요."
+   }
+  ]
+ },
+ "writingTitle": "도서관 아르바이트와 심해의 바다돼지",
+ "writing": [
+  {
+   "ko": "금요일 오후, 나는 학교 도서관에서 아르바이트를 하고 있었다.",
+   "hint": "On Friday afternoon · be working part-time at"
+  },
+  {
+   "ko": "손님이 거의 없어서 나는 반납된 책을 정리하면서 영어 뉴스를 들었다.",
+   "hint": "Because there were hardly any ... · sort the returned books"
+  },
+  {
+   "ko": "남아공의 스무 살 크리켓 선수가 세계 기록을 세웠다는 소식이 나왔다.",
+   "hint": "There was news that ... · set a world record"
+  },
+  {
+   "ko": "나와 동갑인 사람이 그런 일을 해냈다니 믿기지 않았다.",
+   "hint": "I couldn't believe that someone the same age as me had ..."
+  },
+  {
+   "ko": "그때 같은 과 친구 민호가 과학 잡지를 빌리러 왔다.",
+   "hint": "Just then · come to borrow"
+  },
+  {
+   "ko": "민호는 바다돼지라는 심해 동물에 관한 기사를 보여 주었다.",
+   "hint": "show me an article about · a deep-sea animal called"
+  },
+  {
+   "ko": "이름과 달리 바다돼지는 돼지가 아니라 해삼의 한 종류라고 했다.",
+   "hint": "Despite its name · not ... but ..."
+  },
+  {
+   "ko": "과학자들이 그 동물의 피부 아래에서 새로운 박테리아를 발견했다는 내용이었다.",
+   "hint": "passive: a new bacterium had been found under"
+  },
+  {
+   "ko": "민호는 그 박테리아가 도움이 되는지 해가 되는지 아직 아무도 모른다고 말했다.",
+   "hint": "reported speech: nobody knew yet whether ..."
+  },
+  {
+   "ko": "나는 바다 밑에 우리가 모르는 생명이 얼마나 많을지 궁금해졌다.",
+   "hint": "wonder how much life there might be ..."
+  },
+  {
+   "ko": "여섯 시에 아르바이트가 끝나자 우리는 학교 앞 분식집에 갔다.",
+   "hint": "When my shift finished at six"
+  },
+  {
+   "ko": "날씨가 추워서 우리는 따뜻한 라면을 두 그릇 시켰다.",
+   "hint": "Because it was cold · order two bowls of"
+  },
+  {
+   "ko": "민호는 다음 학기에 해양 생물 수업을 들을 거라고 했다.",
+   "hint": "be going to take a class on marine biology"
+  },
+  {
+   "ko": "나는 생물보다 언어에 더 관심이 있지만, 그 수업은 재미있을 것 같았다.",
+   "hint": "Although I'm more interested in ... than ... · sound interesting"
+  },
+  {
+   "ko": "덴마크가 프랑스와 핵 억지 협정을 맺었다는 뉴스도 잠깐 이야기했다.",
+   "hint": "We also talked briefly about the news that ... signed an agreement"
+  },
+  {
+   "ko": "민호는 국제 뉴스를 영어로 읽는 게 아직 어렵다고 털어놓았다.",
+   "hint": "admit that it is still hard to read ..."
+  },
+  {
+   "ko": "나는 매일 짧은 기사 하나씩 읽으면 금방 익숙해질 거라고 말했다.",
+   "hint": "first conditional: If you read ..., you will soon get used to it"
+  },
+  {
+   "ko": "만약 우리가 같이 공부한다면 더 오래 계속할 수 있을 거라는 생각이 들었다.",
+   "hint": "second conditional: If we studied together, we would ..."
+  },
+  {
+   "ko": "그래서 우리는 다음 주부터 매주 금요일에 영어 스터디를 하기로 했다.",
+   "hint": "decide to + verb · every Friday from next week"
+  },
+  {
+   "ko": "기숙사로 돌아오는 길에, 나는 오늘이 평범하지만 좋은 금요일이었다고 생각했다.",
+   "hint": "On my way back to · an ordinary but good"
+  }
+ ],
+ "c1": {
+  "listening": {
+   "title": "Kim Keon Hee's jail term upheld · Denmark signs up to French deterrence · Ethiopia moves to an executive presidency · Pretorius rewrites the record books",
+   "script": [
+    "Good morning. Here is the news.",
+    "South Korea's Supreme Court has upheld a five-year prison term for the former first lady, Kim Keon Hee, bringing to an end her appeal in a high-profile bribery case.",
+    "She was convicted of using her position as the wife of former President Yoon Suk Yeol to accept luxury jewellery, a designer handbag and other valuables in exchange for favours.",
+    "The ruling comes on top of a four-year sentence confirmed last month, leaving her facing nine years behind bars.",
+    "Her lawyers maintain that her guilt was never proven beyond reasonable doubt.",
+    "In a break with its traditionally cautious stance on nuclear weapons, Denmark has formally signed up to cooperate with France on nuclear deterrence.",
+    "The framework, signed in Paris by the Danish Prime Minister, Mette Frederiksen, and President Emmanuel Macron, follows a similar arrangement with the Netherlands a day earlier.",
+    "Crucially, France retains sole control over its nuclear arsenal, while Denmark's long-standing ban on nuclear weapons on its territory in peacetime remains intact.",
+    "Ethiopia's parliament, meanwhile, has approved a sweeping constitutional overhaul that replaces the parliamentary system with an executive presidency.",
+    "The new president, who will be chosen by parliament, will serve as both head of state and head of government for a six-year term, renewable once.",
+    "With parliament dominated by his Prosperity Party, Prime Minister Abiy Ahmed is widely tipped to assume the role in April next year.",
+    "Some commentators point out that the changes could, in theory, keep him in office until twenty thirty-nine.",
+    "And in cricket, South Africa's Lhuan-dre Pretorius has rewritten the record books at the age of just twenty.",
+    "His innings of one hundred and twenty-four against Bangladesh made him the youngest man ever to have scored a century in all three international formats.",
+    "He eclipsed the previous record, held by Zimbabwe's Brian Bennett, by more than a year.",
+    "That's the news for today."
+   ],
+   "sources": [
+    {
+     "name": "AP, 3 Dec 2026",
+     "url": "https://apnews.com/article/south-korea-kim-keon-hee-prison-gifts-874fa43cb39ad60ebffcd7fc0a6b8951"
+    },
+    {
+     "name": "Korea JoongAng Daily, 3 Dec 2026",
+     "url": "https://www.koreajoongangdaily.com/korea/supreme-court-upholds-kim-keon-hees-fiveyear-sentence-in-luxury-gifts-case/13004536"
+    },
+    {
+     "name": "Reuters, 3 Dec 2026",
+     "url": "https://www.reuters.com/world/europe/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france-2026-12-03/"
+    },
+    {
+     "name": "Élysée joint statement, 3 Dec 2026",
+     "url": "https://www.elysee.fr/en/emmanuel-macron/2026/12/03/joint-statement-on-strengthening-franco-danish-cooperation-on-forward-deterrence"
+    },
+    {
+     "name": "Reuters, 3 Dec 2026",
+     "url": "https://www.reuters.com/world/africa/ethiopias-prime-minister-abiy-become-president-following-constitutional-changes-2026-12-03/"
+    },
+    {
+     "name": "Al Jazeera, 3 Dec 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul"
+    },
+    {
+     "name": "AFP, 4 Dec 2026",
+     "url": "https://www.afp.com/en/pretorius-completes-full-house-international-centuries-20"
+    },
+    {
+     "name": "Al Jazeera, 5 Dec 2026",
+     "url": "https://www.aljazeera.com/sports/2026/12/5/lhuan-dre-pretorius-south-africa-youngest-player-century-all-formats"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "bring sth to an end",
+     "form": "bringing to an end",
+     "ko": "~을 끝내다, 종결시키다",
+     "ex": "The deal succeeded in bringing to an end a dispute that had lasted a decade."
+    },
+    {
+     "en": "convict (v)",
+     "form": "convicted",
+     "ko": "유죄 판결을 내리다",
+     "ex": "He was convicted of fraud and fined heavily."
+    },
+    {
+     "en": "in exchange for sth",
+     "form": "in exchange for",
+     "ko": "~와 맞바꾸어, ~의 대가로",
+     "ex": "They offered free coffee in exchange for honest feedback."
+    },
+    {
+     "en": "on top of sth",
+     "form": "on top of",
+     "ko": "~에 더해, ~뿐 아니라",
+     "ex": "We have to pay for heating on top of the rent."
+    },
+    {
+     "en": "behind bars",
+     "form": "behind bars",
+     "ko": "수감되어, 감옥에서",
+     "ex": "The gang leader will spend the next decade behind bars."
+    },
+    {
+     "en": "beyond reasonable doubt",
+     "form": "beyond reasonable doubt",
+     "ko": "합리적 의심의 여지 없이",
+     "ex": "The prosecution must prove its case beyond reasonable doubt."
+    },
+    {
+     "en": "sign up to sth",
+     "form": "signed up to",
+     "ko": "(협정·약속에) 동참하다, 서명하다",
+     "ex": "Over forty countries have signed up to the climate pledge."
+    },
+    {
+     "en": "retain (v)",
+     "form": "retains",
+     "ko": "보유하다, 유지하다",
+     "ex": "The club retains the right to cancel the event."
+    },
+    {
+     "en": "intact (adj)",
+     "form": "intact",
+     "ko": "온전한, 손상되지 않은",
+     "ex": "Remarkably, the old bridge survived the flood intact."
+    },
+    {
+     "en": "overhaul (n)",
+     "form": "overhaul",
+     "ko": "전면 개편, 정비",
+     "ex": "The tax system is in need of a complete overhaul."
+    },
+    {
+     "en": "be tipped to do sth",
+     "form": "tipped to",
+     "ko": "~할 것으로 점쳐지다",
+     "ex": "She is tipped to become the next party leader."
+    },
+    {
+     "en": "eclipse (v)",
+     "form": "eclipsed",
+     "ko": "(기록 등을) 능가하다, 빛을 잃게 하다",
+     "ex": "His new record eclipsed the one set ten years earlier."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the bulletin suggest about Kim Keon Hee's legal battle in this case?",
+     "opts": [
+      "It has reached its final stage",
+      "It will now go to a lower court",
+      "It has been postponed until next year"
+     ],
+     "a": 0,
+     "why_ko": "대법원 판결로 이 사건의 항소가 끝났다(bringing to an end her appeal)고 했어요."
+    },
+    {
+     "q": "What is implied about Denmark's decision?",
+     "opts": [
+      "It gives Denmark its own nuclear weapons",
+      "It marks a departure from its usual position",
+      "It was forced on Denmark by France"
+     ],
+     "a": 1,
+     "why_ko": "핵무기에 대해 전통적으로 신중했던 입장과 결별(a break with)했다고 했어요."
+    },
+    {
+     "q": "Which concern about Ethiopia's reform is mentioned?",
+     "opts": [
+      "It will weaken the president",
+      "It abolishes parliament altogether",
+      "It could keep Abiy in office for many years"
+     ],
+     "a": 2,
+     "why_ko": "이론상 2039년까지 아비 총리가 자리를 지킬 수 있다고 지적하는 사람들이 있어요."
+    }
+   ]
+  },
+  "reading": {
+   "title": "The Hidden Tenant of the Abyss",
+   "lead": "Scientists have found that a little-known deep-sea creature plays host to a mysterious microbe with a remarkably stripped-down genome, and nobody is yet sure whose side it is on.",
+   "paras": [
+    "Few animals are as easy to overlook as the sea pig. A plump relative of the sea cucumber, it trundles across the ocean floor at great depths, hoovering up organic debris from the sediment. Yet beneath its unremarkable exterior, researchers have now discovered, lies a thriving and previously unknown microbial partner.",
+    "The finding comes from a team at the University of Tokyo, who analysed eight sea pigs retrieved from the deep waters off northern Japan. Sequencing the DNA in the animals' body walls, they came across a bacterium that had never been described, and which they have provisionally named Candidatus Abyssoplasma scotoplanesicola. Far from being a minor resident, it turned out to dominate its surroundings, accounting for between roughly three-quarters and almost all of the bacterial DNA found beneath the skin.",
+    "What makes the microbe particularly intriguing is how little it appears to be able to do on its own. Its genome runs to a mere 649,000 DNA letters, around a seventh of the size of that of E. coli, the familiar laboratory bacterium. Stripped of so much genetic machinery, it almost certainly relies on its host for essentials such as amino acids, the components of fats, and minerals. In that sense, it resembles a lodger who has handed over most of the household chores to the landlord.",
+    "Paradoxically, while its genome is tiny, some of its surface proteins are enormous. Certain of them contain more than 5,000 amino acids, whereas a typical bacterial protein has around 300. What purpose these giant proteins serve has yet to be established, and the contrast between such a pared-down genome and such outsized molecules is one of the puzzles the team is keen to resolve.",
+    "Whether the relationship benefits the sea pig is still an open question. One hypothesis is that the bacterium helps to shield its host from harmful pathogens, but this has yet to be demonstrated. The researchers now hope to establish what gives the microbe its competitive edge over rival bacteria and what bearing, if any, it has on the animal's health. Until then, it would be premature to label the microbe either a friend or a freeloader.",
+    "The stakes are not purely academic. By consuming and recycling organic matter, sea pigs play a part in keeping nutrients moving through the deep-sea ecosystem. Understanding the hidden partnerships that sustain them may, in turn, shed light on how life copes in one of the most inhospitable and least explored environments on the planet."
+   ],
+   "sources": [
+    {
+     "name": "Nautilus, Nov 2026",
+     "url": "https://nautil.us/scientists-just-found-something-strange-under-the-skin-of-sea-pigs-1286685"
+    },
+    {
+     "name": "BBC Wildlife (Discover Wildlife), Nov 2026",
+     "url": "https://discoverwildlife.com/animal-facts/marine-animals/sea-pigs-bacteria"
+    },
+    {
+     "name": "Phys.org, Nov 2026",
+     "url": "https://phys.org/visualstories/2026-11-sea-pigs-abyss-host-unusual.amp"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "overlook (v)",
+     "form": "overlook",
+     "ko": "간과하다, 못 보고 넘기다",
+     "ex": "It is easy to overlook small mistakes when you are tired."
+    },
+    {
+     "en": "hoover up sth",
+     "form": "hoovering up",
+     "ko": "(빨아들이듯) 먹어 치우다, 싹 쓸어 담다",
+     "ex": "Big companies are hoovering up smaller rivals."
+    },
+    {
+     "en": "debris (n)",
+     "form": "debris",
+     "ko": "잔해, 부스러기",
+     "ex": "Workers spent days clearing debris after the storm."
+    },
+    {
+     "en": "retrieve (v)",
+     "form": "retrieved",
+     "ko": "회수하다, 건져 올리다",
+     "ex": "Divers retrieved the phone from the bottom of the lake."
+    },
+    {
+     "en": "provisionally (adv)",
+     "form": "provisionally",
+     "ko": "잠정적으로, 임시로",
+     "ex": "The meeting has been provisionally scheduled for Friday."
+    },
+    {
+     "en": "account for sth",
+     "form": "accounting for",
+     "ko": "(비율을) 차지하다",
+     "ex": "Tourism is a key industry, accounting for a fifth of jobs in the region."
+    },
+    {
+     "en": "intriguing (adj)",
+     "form": "intriguing",
+     "ko": "흥미를 자아내는",
+     "ex": "The film raises some intriguing questions about memory."
+    },
+    {
+     "en": "a mere ...",
+     "form": "a mere",
+     "ko": "고작 ~, 불과 ~",
+     "ex": "The tickets sold out in a mere ten minutes."
+    },
+    {
+     "en": "paradoxically (adv)",
+     "form": "Paradoxically",
+     "ko": "역설적으로",
+     "ex": "Paradoxically, the busier I am, the more I get done."
+    },
+    {
+     "en": "competitive edge (n)",
+     "form": "competitive edge",
+     "ko": "경쟁 우위",
+     "ex": "Good design gives the firm a competitive edge."
+    },
+    {
+     "en": "shed light on sth",
+     "form": "shed light on",
+     "ko": "~을 밝히다, 해명하는 데 도움이 되다",
+     "ex": "The letters may shed light on the writer's final years."
+    },
+    {
+     "en": "inhospitable (adj)",
+     "form": "inhospitable",
+     "ko": "(환경이) 살기 힘든, 척박한",
+     "ex": "Antarctica is one of the most inhospitable places on Earth."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the writer's main point in the first paragraph?",
+     "opts": [
+      "Sea pigs are among the ocean's fastest animals",
+      "An overlooked animal turns out to hide something surprising",
+      "Sea cucumbers are closely related to pigs"
+     ],
+     "a": 1,
+     "why_ko": "눈에 잘 띄지 않는 동물 속에 놀라운 미생물 파트너가 숨어 있었다는 내용이에요."
+    },
+    {
+     "q": "What can be inferred from the size of the bacterium's genome?",
+     "opts": [
+      "It cannot survive independently of its host",
+      "It is closely related to E. coli",
+      "It causes disease in sea pigs"
+     ],
+     "a": 0,
+     "why_ko": "유전 기능이 크게 줄어 숙주에게 필수 영양을 거의 확실히 의존한다고 했어요."
+    },
+    {
+     "q": "What is the purpose of the final paragraph?",
+     "opts": [
+      "To criticise the cost of deep-sea research",
+      "To describe how sea pigs are caught",
+      "To explain why the findings matter beyond the laboratory"
+     ],
+     "a": 2,
+     "why_ko": "이 연구가 심해 생태계와 생명 이해에 왜 중요한지(not purely academic) 설명해요."
+    }
+   ]
+  },
+  "writingTitle": "교환학생 면접 전날 밤",
+  "writing": [
+   {
+    "ko": "교환학생 면접을 하루 앞둔 금요일 밤, 나는 하은이와 학교 앞 카페에 마주 앉아 있었다.",
+    "hint": "With my exchange interview only a day away, ..."
+   },
+   {
+    "ko": "면접관이 시사 문제를 물어볼지도 모른다는 말에, 우리는 그 주의 뉴스를 정리해 보기로 했다.",
+    "hint": "Having heard that ... might ask about current affairs"
+   },
+   {
+    "ko": "하은이가 먼저 꺼낸 것은 에티오피아가 헌법을 바꿔 대통령제로 전환한다는 소식이었다.",
+    "hint": "cleft: The first story Haeun brought up was ..."
+   },
+   {
+    "ko": "한 사람이 그렇게 오래 권력을 쥘 수 있게 된다면 민주주의가 약해지지 않겠느냐고 그녀가 물었다.",
+    "hint": "ask whether democracy wouldn't be weakened if ..."
+   },
+   {
+    "ko": "나는 제도 자체보다 그것을 견제할 장치가 있느냐가 더 중요하다고 답했다.",
+    "hint": "what matters more is whether there are checks on ..."
+   },
+   {
+    "ko": "솔직히 말하면, 그 대답이 면접에서 통할지는 나도 확신할 수 없었다.",
+    "hint": "To be honest · whether ... would go down well"
+   },
+   {
+    "ko": "분위기를 바꾸려고 나는 스무 살 크리켓 선수의 기록 이야기를 꺼냈다.",
+    "hint": "In an attempt to lighten the mood"
+   },
+   {
+    "ko": "크리켓 규칙을 전혀 모르는 하은이는 '센추리'가 백 년이라는 뜻인 줄 알았다고 해서 우리는 한참 웃었다.",
+    "hint": "Not knowing ... · had assumed that ..."
+   },
+   {
+    "ko": "그 나이 때를 돌이켜 보면, 나는 수강 신청 하나에도 쩔쩔맸던 것 같다.",
+    "hint": "Looking back on ..., I seem to have struggled with ..."
+   },
+   {
+    "ko": "그때 조금 더 대담했더라면 지금쯤 훨씬 더 많은 경험을 했을 텐데.",
+    "hint": "mixed conditional: Had I been bolder then, I would now have ..."
+   },
+   {
+    "ko": "하은이는 지금이라도 늦지 않았다며 내 어깨를 두드렸다.",
+    "hint": "Insisting that it was not too late"
+   },
+   {
+    "ko": "우리는 서로 예상 질문을 던지며 영어로 대답하는 연습을 했다.",
+    "hint": "take turns -ing · throwing likely questions at each other"
+   },
+   {
+    "ko": "'최근에 가장 놀라웠던 발견은 무엇인가요?'라는 질문에 나는 바다돼지 이야기를 했다.",
+    "hint": "Asked what recent discovery had surprised me most, I ..."
+   },
+   {
+    "ko": "그토록 깊은 바다에도 아직 이름 없는 생명이 살고 있다는 사실이 나를 겸손하게 만든다고 말했다.",
+    "hint": "The fact that ... humbles me"
+   },
+   {
+    "ko": "하은이는 그 대답이 내가 왜 낯선 곳에서 공부하고 싶은지를 잘 보여 준다고 했다.",
+    "hint": "say that the answer showed why I ..."
+   },
+   {
+    "ko": "카페가 문을 닫을 무렵이 되어서야 우리는 준비를 마쳤다.",
+    "hint": "inversion: Only when the café was about to close did we ..."
+   },
+   {
+    "ko": "밖에 나오니 첫눈이 내리고 있어서, 우리는 잠시 말없이 서 있었다.",
+    "hint": "Stepping outside, we found ... · stand in silence"
+   },
+   {
+    "ko": "하은이는 내일 결과가 어떻든 오늘 밤을 기억할 거라고 말했다.",
+    "hint": "whatever the outcome · would remember"
+   },
+   {
+    "ko": "나 역시 붙든 떨어지든 이 준비 과정이 헛되지 않았다고 생각했다.",
+    "hint": "whether I passed or not · not in vain"
+   },
+   {
+    "ko": "기숙사로 돌아가는 길에, 나는 내일 면접장에서 떨기보다는 즐기기로 마음먹었다.",
+    "hint": "would rather enjoy it than ... · make up my mind"
+   }
+  ]
+ }
+}
