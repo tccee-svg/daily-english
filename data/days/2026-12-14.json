@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-14",
+ "listening": {
+  "title": "Lee heads to the G20 in Miami · French Greens back Mélenchon · Transnistria votes for a new leader · Wang Zhiyi and Antonsen win badminton finals",
+  "script": [
+   "Hello, here is today's news.",
+   "South Korea's President Lee Jae Myung has left for the United States to attend a summit of the Group of Twenty major economies in Miami.",
+   "The two-day meeting, which is being hosted by President Donald Trump, begins on Monday.",
+   "Mr Lee is due to speak about economic growth and energy, and he will also attend a dinner given by Mr Trump.",
+   "Officials in Seoul say they are hoping to arrange separate talks with the leaders of major countries, and Mr Trump has said that the two men will meet.",
+   "In France, members of the Green party have voted to support the far-left politician Jean-Luc Mélenchon in next year's presidential election.",
+   "Sixty-seven per cent of the members who took part approved the deal, which means that the Green leader, Marine Tondelier, will no longer run for president herself.",
+   "The two parties have also agreed to campaign together in the parliamentary elections that will follow.",
+   "In eastern Europe, people in Transnistria, a breakaway region of Moldova, have voted for a new leader.",
+   "The region, which is home to about four hundred and fifty thousand people, declared independence in nineteen ninety, but no country recognises it, not even Russia.",
+   "The current leader cannot stand again after two terms, and the deputy prime minister, Vitalie Neagu, is expected to win.",
+   "Moldova's government has said that it will not accept the result.",
+   "And in badminton, China's Wang Zhiyi and Denmark's Anders Antonsen have won the season-ending World Tour Finals in Hangzhou, China.",
+   "Earlier in the week, Wang had ended the fifty-seven-match winning streak of South Korea's world number one, An Se-young.",
+   "That's the news for today."
+  ],
+  "sources": [
+   {"name": "The Korea Times, 13 Dec 2026", "url": "https://www.koreatimes.co.kr/southkorea/politics/20261213/lee-leaves-for-miami-to-attend-g20-summit"},
+   {"name": "SBS News, 14 Dec 2026", "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008890956"},
+   {"name": "France 24, 13 Dec 2026", "url": "https://www.france24.com/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon"},
+   {"name": "AP via ABC News, 13 Dec 2026", "url": "https://abcnews.com/International/wireStory/frances-greens-back-mlenchon-coalition-deal-presidential-election-138883277"},
+   {"name": "Reuters via Yahoo News UK, 13 Dec 2026", "url": "https://uk.news.yahoo.com/separatist-moldovan-region-voting-leader-094851929.html"},
+   {"name": "AFP via New Straits Times, 13 Dec 2026", "url": "https://www.nst.com.my/sports/badminton/2026/12/1598657/denmarks-antonsen-chinas-wang-win-season-ending-badminton-titles"},
+   {"name": "Korea JoongAng Daily, 11 Dec 2026", "url": "https://www.koreajoongangdaily.com/sports/top-shuttler-an-seyoungs-57match-streak-ends/13019289"}
+  ],
+  "vocab": [
+   {"en": "attend (v)", "form": "attend", "ko": "참석하다", "ex": "About two hundred students will attend the graduation ceremony."},
+   {"en": "summit (n)", "form": "summit", "ko": "정상 회담, 정상 회의", "ex": "The leaders discussed climate change at the summit."},
+   {"en": "host (v)", "form": "hosted", "ko": "(행사를) 주최하다", "ex": "Seoul hosted the Olympic Games in 1988."},
+   {"en": "arrange (v)", "form": "arrange", "ko": "마련하다, 준비하다", "ex": "Could you arrange a meeting with the manager for Friday?"},
+   {"en": "far-left (adj)", "form": "far-left", "ko": "극좌의", "ex": "The far-left party won only a few seats."},
+   {"en": "take part (in sth)", "form": "took part", "ko": "(~에) 참여하다", "ex": "More than a thousand runners took part in the race."},
+   {"en": "run for president", "form": "run for president", "ko": "대통령 선거에 출마하다", "ex": "She plans to run for president next year."},
+   {"en": "campaign (v)", "form": "campaign", "ko": "선거 운동을 하다, 캠페인을 벌이다", "ex": "Local people campaign every year to protect the park."},
+   {"en": "breakaway (adj)", "form": "breakaway", "ko": "분리 독립한, 이탈한", "ex": "The breakaway group formed its own club."},
+   {"en": "declare independence", "form": "declared independence", "ko": "독립을 선언하다", "ex": "The country declared independence after the war."},
+   {"en": "recognise (v)", "form": "recognises", "ko": "(국가·정부를) 인정하다, 승인하다", "ex": "No other country recognises the island as independent."},
+   {"en": "winning streak (n)", "form": "winning streak", "ko": "연승 (행진)", "ex": "Our team's winning streak ended last night."}
+  ],
+  "questions": [
+   {"q": "Where is the G20 summit being held?", "opts": ["In Seoul", "In Miami", "In Hangzhou"], "a": 1, "why_ko": "G20 정상회의는 미국 마이애미(Miami)에서 열려요."},
+   {"q": "What does the Green party's vote mean for Marine Tondelier?", "opts": ["She will lead the new alliance", "She will join the government", "She will no longer run for president"], "a": 2, "why_ko": "녹색당이 멜랑숑을 지지하기로 해서 통들리에 대표는 대선에 출마하지 않아요."},
+   {"q": "What did Wang Zhiyi do earlier in the week?", "opts": ["She ended An Se-young's winning streak", "She lost to An Se-young", "She retired from badminton"], "a": 0, "why_ko": "왕즈이가 안세영의 57연승(winning streak)을 끝냈어요."}
+  ]
+ },
+ "reading": {
+  "title": "Two Gorilla Sisters Team Up to Reach a Treat",
+  "lead": "At a zoo in Israel, one gorilla stood still while her sister climbed onto her back to reach leaves high up in a tree.",
+  "paras": [
+   "Scientists in Israel have recorded two gorillas working together in a surprising way. At the Ramat Gan Safari, a zoo near Tel Aviv, one female gorilla allowed her sister to climb onto her back so that she could reach a branch that was too high for either of them. Researchers from Tel Aviv University say it is a clear example of cooperation, which means working together to achieve the same goal.",
+   "The two animals, Amelia and Lisha, are western lowland gorillas and half-sisters. Their keepers first became curious in September 2024, when they saw the pair eating bark and leaves from a large branch that had been out of reach. The gorillas could not simply climb the tree, because there was an electric barrier around its trunk. So the keepers checked the security cameras.",
+   "The video showed Amelia climbing onto a rock under the tree. Lisha then joined her and stood firmly on all fours. Amelia climbed onto her sister's back, stood up and reached upwards as far as she could. In this way, she managed to break off a branch about 4.5 metres above the ground.",
+   "The sisters have been filmed doing this three times, in 2021, 2024 and 2025, and they always took the same positions. Nobody had trained them. In a video from June 2025, Lisha walked up to Amelia on her own and turned her back to her, as if she was offering to help again. However, the food was not always shared: that time, only Amelia ate the leaves.",
+   "The researchers admit that three events involving two animals are not enough to draw firm conclusions. The cameras could not show whether the gorillas communicated or planned their actions. Still, the team believes the study shows that gorillas are cleverer than many people used to think, and that it may even help to explain how cooperation developed during human evolution."
+  ],
+  "sources": [
+   {"name": "ScienceDaily (Tel Aviv University), 3 Dec 2026", "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"},
+   {"name": "Phys.org (Tel Aviv University), 16 Nov 2026", "url": "https://phys.org/news/2026-11-gorillas-ladder-high.html"},
+   {"name": "Tel Aviv University, 16 Nov 2026", "url": "https://english.tau.ac.il/research/two-gorillas-one-goal"}
+  ],
+  "vocab": [
+   {"en": "surprising (adj)", "form": "surprising", "ko": "놀라운", "ex": "It was surprising to see snow in April."},
+   {"en": "cooperation (n)", "form": "cooperation", "ko": "협력, 협동", "ex": "The project needs cooperation between students and teachers."},
+   {"en": "achieve (v)", "form": "achieve", "ko": "이루다, 달성하다", "ex": "You can achieve your goals if you work hard."},
+   {"en": "curious (adj)", "form": "curious", "ko": "궁금한, 호기심이 많은", "ex": "The cat was curious about the new box."},
+   {"en": "out of reach", "form": "out of reach", "ko": "손이 닿지 않는 곳에", "ex": "Keep medicine out of reach of children."},
+   {"en": "trunk (n)", "form": "trunk", "ko": "(나무의) 줄기", "ex": "Someone had carved a heart into the trunk of the old tree."},
+   {"en": "firmly (adv)", "form": "firmly", "ko": "단단히, 확고하게", "ex": "Hold the ladder firmly while I climb."},
+   {"en": "manage to do sth", "form": "managed to", "ko": "(어렵게) ~해 내다", "ex": "I finally managed to finish my essay at midnight."},
+   {"en": "on one's own", "form": "on her own", "ko": "혼자서, 스스로", "ex": "My little sister tied her shoes on her own for the first time."},
+   {"en": "offer to do sth", "form": "offering to", "ko": "~하겠다고 제안하다", "ex": "He called me, offering to help with the move."},
+   {"en": "conclusion (n)", "form": "conclusions", "ko": "결론", "ex": "It's too early to draw any conclusions from the data."},
+   {"en": "communicate (v)", "form": "communicated", "ko": "의사소통하다", "ex": "Before phones, people communicated by letter."}
+  ],
+  "questions": [
+   {"q": "Why couldn't the gorillas climb the tree?", "opts": ["It was too thin", "There was an electric barrier around the trunk", "The keepers were watching them"], "a": 1, "why_ko": "나무줄기 둘레에 전기 차단 장치(electric barrier)가 있었어요."},
+   {"q": "What did Lisha do in June 2025?", "opts": ["She turned her back to Amelia, ready to help", "She refused to help Amelia", "She ate all the leaves herself"], "a": 0, "why_ko": "리샤가 스스로 다가와 등을 돌려 다시 도와줄 준비를 했어요."},
+   {"q": "Why are the researchers careful about their findings?", "opts": ["The zoo did not allow filming", "The gorillas had been trained", "They only have three events involving two animals"], "a": 2, "why_ko": "두 마리가 관련된 세 번의 사건만으로는 확실한 결론을 내리기 어려워요."}
+  ]
+ },
+ "writingTitle": "사촌 동생과 함께한 동물원 나들이",
+ "writing": [
+  {"ko": "토요일 아침, 나는 여덟 살 사촌 동생 서윤이를 데리고 동물원에 갔다.", "hint": "take my eight-year-old cousin to the zoo"},
+  {"ko": "이모가 출장을 가셔서 내가 하루 동안 서윤이를 돌보기로 했기 때문이다.", "hint": "because · go on a business trip · agree to look after"},
+  {"ko": "지하철에서 서윤이는 계속 배드민턴 이야기만 했다.", "hint": "keep + -ing: kept talking about"},
+  {"ko": "서윤이는 봄부터 학교에서 배드민턴을 배워 왔고, 가장 좋아하는 선수는 안세영이다.", "hint": "present perfect continuous: has been learning ... since the spring"},
+  {"ko": "서윤이는 안세영 선수의 57연승이 끝났다는 소식을 듣고 무척 속상했다고 말했다.", "hint": "reported speech: said (that) she had been upset when she heard that ... winning streak had ended"},
+  {"ko": "나는 훌륭한 선수도 가끔은 진다고 말해 주었다.", "hint": "tell sb that even great players lose sometimes"},
+  {"ko": "동물원에 도착하니 하늘은 맑았지만 바람이 매서웠다.", "hint": "When we arrived · Although the sky was clear · a bitter wind"},
+  {"ko": "우리는 가장 먼저 고릴라 우리로 갔다.", "hint": "go straight to the gorilla enclosure"},
+  {"ko": "나는 서윤이에게 이스라엘의 한 동물원에 사는 고릴라 자매에 관한 기사 이야기를 해 주었다.", "hint": "tell sb about an article · relative clause: who live in a zoo in Israel"},
+  {"ko": "한 마리가 다른 한 마리의 등에 올라가 높은 나뭇가지에 손을 뻗었다고 설명했다.", "hint": "explain that one had climbed onto the other's back to reach"},
+  {"ko": "서윤이는 우리도 그렇게 할 수 있다며 깔깔 웃었다.", "hint": "laugh, saying that we could do that too"},
+  {"ko": "나는 그러다가는 우리 둘 다 넘어질 거라고 대답했다.", "hint": "reply that we would both fall over if we tried"},
+  {"ko": "점심으로 우리는 매점에서 김밥과 따뜻한 어묵을 사 먹었다.", "hint": "For lunch · buy · at the snack bar"},
+  {"ko": "점심을 먹은 후에 서윤이는 기린을 보러 가자고 졸랐다.", "hint": "After + -ing · beg me to go and see"},
+  {"ko": "만약 내가 기린처럼 목이 길다면, 도서관 맨 위 칸의 책도 쉽게 꺼낼 수 있을 것이다.", "hint": "second conditional: If I had ..., I could easily reach"},
+  {"ko": "집으로 가는 버스에서 서윤이는 내 어깨에 기대어 잠이 들었다.", "hint": "lean on my shoulder · fall asleep"},
+  {"ko": "그동안 나는 휴대폰으로 대통령이 마이애미에서 열리는 G20 정상회의에 참석하러 떠났다는 뉴스를 읽었다.", "hint": "Meanwhile · the news that ... had left to attend · (which is) being held in (passive)"},
+  {"ko": "이모가 서윤이를 데리러 오셨을 때는 이미 저녁 일곱 시가 넘어 있었다.", "hint": "By the time ... came to pick ... up, it was already past"},
+  {"ko": "이모는 고맙다며 나에게 귤 한 상자를 주셨다.", "hint": "thank me · give me a box of tangerines"},
+  {"ko": "몸은 피곤했지만, 서윤이 덕분에 웃음이 끊이지 않은 하루였다.", "hint": "Although I was tired · thanks to · a day full of laughter"}
+ ],
+ "c1": {
+  "listening": {
+   "title": "Lee sets off for a Trump-hosted G20 · French Greens throw their weight behind Mélenchon · Transnistria picks a successor · Wang Zhiyi caps a remarkable week",
+   "script": [
+    "Good morning. Here is the news.",
+    "President Lee Jae Myung has set off for Miami, where he will join world leaders at a two-day Group of Twenty summit hosted by President Donald Trump.",
+    "Mr Lee's trip follows months of friction with Washington over tariffs and investment, and he is understood to be seeking to reset relations.",
+    "He is scheduled to address sessions on growth and deregulation and on energy, as well as attending a reception and dinner laid on by his American counterpart.",
+    "Officials in Seoul say they are pursuing bilateral talks on the sidelines, and Mr Trump has indicated that a meeting with Mr Lee will go ahead.",
+    "In France, the Green party has thrown its weight behind the veteran far-left leader Jean-Luc Mélenchon ahead of next year's presidential election.",
+    "Some two-thirds of the members who cast a ballot endorsed a coalition deal with his France Unbowed movement, effectively bringing the Green leader Marine Tondelier's own bid to an end.",
+    "The two parties will also join forces in the parliamentary elections that follow.",
+    "The pact has exposed rifts within the Greens, with a former presidential candidate, Yannick Jadot, accusing Ms Tondelier of betraying the ecologist cause.",
+    "It comes as the far-right leader Marine Le Pen continues to lead the opinion polls.",
+    "Voters in Transnistria, a sliver of territory that broke away from Moldova in nineteen ninety, have gone to the polls to choose a new leader.",
+    "Unrecognised by any country, Russia included, the region still hosts around one thousand five hundred Russian troops, officially described as peacekeepers.",
+    "With the incumbent barred from running after two terms, the deputy prime minister, Vitalie Neagu, is widely tipped to succeed him.",
+    "Moldova, which is pressing ahead with its bid to join the European Union by twenty thirty, has said it will not recognise the outcome.",
+    "And in badminton, China's Wang Zhiyi has capped a remarkable week by winning the World Tour Finals in Hangzhou, beating her compatriot Chen Yufei in the final.",
+    "Two days earlier, she had defeated South Korea's world number one, An Se-young, snapping a fifty-seven-match winning streak and knocking her out of the tournament.",
+    "The men's title went to Denmark's Anders Antonsen, who overcame Alwi Farhan of Indonesia.",
+    "That's the news for today."
+   ],
+   "sources": [
+    {"name": "The Korea Times, 13 Dec 2026", "url": "https://www.koreatimes.co.kr/southkorea/politics/20261213/lee-leaves-for-miami-to-attend-g20-summit"},
+    {"name": "Bloomberg, 11 Dec 2026", "url": "https://www.bloomberg.com/news/articles/2026-12-11/south-korea-s-lee-seeks-to-reset-us-ties-woo-trump-at-g20"},
+    {"name": "SBS News, 14 Dec 2026", "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008890956"},
+    {"name": "France 24, 13 Dec 2026", "url": "https://www.france24.com/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon"},
+    {"name": "AP via ABC News, 13 Dec 2026", "url": "https://abcnews.com/International/wireStory/frances-greens-back-mlenchon-coalition-deal-presidential-election-138883277"},
+    {"name": "Reuters via Yahoo News UK, 13 Dec 2026", "url": "https://uk.news.yahoo.com/separatist-moldovan-region-voting-leader-094851929.html"},
+    {"name": "AFP via New Straits Times, 13 Dec 2026", "url": "https://www.nst.com.my/sports/badminton/2026/12/1598657/denmarks-antonsen-chinas-wang-win-season-ending-badminton-titles"},
+    {"name": "The Star (Malaysia), 11 Dec 2026", "url": "https://www.thestar.com.my/sport/badminton/2026/12/11/zhiyi-ends-se-young039s-winning-streak-and-knocks-her-out-of-finals"}
+   ],
+   "vocab": [
+    {"en": "set off (phr v)", "form": "set off", "ko": "출발하다, 길을 나서다", "ex": "We set off before dawn to avoid the traffic."},
+    {"en": "friction (n)", "form": "friction", "ko": "마찰, 불화", "ex": "There has been some friction between the two departments."},
+    {"en": "reset (v)", "form": "reset", "ko": "(관계를) 재설정하다, 새로 시작하다", "ex": "The new manager wants to reset relations with the unions."},
+    {"en": "lay on sth", "form": "laid on", "ko": "(음식·교통편 등을) 마련해 주다, 제공하다", "ex": "The hotel laid on a free bus to the airport."},
+    {"en": "on the sidelines (of sth)", "form": "on the sidelines", "ko": "(회의 등의) 막간에, 별도로", "ex": "The two ministers met on the sidelines of the conference."},
+    {"en": "throw one's weight behind sth", "form": "thrown its weight behind", "ko": "~을 전폭적으로 지지하다", "ex": "The union has thrown its weight behind the strike."},
+    {"en": "endorse (v)", "form": "endorsed", "ko": "(공식적으로) 지지하다, 승인하다", "ex": "The plan was endorsed by the board last week."},
+    {"en": "join forces (with sb)", "form": "join forces", "ko": "힘을 합치다, 연합하다", "ex": "Two local charities have decided to join forces."},
+    {"en": "rift (n)", "form": "rifts", "ko": "(관계의) 균열, 불화", "ex": "The decision opened up rifts within the family."},
+    {"en": "be tipped to do sth", "form": "tipped to", "ko": "~할 것으로 유력시되다", "ex": "She is tipped to become the next party leader."},
+    {"en": "press ahead with sth", "form": "pressing ahead with", "ko": "~을 밀고 나가다, 강행하다", "ex": "The council is pressing ahead with plans for a new stadium."},
+    {"en": "snap (v) (a run of wins)", "form": "snapping", "ko": "(연승 등을) 끊다", "ex": "The defeat came as a shock, snapping a ten-game unbeaten run."}
+   ],
+   "questions": [
+    {"q": "What does the bulletin suggest about the purpose of Mr Lee's trip?", "opts": ["Mainly to sign a new trade agreement", "To repair relations after a difficult period", "To invite Mr Trump to Seoul"], "a": 1, "why_ko": "몇 달간의 마찰(friction) 뒤에 관계를 재설정(reset)하려 한다고 했어요."},
+    {"q": "Why does the bulletin mention Yannick Jadot?", "opts": ["To show that the deal has divided the Greens", "To name the Greens' new candidate", "To explain why Le Pen leads the polls"], "a": 0, "why_ko": "자도가 대표를 비판한 것은 녹색당 내부의 균열(rifts)을 보여 줘요."},
+    {"q": "What does 'capped a remarkable week' imply about Wang Zhiyi?", "opts": ["She had struggled until the final", "She was playing her last tournament", "Her title followed another major achievement earlier in the week"], "a": 2, "why_ko": "이틀 전 안세영의 연승을 끊은 데 이어 우승으로 한 주를 마무리했다는 뜻이에요."}
+   ]
+  },
+  "reading": {
+   "title": "A Leg-Up from Her Sister: Gorillas Build a Ladder of Their Own",
+   "lead": "Security footage from an Israeli zoo shows two gorilla half-sisters stacking themselves to reach a branch that neither could manage alone, and it is forcing a rethink about what gorillas are capable of.",
+   "paras": [
+    "Great apes have long been admired for their ingenuity, yet gorillas have tended to languish in the shadow of their relatives, often regarded as the less sophisticated thinkers of the family. A study from Tel Aviv University may go some way towards redressing the balance. Researchers have documented two females at the Ramat Gan Safari in Israel repeatedly turning their own bodies into a ladder to reach food that neither could have obtained alone.",
+    "The behaviour came to light almost by chance. In September 2024, keepers noticed the half-sisters, Amelia and Lisha, both western lowland gorillas, feeding on bark and leaves from a large branch that should have been well beyond their grasp. An electric barrier encircling the trunk of the tree, a species known as Peltophorum dubium, made climbing it directly impossible, so staff turned to the security cameras to work out what had happened.",
+    "The footage revealed a carefully coordinated manoeuvre. Amelia clambered onto a rock beneath the tree, whereupon Lisha joined her and braced herself on all fours. Using her sister as a platform, Amelia rose to her full height, stretched upwards and tore off a branch some 4.5 metres above the ground. It was the combination of the rock, a steady partner and a long reach, the researchers note, that brought the prize within range.",
+    "Crucially, this was no isolated incident, nor does it appear to have been coerced. The pair have been recorded acting in this way three times, in 2021, 2024 and 2025, each time in the same roles, and neither had been trained to do so. In footage from June 2025, Lisha is seen approaching Amelia of her own accord and turning her back towards her, seemingly ready for another climb. For Michael Levitzky, who led the study, that distinction matters: an animal being used as a tool is one thing, whereas a willing partner points to genuine cooperation.",
+    "That cooperation, however, did not necessarily extend to the spoils. After the 2025 episode, only Amelia ate the leaves the pair had secured, a reminder that obtaining food together and sharing it are separate facets of social behaviour. The team is also candid about the study's limitations: three incidents involving two animals hardly amount to a robust pattern, and silent camera footage cannot reveal whether the gorillas signalled to one another or planned their moves in advance.",
+    "Even so, the findings, published in the journal Primates, add to a growing reassessment of gorilla intelligence. Israel Hershkovitz, a co-author, believes they also offer a partial insight into human evolution, illustrating how mutual support might have worked among our ancestors even without language or planning. The zoo's head of primates, Yehonatan Samocha, struck a more personal note: staff were delighted, if not entirely surprised, and our astonishment, he suggested, may say more about what we expect of animals than about the animals themselves."
+   ],
+   "sources": [
+    {"name": "ScienceDaily (Tel Aviv University), 3 Dec 2026", "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"},
+    {"name": "Phys.org (Tel Aviv University), 16 Nov 2026", "url": "https://phys.org/news/2026-11-gorillas-ladder-high.html"},
+    {"name": "Tel Aviv University, 16 Nov 2026", "url": "https://english.tau.ac.il/research/two-gorillas-one-goal"}
+   ],
+   "vocab": [
+    {"en": "ingenuity (n)", "form": "ingenuity", "ko": "기발함, 창의력", "ex": "Fixing the engine with a hairpin took real ingenuity."},
+    {"en": "languish (v)", "form": "languish", "ko": "(주목받지 못하고) 시들해지다, 방치되다", "ex": "Many talented writers languish in obscurity for years."},
+    {"en": "go some way towards (doing) sth", "form": "go some way towards", "ko": "~에 어느 정도 도움이 되다", "ex": "The new funding will go some way towards easing the shortage."},
+    {"en": "redress the balance", "form": "redressing the balance", "ko": "불균형을 바로잡다", "ex": "The festival is redressing the balance by showing more films by women."},
+    {"en": "come to light", "form": "came to light", "ko": "드러나다, 밝혀지다", "ex": "The scandal came to light when an employee spoke to the press."},
+    {"en": "beyond sb's grasp", "form": "beyond their grasp", "ko": "~의 손이 닿지 않는, 힘이 미치지 않는", "ex": "Victory seemed beyond their grasp until the final minute."},
+    {"en": "encircle (v)", "form": "encircling", "ko": "둘러싸다, 에워싸다", "ex": "Thick walls encircling the old town kept invaders out."},
+    {"en": "clamber (v)", "form": "clambered", "ko": "(손발을 써서) 기어오르다", "ex": "The children clambered over the rocks to reach the beach."},
+    {"en": "brace oneself", "form": "braced herself", "ko": "몸을 단단히 지탱하다, (마음의) 준비를 하다", "ex": "She braced herself for bad news as the doctor came in."},
+    {"en": "coerce (v)", "form": "coerced", "ko": "강요하다, 억지로 시키다", "ex": "Witnesses said they had been coerced into signing the statement."},
+    {"en": "of one's own accord", "form": "of her own accord", "ko": "자발적으로, 스스로", "ex": "The cat came back of her own accord after three days."},
+    {"en": "candid (adj)", "form": "candid", "ko": "솔직한, 숨김없는", "ex": "The minister gave a candid account of the government's mistakes."}
+   ],
+   "questions": [
+    {"q": "Why does the writer begin by noting that gorillas have been seen as less sophisticated thinkers?", "opts": ["To highlight why the new findings matter", "To argue that the study's conclusions are wrong", "To explain why the zoo was chosen"], "a": 0, "why_ko": "고릴라가 덜 똑똑하다고 여겨져 왔다는 통념을 제시해 이번 발견의 의미를 부각해요."},
+    {"q": "Why does Levitzky attach importance to Lisha approaching Amelia of her own accord?", "opts": ["It shows that Lisha was the leader of the group", "It separates genuine cooperation from one animal simply being used", "It proves that the climb was planned in advance"], "a": 1, "why_ko": "도구처럼 이용당한 것이 아니라 자발적 파트너였다는 점이 진정한 협력의 근거예요."},
+    {"q": "What does Samocha's closing remark imply?", "opts": ["Animals are less capable than we assume", "The keepers had not been watching the gorillas closely", "Our expectations may lead us to underestimate animals"], "a": 2, "why_ko": "우리가 놀라는 것은 동물에 대한 우리의 낮은 기대 때문일 수 있다는 뜻이에요."}
+   ]
+  },
+  "writingTitle": "서울행 KTX에서 나눈 대화",
+  "writing": [
+   {"ko": "주말을 전주 본가에서 보낸 뒤, 나는 프랑스에서 온 교환학생 카미유와 함께 서울행 KTX에 올랐다.", "hint": "participle: Having spent ... at my parents' house · board a KTX bound for Seoul"},
+   {"ko": "기차가 출발하자마자, 휴대폰을 들여다보던 카미유가 깊은 한숨을 내쉬었다.", "hint": "The moment the train pulled out · glance at · let out a deep sigh"},
+   {"ko": "그 한숨의 이유는 녹색당 당원들이 멜랑숑을 대선 후보로 지지하기로 했다는 소식이었다.", "hint": "cleft: What had prompted it was the news that"},
+   {"ko": "누구보다 환경 문제에 관심이 많은 그녀로서는 마음이 복잡할 수밖에 없는 듯했다.", "hint": "As someone who cares more about ... than anyone · could not help but feel torn"},
+   {"ko": "녹색당 대표가 끝까지 출마했더라면 표가 갈려 극우 후보만 유리해졌을 것이라는 점은 그녀도 인정했다.", "hint": "inverted third conditional: Had the Green leader stayed in the race, the vote would have been split, playing into the hands of"},
+   {"ko": "그렇다고 해서 그 동맹이 마음에 든다는 뜻은 아니라고 그녀는 덧붙였다.", "hint": "That is not to say that ... · add"},
+   {"ko": "나는 정치란 결국 덜 나쁜 쪽을 고르는 일이 아니냐고 조심스럽게 물었다.", "hint": "tentatively ask whether politics isn't ultimately about settling for the lesser evil"},
+   {"ko": "오송을 지날 무렵, 대화는 몰도바에서 떨어져 나온 트란스니스트리아의 선거로 옮겨 갔다.", "hint": "By the time we passed ... · drift on to · breakaway region"},
+   {"ko": "어느 나라에서도 인정받지 못하는 곳에서 선거가 치러진다는 것이 우리에게는 낯설게 느껴졌다.", "hint": "That an election should be held in a place that no country recognises struck us as"},
+   {"ko": "분단국가에서 자란 나로서는, 그곳 사람들이 어떤 미래를 꿈꾸는지 궁금하지 않을 수 없었다.", "hint": "participle: Having grown up in a divided country · couldn't help wondering"},
+   {"ko": "화제를 돌리고 싶어서, 나는 카미유에게 휴대폰 속 고릴라 자매 영상을 보여 주었다.", "hint": "Keen to change the subject · show sb a clip of"},
+   {"ko": "한 마리가 네 발로 단단히 버티고 서자, 다른 한 마리가 그 등을 딛고 올라가 높은 가지를 꺾었다.", "hint": "absolute/participle: With one bracing herself on all fours, the other clambered onto her back and"},
+   {"ko": "카미유는 말 한마디 없이도 그렇게 손발이 척척 맞는다는 것에 감탄했다.", "hint": "marvel at how ... could work in such harmony without a word"},
+   {"ko": "그러고는 우리 조별 과제 팀원들이 저 고릴라들의 반만큼이라도 협력해 주면 좋겠다며 웃었다.", "hint": "wish (that) ... would cooperate even half as well as"},
+   {"ko": "사실 우리 팀은 발표를 이틀 앞두고도 슬라이드 하나 완성하지 못했는데, 처음부터 서로를 더 믿었더라면 지금쯤 준비가 다 끝나 있을 것이다.", "hint": "mixed conditional: If we had trusted each other more from the start, we would be ready by now"},
+   {"ko": "누군가는 먼저 나서서 다른 사람을 받쳐 주는 역할을 맡아야 한다는 데 우리 둘 다 동의했다.", "hint": "agree that someone has to step forward and be the one who provides the support"},
+   {"ko": "나는 더 망설이지 않고 팀 단톡방에 오늘 밤 화상 회의를 하자는 메시지를 보냈다.", "hint": "Without further hesitation · propose a video call"},
+   {"ko": "몇 분도 지나지 않아, 다행히도 모두에게서 답장이 와 있었다.", "hint": "Within minutes, much to my relief, everyone had replied"},
+   {"ko": "기차가 서울역에 들어설 무렵, 창밖에는 첫눈이 소리 없이 내리고 있었다.", "hint": "By the time we pulled into ..., the first snow of the winter was falling silently"},
+   {"ko": "눈 내리는 플랫폼에 내려서며, 나는 기꺼이 누군가에게 등을 내어 줄 수 있는 사람이 되겠다고 다짐했다.", "hint": "participle: Stepping onto ..., I resolved to be the kind of person who would willingly lend others a back to stand on"}
+  ]
+ }
+}
