@@ -1,0 +1,210 @@
+{
+"date": "2026-12-15",
+"listening": {
+"title": "G20 leaders meet in Miami · Bank of Japan expected to raise rates · Dozens of dead sea turtles found in the Philippines",
+"script": [
+"Hello, here is today's news.",
+"Leaders from the Group of Twenty major economies have gathered in the American city of Miami for a two-day summit.",
+"The meeting began on Monday at a golf resort owned by President Donald Trump, and about thirty-five countries are sending leaders or senior officials.",
+"The main topics on the agenda are economic growth, artificial intelligence and energy security, while climate change is not being discussed.",
+"South Africa, which is a member of the group, has been stopped from attending because of poor relations with Washington.",
+"Mr Trump said that Russia's President Vladimir Putin would join the talks by video link, while the president of Ukraine was not invited.",
+"In Japan, the central bank is widely expected to raise interest rates when it meets on Thursday and Friday.",
+"The Bank of Japan's main rate is likely to go up from one point two five per cent to one point five per cent, the highest level in thirty-one years.",
+"It would be the bank's third rate rise this year.",
+"Officials want to stop the yen from getting weaker, because that could make prices rise even faster.",
+"In the Philippines, at least eighty-five dead sea turtles have washed up on the coast of Romblon province since late November.",
+"The local governor said the deaths were very worrying, and experts in Manila are now examining the bodies to find out what killed them.",
+"Among the dead animals were at least two hawksbill turtles, which are critically endangered.",
+"Officials say it is the largest number of sea turtle deaths ever recorded in the country.",
+"That's the news for today."
+],
+"sources": [
+{"name": "Al Jazeera, 14 Dec 2026", "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda"},
+{"name": "The Nation Thailand (Jiji Press), 10 Dec 2026", "url": "https://www.nationthailand.com/news/world/40074498"},
+{"name": "France 24 (AFP), 14 Dec 2026", "url": "https://www.france24.com/en/live-news/20261214-dozens-of-sea-turtles-wash-up-dead-on-philippine-shores"}
+],
+"vocab": [
+{"en": "agenda (n)", "form": "agenda", "ko": "의제, 안건", "ex": "The first item on the agenda is the school budget."},
+{"en": "relations (n pl)", "form": "relations", "ko": "(국가·단체 간의) 관계", "ex": "The two countries want to build better relations."},
+{"en": "video link (n)", "form": "video link", "ko": "화상 연결", "ex": "My grandfather joined the family meeting by video link."},
+{"en": "central bank (n)", "form": "central bank", "ko": "중앙은행", "ex": "The central bank decides how much it costs to borrow money."},
+{"en": "interest rate (n)", "form": "interest rates", "ko": "금리, 이자율", "ex": "Higher interest rates make it more expensive to buy a house."},
+{"en": "raise (v)", "form": "raise", "ko": "(가격·수치를) 올리다", "ex": "The café plans to raise its prices next month."},
+{"en": "be likely to do sth", "form": "likely to", "ko": "~할 가능성이 높다", "ex": "It is likely to snow in Seoul this weekend."},
+{"en": "rate rise (n)", "form": "rate rise", "ko": "금리 인상", "ex": "Many families are worried about another rate rise."},
+{"en": "wash up (phr v)", "form": "washed up", "ko": "(해안으로) 떠밀려 오다", "ex": "A large whale washed up on the beach last week."},
+{"en": "examine (v)", "form": "examining", "ko": "검사하다, 조사하다", "ex": "Doctors are examining the patient's X-rays."},
+{"en": "critically endangered (adj)", "form": "critically endangered", "ko": "멸종 위급의, 심각한 멸종 위기에 처한", "ex": "Some critically endangered birds live only on this island."},
+{"en": "find out (phr v)", "form": "find out", "ko": "알아내다", "ex": "I called the shop to find out when it opens."}
+],
+"questions": [
+{"q": "Where is the G20 summit taking place?", "opts": ["At a hotel in Washington", "At a golf resort in Miami", "At a conference centre in South Africa"], "a": 1, "why_ko": "트럼프 대통령 소유의 마이애미 골프 리조트에서 열리고 있어요."},
+{"q": "Why does the Bank of Japan want to raise rates?", "opts": ["To stop the yen from getting weaker", "To help companies sell more cars", "To make loans cheaper"], "a": 0, "why_ko": "엔화 약세가 물가를 더 빨리 올릴 수 있어서 이를 막으려는 거예요."},
+{"q": "What is still unknown about the sea turtles?", "opts": ["Where they were found", "How many were found", "What killed them"], "a": 2, "why_ko": "전문가들이 사체를 조사 중이라 죽은 원인은 아직 몰라요."}
+]
+},
+"reading": {
+"title": "The River Fish That Has Lived Since the 1890s",
+"lead": "Scientists in the United States have discovered that a fish in a Montana river can live for about 130 years, more than three times longer than anyone thought.",
+"paras": [
+"A fish that lives in the Missouri River in the US state of Montana can survive for about 130 years, according to a new study. Until now, experts believed that the blue sucker, a fish found in large rivers, lived for around 40 years at most. The research was carried out by scientists from the University of Minnesota Duluth, Montana Fish, Wildlife & Parks and the University of Hawai'i, and it was published in the journal Communications Biology.",
+"To find out how old the fish were, the team studied their otoliths, tiny stones inside a fish's ear. Like the rings of a tree, these stones grow a new layer every year, so scientists can count the layers to work out the age. Because blue sucker otoliths are extremely small, the researchers checked their results with a second method called bomb radiocarbon dating. This method uses traces left in living things by nuclear weapons tests in the middle of the 20th century.",
+"The results were remarkable. The oldest fish was about 130 years old, which means it hatched in the early 1890s, shortly after Montana became a state and around 20 years before the Titanic sank. More than 60 per cent of the fish they examined were over 90 years old. The scientists were especially impressed because these fish spend their whole lives in fast-flowing rivers, where staying alive uses a lot of energy.",
+"However, the study also brings worrying news. For about 30 years, scientists in Montana have found almost no young blue suckers in the river. They think that large dams built in the middle of the 20th century may have broken up the fish's habitat and made it harder for them to breed successfully.",
+"The blue sucker is native to 23 US states, and it is considered at risk in 22 of them. It is also the fourth fish in its family that scientists have shown can live for more than 100 years since 2019."
+],
+"sources": [
+{"name": "ScienceDaily (University of Minnesota), 4 Dec 2026", "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"},
+{"name": "EurekAlert! (University of Minnesota), 20 Nov 2026", "url": "https://www.eurekalert.org/news-releases/1152855"}
+],
+"vocab": [
+{"en": "at most", "form": "at most", "ko": "기껏해야, 최대로", "ex": "The trip will take two hours at most."},
+{"en": "publish (v)", "form": "published", "ko": "(연구·책을) 발표하다, 출판하다", "ex": "Her first novel was published when she was nineteen."},
+{"en": "work out sth", "form": "work out", "ko": "계산해 내다, 알아내다", "ex": "Can you work out how much we each need to pay?"},
+{"en": "layer (n)", "form": "layer", "ko": "층, 겹", "ex": "Put a layer of cheese on top of the pasta."},
+{"en": "trace (n)", "form": "traces", "ko": "흔적, 자취", "ex": "The police found traces of mud on his shoes."},
+{"en": "hatch (v)", "form": "hatched", "ko": "(알에서) 부화하다", "ex": "Three chicks hatched from the eggs this morning."},
+{"en": "fast-flowing (adj)", "form": "fast-flowing", "ko": "물살이 빠른", "ex": "It is dangerous to swim in fast-flowing water."},
+{"en": "worrying (adj)", "form": "worrying", "ko": "걱정스러운", "ex": "There has been a worrying rise in food prices."},
+{"en": "habitat (n)", "form": "habitat", "ko": "서식지", "ex": "Cutting down forests destroys the habitat of many animals."},
+{"en": "breed (v)", "form": "breed", "ko": "번식하다, 새끼를 낳다", "ex": "Many birds return to the same place to breed every year."},
+{"en": "be native to sth", "form": "native to", "ko": "~이 원산지이다, ~ 토종이다", "ex": "This plant is native to dry, rocky areas."},
+{"en": "at risk", "form": "at risk", "ko": "위험에 처한", "ex": "Children who don't sleep enough are at risk of health problems."}
+],
+"questions": [
+{"q": "How long did experts think blue suckers lived before this study?", "opts": ["About 130 years", "About 40 years at most", "About 90 years"], "a": 1, "why_ko": "이전에는 최대 약 40년(40 years at most) 산다고 생각했어요."},
+{"q": "Why did the researchers use a second method?", "opts": ["The otoliths are extremely small", "The fish were still alive", "The first method was too expensive"], "a": 0, "why_ko": "이석(otolith)이 매우 작아서 결과를 다른 방법으로 확인했어요."},
+{"q": "What do scientists think may explain the lack of young fish?", "opts": ["Warmer water", "Too much fishing", "Large dams built in the 20th century"], "a": 2, "why_ko": "20세기 중반에 지은 큰 댐들이 서식지를 쪼갠 것으로 보고 있어요."}
+]
+},
+"writingTitle": "눈 오는 날 빵집 아르바이트",
+"writing": [
+{"ko": "화요일 아침, 나는 학교 앞 빵집에서 아르바이트를 하기 위해 일곱 시에 일어났다.", "hint": "get up at seven to work part-time at a bakery"},
+{"ko": "밤새 눈이 내려서 길이 무척 미끄러웠다.", "hint": "Because it had snowed all night · slippery"},
+{"ko": "빵집에 도착했을 때, 함께 일하는 하나는 이미 크루아상을 오븐에 넣고 있었다.", "hint": "When I arrived · past continuous: was already putting ... into the oven"},
+{"ko": "하나는 겨울 방학에 가족과 함께 오사카에 갈 계획이라고 말했다.", "hint": "reported speech: said (that) she was planning to go to"},
+{"ko": "그런데 그녀는 일본 중앙은행이 이번 주에 금리를 올릴지도 모른다는 뉴스를 보고 걱정하고 있었다.", "hint": "be worried after seeing news that ... might raise interest rates"},
+{"ko": "엔화가 강해지면 여행 경비가 더 많이 들 거라는 것이었다.", "hint": "first conditional: if the yen gets stronger, the trip will cost more"},
+{"ko": "나는 지금 미리 엔화를 조금 바꿔 두는 게 어떻겠냐고 제안했다.", "hint": "suggest (that) she (should) change some money in advance"},
+{"ko": "손님들이 들어오기 시작해서 우리는 이야기를 멈춰야 했다.", "hint": "had to stop talking because customers started coming in"},
+{"ko": "아침 손님은 대부분 따뜻한 커피와 빵을 사 가는 학생들이었다.", "hint": "Most of the morning customers were students who"},
+{"ko": "열 시쯤 가게가 조용해지자, 하나는 필리핀 해변에서 바다거북들이 죽은 채 발견되었다는 기사를 보여 주었다.", "hint": "When the shop got quiet · passive: had been found dead"},
+{"ko": "하나는 작년 여름 필리핀에서 스쿠버 다이빙을 하다가 바다거북을 본 적이 있다고 했다.", "hint": "said (that) she had seen ... while scuba diving"},
+{"ko": "아직 아무도 거북들이 왜 죽었는지 모른다는 사실이 더 슬프게 느껴졌다.", "hint": "It felt even sadder that nobody knows why"},
+{"ko": "나는 하나에게 130년 동안 살아온 물고기에 관한 기사 이야기를 해 주었다.", "hint": "relative clause: a fish that has lived for"},
+{"ko": "그 물고기는 타이타닉호가 가라앉기 약 20년 전에 태어났다고 한다.", "hint": "apparently · hatch · about twenty years before ... sank"},
+{"ko": "하나는 그렇게 오래 살 수 있다면 무엇을 하고 싶냐고 내게 물었다.", "hint": "second conditional: asked what I would do if I could live"},
+{"ko": "내가 세계의 모든 빵집에 가 보고 싶다고 대답하자, 우리 둘 다 웃음을 터뜨렸다.", "hint": "answer that I would like to visit every ... · burst out laughing"},
+{"ko": "일이 끝난 후, 사장님은 팔고 남은 단팥빵 몇 개를 싸 주셨다.", "hint": "After work · the owner · wrap up some leftover"},
+{"ko": "나는 그 빵을 기숙사 룸메이트와 나눠 먹기로 했다.", "hint": "decide to share ... with"},
+{"ko": "눈 덮인 캠퍼스는 평소보다 훨씬 조용하고 아름다웠다.", "hint": "comparative: much quieter and more beautiful than usual"},
+{"ko": "손은 꽁꽁 얼었지만, 따뜻한 빵 봉지를 들고 걷는 마음만은 포근했다.", "hint": "Although my hands were frozen · carrying a warm bag of · feel warm inside"}
+],
+"c1": {
+"listening": {
+"title": "A pared-down G20 convenes in Miami · Tokyo poised for a third rate rise · Philippines investigates a record turtle die-off",
+"script": [
+"Good morning. Here is the news.",
+"World leaders have converged on Miami for a two-day Group of Twenty summit, hosted by President Donald Trump at a golf resort that he owns.",
+"Delegations from some thirty-five countries are attending, with sessions devoted to economic growth, artificial intelligence and energy security.",
+"Notably absent from the agenda are climate change and global development.",
+"Also missing is South Africa, whose officials have been barred from attending amid worsening relations with Washington, prompting its foreign minister to urge fellow members to challenge the decision.",
+"In a break with long-standing practice, the heads of the United Nations, the International Monetary Fund and the World Bank were not invited either.",
+"Mr Trump said that Russia's Vladimir Putin would take part by video link, with his foreign minister, Sergei Lavrov, attending in person, while Ukraine's president was left off the guest list.",
+"In Japan, the central bank is widely expected to raise its benchmark rate by a quarter of a percentage point, to one point five per cent, when its board meets on Thursday and Friday.",
+"That would take borrowing costs to their highest level in thirty-one years and mark the third increase this year, the most in a single year since nineteen eighty-nine.",
+"With underlying inflation having reached the bank's two per cent target, policymakers are said to be keen to stem the yen's slide, which risks stoking prices further.",
+"Robust demand linked to artificial intelligence and high crude oil prices are also adding to the upward pressure.",
+"The Philippines is investigating what officials describe as the largest recorded die-off of sea turtles in the country.",
+"At least eighty-five carcasses have washed ashore in Romblon province since late November, among them green turtles and at least two hawksbills, a critically endangered species.",
+"The provincial governor described the deaths as deeply troubling, saying that possible causes ranged from fishing gear and disease to marine toxins and contamination.",
+"Post-mortem examinations are being carried out in Manila, but the cause has yet to be established.",
+"A smaller cluster of deaths in the area three years ago was never explained, although officials at the time suspected fishermen of using dynamite.",
+"That's the news for today."
+],
+"sources": [
+{"name": "Al Jazeera, 14 Dec 2026", "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda"},
+{"name": "The Nation Thailand (Jiji Press), 10 Dec 2026", "url": "https://www.nationthailand.com/news/world/40074498"},
+{"name": "France 24 (AFP), 14 Dec 2026", "url": "https://www.france24.com/en/live-news/20261214-dozens-of-sea-turtles-wash-up-dead-on-philippine-shores"}
+],
+"vocab": [
+{"en": "converge on sth", "form": "converged on", "ko": "(여러 곳에서) ~로 모여들다", "ex": "Thousands of fans converged on the stadium for the final."},
+{"en": "be devoted to sth", "form": "devoted to", "ko": "~에 할애되다, ~을 전담하다", "ex": "The museum has a whole floor devoted to modern design."},
+{"en": "notably (adv)", "form": "Notably", "ko": "특히, 눈에 띄게", "ex": "Notably, the report makes no mention of the cost."},
+{"en": "be barred from doing sth", "form": "barred from", "ko": "~하는 것이 금지되다", "ex": "Journalists were barred from entering the building."},
+{"en": "in a break with sth", "form": "In a break with", "ko": "~과 결별하여, ~을 깨고", "ex": "In a break with tradition, the bride walked down the aisle alone."},
+{"en": "leave sb/sth off sth", "form": "left off", "ko": "(명단 등에서) 빠뜨리다, 제외하다", "ex": "Her name was accidentally left off the list of winners."},
+{"en": "benchmark (adj)", "form": "benchmark", "ko": "기준이 되는, 지표의", "ex": "The benchmark index fell sharply on Monday."},
+{"en": "stem (v)", "form": "stem", "ko": "(흐름을) 막다, 저지하다", "ex": "The government is trying to stem the flow of young people leaving rural areas."},
+{"en": "stoke (v)", "form": "stoking", "ko": "(감정·현상을) 부추기다, 키우다", "ex": "Rising rents are stoking anger among students."},
+{"en": "die-off (n)", "form": "die-off", "ko": "(동식물의) 집단 폐사", "ex": "Scientists are studying a mass die-off of fish in the lake."},
+{"en": "carcass (n)", "form": "carcasses", "ko": "(동물의) 사체", "ex": "Vultures circled above the carcasses of two cattle."},
+{"en": "have yet to do sth", "form": "has yet to be", "ko": "아직 ~하지 않았다", "ex": "The date of the election has yet to be announced."}
+],
+"questions": [
+{"q": "What does the bulletin imply by noting that the heads of the UN, the IMF and the World Bank were not invited?", "opts": ["This summit departs from how such meetings are usually run", "These organisations refused to attend", "They will join the summit later in the week"], "a": 0, "why_ko": "'In a break with long-standing practice'는 오랜 관례에서 벗어났다는 뜻이에요."},
+{"q": "What is suggested as a key motive for the Bank of Japan's expected move?", "opts": ["To boost exports by weakening the yen", "To prevent a weaker yen from driving prices higher", "To respond to falling oil prices"], "a": 1, "why_ko": "엔화 약세가 물가를 더 부추길(stoking prices) 위험이 있어 이를 막으려는 거예요."},
+{"q": "Why does the bulletin mention the deaths three years ago?", "opts": ["To show that dynamite fishing has ended", "To prove that the current cause is already known", "To suggest that the cause may again be hard to pin down"], "a": 2, "why_ko": "예전 사례도 원인이 끝내 밝혀지지 않았다는 점에서 이번에도 규명이 어려울 수 있음을 암시해요."}
+]
+},
+"reading": {
+"title": "Older Than the Titanic: The Montana Fish That Defies Its Age",
+"lead": "A modest river fish long assumed to live a few decades has turned out to survive for well over a century, yet its remarkable longevity may be masking a population in quiet decline.",
+"paras": [
+"Ask most people to name a long-lived animal and they are likely to think of tortoises or whales rather than an unassuming freshwater fish. Yet according to a study published in the journal Communications Biology, the blue sucker, a native of large American rivers, can survive for around 130 years, more than three times the maximum of roughly 40 that had previously been assumed.",
+"The research, led by scientists at the University of Minnesota Duluth, Montana Fish, Wildlife & Parks and the University of Hawai'i at Mānoa, focused on fish collected from the Upper Missouri River in Montana. To determine their ages, the team examined otoliths, the tiny earstones that accumulate a fresh layer each year, much as a tree adds rings. Counting those layers is a well-established technique, but blue sucker otoliths are exceptionally small, and Alec Lackmann, one of the lead authors, acknowledged that ages this extreme called for an independent line of evidence.",
+"That evidence came from bomb radiocarbon dating, which exploits the surge in carbon-14 produced by nuclear weapons tests in the mid-20th century. Because tissue formed during those years carries a distinctive chemical signature, it offers a fixed point against which layer counts can be checked. Lackmann has described the method as one of the most reliable ways of verifying the age of long-lived organisms.",
+"The findings are striking. The oldest individual, according to Luke Holmquist of Montana Fish, Wildlife & Parks, hatched roughly two years after Montana gained statehood, around the dawn of the motor car and some two decades before the Titanic went down. More than 60 per cent of the fish examined were over 90. What makes this all the more remarkable is that the species spends its entire life in fast-flowing water, an environment far more energetically demanding than the still waters of a lake. The blue sucker is also the fourth member of its family to have been shown since 2019 to live beyond a century.",
+"Yet the discovery carries an unsettling subtext. Three decades of monitoring in Montana have turned up virtually no small, young fish, suggesting that the population has been failing to replenish itself. The researchers suspect that the dams built on the river in the mid-1900s may be partly to blame, having fragmented the habitat on which the species depends. Native to 23 US states, the blue sucker is already regarded as imperilled in 22 of them.",
+"Seen in that light, the fish's longevity may be less a sign of health than a stay of execution: an ageing population that has, for now, outlasted the conditions in which it once flourished. Whether it can still produce the next generation remains an open question."
+],
+"sources": [
+{"name": "ScienceDaily (University of Minnesota), 4 Dec 2026", "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"},
+{"name": "EurekAlert! (University of Minnesota), 20 Nov 2026", "url": "https://www.eurekalert.org/news-releases/1152855"}
+],
+"vocab": [
+{"en": "longevity (n)", "form": "longevity", "ko": "장수, 수명", "ex": "Regular exercise is often linked to longevity."},
+{"en": "unassuming (adj)", "form": "unassuming", "ko": "수수한, 겸손한, 눈에 띄지 않는", "ex": "Despite his fame, he remained a quiet, unassuming man."},
+{"en": "accumulate (v)", "form": "accumulate", "ko": "축적되다, 쌓이다", "ex": "Dust tends to accumulate under the bed."},
+{"en": "well-established (adj)", "form": "well-established", "ko": "확립된, 정평이 난", "ex": "It is a well-established fact that smoking harms the lungs."},
+{"en": "exploit (v)", "form": "exploits", "ko": "(자원·특성을) 활용하다", "ex": "The new app exploits the phone's camera to measure your heart rate."},
+{"en": "distinctive (adj)", "form": "distinctive", "ko": "독특한, 특유의", "ex": "She has a distinctive voice that you recognise instantly."},
+{"en": "all the more", "form": "all the more", "ko": "그만큼 더, 더욱더", "ex": "His success is all the more impressive given his age."},
+{"en": "subtext (n)", "form": "subtext", "ko": "숨은 의미, 함의", "ex": "Beneath the jokes there was a serious subtext."},
+{"en": "turn up sth", "form": "turned up", "ko": "(조사 결과로) 찾아내다, 발견하다", "ex": "The search has turned up no new evidence."},
+{"en": "replenish (v)", "form": "replenish", "ko": "다시 채우다, 보충하다", "ex": "The lake needs heavy rain to replenish its water."},
+{"en": "fragment (v)", "form": "fragmented", "ko": "조각내다, 분절시키다", "ex": "New roads have fragmented the forest into small patches."},
+{"en": "a stay of execution", "form": "stay of execution", "ko": "(파국·폐쇄 등의) 일시적 유예", "ex": "The factory has been granted a stay of execution until March."}
+],
+"questions": [
+{"q": "Why does the writer open with a reference to tortoises and whales?", "opts": ["To contrast familiar long-lived animals with an unexpected one", "To argue that fish live longer than tortoises", "To explain how the study began"], "a": 0, "why_ko": "흔히 떠올리는 장수 동물과 뜻밖의 평범한 물고기를 대비시키려는 도입이에요."},
+{"q": "Why did Lackmann consider a second dating method necessary?", "opts": ["Counting layers is no longer accepted", "Such unusually high ages required independent confirmation", "The fish had lost their otoliths"], "a": 1, "why_ko": "나이가 너무 많아서 독립적인 증거(independent line of evidence)로 확인할 필요가 있었어요."},
+{"q": "What does the writer mean by calling the fish's longevity 'less a sign of health than a stay of execution'?", "opts": ["The fish will soon be protected by law", "The fish are likely to live even longer", "Old fish may simply be delaying the population's decline"], "a": 2, "why_ko": "어린 개체가 없으니 늙은 물고기들이 개체군의 쇠퇴를 잠시 늦추고 있을 뿐이라는 뜻이에요."}
+]
+},
+"writingTitle": "강가 마을, 할아버지와의 겨울밤",
+"writing": [
+{"ko": "기말고사를 마치자마자, 나는 혼자 사시는 외할아버지를 뵈러 강원도 시골집으로 내려갔다.", "hint": "inversion: No sooner had I finished my finals than I headed down to"},
+{"ko": "올해 아흔한 살이 되신 할아버지는 여전히 매일 아침 강가를 따라 산책하신다.", "hint": "Now ninety-one, ... still make a point of walking along"},
+{"ko": "내가 도착했을 때, 할아버지는 마이애미에서 열리고 있는 G20 정상회의 뉴스를 보고 계셨다.", "hint": "past continuous · coverage of the summit being held in"},
+{"ko": "기후 변화가 의제에서 빠졌다는 기자의 말을 듣고, 할아버지는 혀를 차셨다.", "hint": "participle: Hearing the reporter remark that ... had been left off the agenda, ... clicked his tongue"},
+{"ko": "할아버지는 당신이 젊었을 때는 겨울이면 강이 꽁꽁 얼어 썰매를 탈 수 있었다고 하셨다.", "hint": "reported: the river used to freeze so solid that"},
+{"ko": "사람들이 진작 기후 문제에 귀를 기울였더라면, 지금도 강이 예전처럼 얼 거라는 것이 할아버지의 생각이었다.", "hint": "mixed conditional: if people had listened ..., the river would still freeze ... today"},
+{"ko": "화제를 돌리고 싶어서, 나는 미국의 한 강에서 130년을 산 물고기에 관한 기사를 읽어 드렸다.", "hint": "Keen to change the subject · read out an article about"},
+{"ko": "할아버지는 그 물고기가 당신보다 마흔 살이나 많다며 껄껄 웃으셨다.", "hint": "laugh heartily that ... was a good forty years his senior"},
+{"ko": "그러나 어린 물고기가 거의 없다는 대목에 이르자, 할아버지의 표정이 어두워지셨다.", "hint": "When I came to the part about ..., his face clouded over"},
+{"ko": "이 마을에서도 아이들 웃음소리를 들어 본 지 오래되었다는 것이었다.", "hint": "past perfect: It had been years since ... had last been heard"},
+{"ko": "쓸쓸해하시는 할아버지를 보니, 진작 더 자주 찾아뵀더라면 좋았을 텐데 하는 후회가 밀려왔다.", "hint": "I wished I had visited more often · a wave of regret"},
+{"ko": "저녁에는 할아버지와 함께 화롯불에 감자를 구워 먹었다.", "hint": "roast potatoes over a brazier"},
+{"ko": "바로 그때, 일본은행이 금리를 31년 만에 가장 높은 수준으로 올릴 것이라는 뉴스가 나왔다.", "hint": "cleft: It was then that the news came on that ... was set to raise ... to their highest level in"},
+{"ko": "1990년대에 일본에서 일하셨던 할아버지는 그 시절 이야기를 끝도 없이 풀어놓으셨다.", "hint": "participle: Having worked in ... in the 1990s, ... launched into endless stories"},
+{"ko": "이야기를 들으며, 할아버지의 기억도 그 물고기의 귓속 돌처럼 해마다 한 겹씩 쌓여 왔다는 생각이 들었다.", "hint": "It struck me that ... had built up layer by layer, much like the earstones of"},
+{"ko": "그 이야기들을 기록해 두지 않는다면, 언젠가는 영영 사라지고 말 것이다.", "hint": "Unless I record ..., they will be lost for good"},
+{"ko": "그래서 나는 방학 동안 할아버지의 이야기를 녹음해 두기로 마음먹었다.", "hint": "resolve to record ... over the holidays"},
+{"ko": "할아버지는 쑥스러워하시면서도 내일 아침 산책길에 첫 이야기를 들려주겠다고 약속하셨다.", "hint": "concessive: Embarrassed as he was, ... promised to"},
+{"ko": "젊은 시절 이야기를 하실 때만큼 할아버지가 행복해 보이신 적은 없었다.", "hint": "inversion: Never had he looked as happy as when"},
+{"ko": "잠자리에 누워 창밖의 어두운 강을 바라보며, 나는 다음 방학에는 꼭 친구들과 함께 오겠다고 다짐했다.", "hint": "participle: Lying in bed, gazing out at · vow to come back with"}
+]
+}
+}
