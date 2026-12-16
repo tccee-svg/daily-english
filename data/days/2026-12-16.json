@@ -1,0 +1,214 @@
+{
+ "date": "2026-12-16",
+ "listening": {
+  "title": "US and India sign a trade deal · New euro banknotes will show birds and rivers · Malawi opens its first rare earth mine · Former Korean minister's sentence becomes final",
+  "script": [
+   "Hello, here is today's news.",
+   "The United States and India have signed a trade deal on the sidelines of the Group of Twenty summit in Florida.",
+   "Under the agreement, India plans to buy five hundred billion dollars' worth of American goods over the next five years, including energy, aircraft and computer equipment.",
+   "Prime Minister Narendra Modi said that American tariffs on Indian products would now be cut to eighteen per cent.",
+   "However, the deal will only come into force after the final text is signed and India completes its own legal procedures.",
+   "The European Central Bank has chosen the design for a new series of euro banknotes.",
+   "The winning idea shows European rivers and birds, such as kingfishers and white storks, on the front of the notes.",
+   "Around ten million people took part in an online survey to help choose it, and the new notes are expected to appear in the early twenty-thirties.",
+   "The banknotes that people use today will stay in circulation alongside the new ones.",
+   "In Malawi, in southern Africa, the country's first rare earth mine has officially opened.",
+   "Rare earths are a group of metals that are used in many modern technologies.",
+   "The mine is run by the Australian company Lindian Resources, and its first shipment is due to leave in January.",
+   "In South Korea, a former interior minister, Lee Sang-min, has been sentenced to nine years in prison for his role in the declaration of martial law in December twenty twenty-four.",
+   "He is the first person in the martial law trials whose guilty verdict has become final.",
+   "That's the news for today."
+  ],
+  "sources": [
+   {"name": "Al Jazeera, 14 Dec 2026", "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"},
+   {"name": "RTÉ News, 15 Dec 2026", "url": "https://www.rte.ie/news/business/2026/1214/1602892-new-euro-banknotes/"},
+   {"name": "ERR News, 15 Dec 2026", "url": "https://news.err.ee/1610224690/new-birds-and-rivers-euro-design-popular-with-estonians-surveyed"},
+   {"name": "France 24 (AFP), 15 Dec 2026", "url": "https://www.france24.com/en/live-news/20261215-malawi-s-first-rare-earth-mine-begins-production"},
+   {"name": "SBS News, 14 Dec 2026", "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008891789"}
+  ],
+  "vocab": [
+   {"en": "sign (v)", "form": "signed", "ko": "서명하다, 체결하다", "ex": "The two companies signed a contract last week."},
+   {"en": "(an amount) worth of sth", "form": "worth", "ko": "~어치", "ex": "We bought fifty dollars' worth of snacks for the party."},
+   {"en": "tariff (n)", "form": "tariffs", "ko": "관세", "ex": "High tariffs make imported cars more expensive."},
+   {"en": "come into force", "form": "come into force", "ko": "(법·협정이) 발효되다", "ex": "The new traffic law will come into force in March."},
+   {"en": "procedure (n)", "form": "procedures", "ko": "절차", "ex": "New students must follow several procedures to get a library card."},
+   {"en": "design (n)", "form": "design", "ko": "디자인, 도안", "ex": "I love the design of your new phone case."},
+   {"en": "survey (n)", "form": "survey", "ko": "(설문) 조사", "ex": "Our teacher asked us to fill in a short survey about the course."},
+   {"en": "alongside (prep)", "form": "alongside", "ko": "~와 함께, ~와 나란히", "ex": "Paper tickets are still sold alongside mobile tickets."},
+   {"en": "officially (adv)", "form": "officially", "ko": "공식적으로", "ex": "The new library will officially open next Monday."},
+   {"en": "shipment (n)", "form": "shipment", "ko": "선적(물), 배송(물)", "ex": "The shop is waiting for a new shipment of winter coats."},
+   {"en": "be sentenced to sth", "form": "sentenced to", "ko": "~형을 선고받다", "ex": "The thief was sentenced to two years in prison."},
+   {"en": "verdict (n)", "form": "verdict", "ko": "(법원의) 판결, 평결", "ex": "The court will announce its verdict on Friday."}
+  ],
+  "questions": [
+   {"q": "How much will India buy from the US over the next five years?", "opts": ["Eighteen billion dollars", "Five hundred billion dollars", "Fifty billion dollars"], "a": 1, "why_ko": "인도는 5년 동안 미국 제품을 5,000억 달러어치 사기로 했어요."},
+   {"q": "What will happen to the euro banknotes that people use today?", "opts": ["They will stay in circulation", "They will be destroyed next year", "They will only be used in Germany"], "a": 0, "why_ko": "지금 쓰는 지폐도 새 지폐와 함께 계속 유통돼요(stay in circulation)."},
+   {"q": "Why is Lee Sang-min's case important?", "opts": ["He was found not guilty", "He became the new interior minister", "His guilty verdict is the first in the martial law trials to become final"], "a": 2, "why_ko": "계엄 관련 재판에서 처음으로 유죄 판결이 확정된 사람이에요."}
+  ]
+ },
+ "reading": {
+  "title": "Why 'Agency' Became the Word of 2026",
+  "lead": "An American dictionary has picked an ordinary-looking word as its Word of the Year, and the reason has a lot to do with artificial intelligence.",
+  "paras": [
+   "The American dictionary publisher Merriam-Webster has chosen 'agency' as its Word of the Year for 2026. The announcement was made on Monday, 14 December. Most people know the word as a type of business, such as a travel agency or an advertising agency, but the dictionary chose it for a different meaning: the ability to make your own choices and to change things through your actions.",
+   "The choice is closely connected to artificial intelligence. This year, technology companies have been developing so-called AI agents, which are computer programs that can make decisions and complete tasks without a human controlling every step. According to Merriam-Webster, many people began to wonder whether they were now sharing their agency with the machines they had built. The dictionary said the word reflected both new worries and a new determination.",
+   "Peter Sokolowski, an editor at Merriam-Webster, explained that the word goes to the centre of what it means to be human, because having control over our own lives is so important to us. The dictionary also noted that the phrase 'high agency' has become more popular. It describes people who take the initiative instead of waiting for others to act.",
+   "Merriam-Webster also published a list of other words that attracted attention during the year. They included 'trillionaire', which people looked up after Elon Musk's wealth grew, and 'Artemis', the name of the NASA mission that sent four astronauts around the Moon in April. Another was 'prompt', which now often means an instruction that someone types into an AI tool.",
+   "Other dictionaries have made their own choices, and many of them are also about technology. Oxford chose 'slopaganda', meaning poor-quality propaganda made with AI, while Cambridge Dictionary picked the simple word 'human'. It seems that in 2026, people everywhere were thinking about the same question: who is really in control?"
+  ],
+  "sources": [
+   {"name": "Deseret News, 14 Dec 2026", "url": "https://www.deseret.com/u-s-world/2026/12/14/merriam-webster-word-of-the-year-2026/"},
+   {"name": "FOX 4 (LiveNOW from FOX), 14 Dec 2026", "url": "https://www.fox4news.com/news/merriam-webster-top-10-words-2026"}
+  ],
+  "vocab": [
+   {"en": "publisher (n)", "form": "publisher", "ko": "출판사, 발행인", "ex": "The publisher plans to print ten thousand copies of the book."},
+   {"en": "announcement (n)", "form": "announcement", "ko": "발표, 공지", "ex": "The school made an important announcement this morning."},
+   {"en": "ability (n)", "form": "ability", "ko": "능력", "ex": "She has the ability to explain difficult ideas simply."},
+   {"en": "be connected to sth", "form": "connected to", "ko": "~와 관련되어 있다", "ex": "His back pain is connected to the way he sits at his desk."},
+   {"en": "develop (v)", "form": "developing", "ko": "개발하다", "ex": "Scientists are developing a new vaccine."},
+   {"en": "wonder whether", "form": "wonder whether", "ko": "~인지 궁금해하다", "ex": "I began to wonder whether I had locked the door."},
+   {"en": "reflect (v)", "form": "reflected", "ko": "반영하다, 나타내다", "ex": "The film's success reflected the public's interest in space."},
+   {"en": "determination (n)", "form": "determination", "ko": "결심, 의지", "ex": "Her determination helped her pass the exam."},
+   {"en": "take the initiative", "form": "take the initiative", "ko": "앞장서다, 주도적으로 행동하다", "ex": "Good team leaders take the initiative when problems appear."},
+   {"en": "attract attention", "form": "attracted attention", "ko": "관심을 끌다", "ex": "The bright painting attracted attention from every visitor."},
+   {"en": "look sth up", "form": "looked up", "ko": "(사전 등에서) 찾아보다", "ex": "I looked up the word in my dictionary app."},
+   {"en": "instruction (n)", "form": "instruction", "ko": "지시, 명령", "ex": "Read each instruction carefully before you start."}
+  ],
+  "questions": [
+   {"q": "Which meaning of 'agency' did Merriam-Webster have in mind?", "opts": ["A company that offers a service", "The ability to make choices and act", "A government department"], "a": 1, "why_ko": "스스로 선택하고 행동해 변화를 만드는 능력이라는 의미로 골랐어요."},
+   {"q": "What are AI agents?", "opts": ["Programs that can make decisions and do tasks on their own", "People who sell computers", "Robots that look like humans"], "a": 0, "why_ko": "사람이 모든 단계를 조종하지 않아도 결정하고 일을 처리하는 프로그램이에요."},
+   {"q": "Which word did Cambridge Dictionary choose?", "opts": ["Slopaganda", "Prompt", "Human"], "a": 2, "why_ko": "케임브리지 사전은 'human'이라는 단순한 단어를 골랐어요."}
+  ]
+ },
+ "writingTitle": "언어 교환 모임에서 만난 레나",
+ "writing": [
+  {"ko": "화요일 저녁, 나는 학교 근처 카페에서 열리는 언어 교환 모임에 처음으로 참가했다.", "hint": "take part in a language exchange meetup for the first time"},
+  {"ko": "나는 독일에서 온 교환학생 레나와 짝이 되었다.", "hint": "passive: be paired with · an exchange student from"},
+  {"ko": "레나는 한국어를 배운 지 1년밖에 안 됐는데도 한국어를 정말 잘했다.", "hint": "Although she has only been learning ... for a year"},
+  {"ko": "우리는 먼저 각자 지갑에 있는 돈을 꺼내 서로에게 보여 주었다.", "hint": "First · take out the money in our wallets · show it to each other"},
+  {"ko": "레나는 새 유로 지폐에 물총새와 황새 같은 새들이 들어갈 거라고 말해 주었다.", "hint": "reported speech: said (that) new euro notes would show birds such as"},
+  {"ko": "약 천만 명이 온라인 설문 조사에 참여해 그 디자인을 고르는 데 도움을 주었다고 한다.", "hint": "apparently · take part in an online survey · help (to) choose"},
+  {"ko": "나는 만 원짜리 지폐를 보여 주며 세종대왕이 한글을 만든 왕이라고 설명했다.", "hint": "explain that ... was the king who created"},
+  {"ko": "우리는 돈에 그려진 그림이 그 나라에 대해 많은 것을 알려 준다는 데 동의했다.", "hint": "agree that the pictures on money tell us a lot about"},
+  {"ko": "그다음에 레나는 올해의 단어가 무엇인지 아냐고 나에게 물었다.", "hint": "reported question: asked me if I knew what ... was"},
+  {"ko": "나는 처음에 'agency'가 여행사 같은 회사만 뜻한다고 생각했다.", "hint": "At first · thought (that) ... only meant a company like"},
+  {"ko": "레나는 그 단어에 스스로 선택하고 행동하는 능력이라는 뜻도 있다고 설명했다.", "hint": "explain that it also means the ability to"},
+  {"ko": "그 말을 듣고 나는 요즘 AI에게 너무 많은 결정을 맡기고 있는 건 아닌지 궁금해졌다.", "hint": "make me wonder whether I was letting AI make too many"},
+  {"ko": "사실 나는 오늘 입을 옷도 AI 앱에 물어보고 골랐다.", "hint": "In fact · even chose ... after asking an AI app"},
+  {"ko": "레나는 웃으며 자기가 나라면 오늘 저녁 메뉴만큼은 직접 고르겠다고 했다.", "hint": "second conditional: if she were me, she would choose ... herself"},
+  {"ko": "그래서 우리는 휴대폰을 보지 않고 근처 식당을 직접 골라 들어갔다.", "hint": "without looking at our phones · pick ... ourselves"},
+  {"ko": "우리가 들어간 작은 식당은 생각했던 것보다 훨씬 맛있었다.", "hint": "relative clause · much tastier than we had expected"},
+  {"ko": "식사를 하면서 레나는 겨울 방학에 부산에 가 보고 싶다고 했다.", "hint": "While we were eating · would like to visit"},
+  {"ko": "나는 부산에 사는 사촌이 있어서 좋은 곳을 추천해 줄 수 있다고 말했다.", "hint": "because I have a cousin who lives in · recommend"},
+  {"ko": "모임이 끝난 후, 우리는 다음 주에도 같은 카페에서 만나기로 약속했다.", "hint": "promise to meet at the same café again next week"},
+  {"ko": "기숙사로 걸어가면서, 나는 오늘이 내가 스스로 선택한 하루였다는 생각에 뿌듯했다.", "hint": "On my way back · feel proud that it had been a day I had chosen for myself"}
+ ],
+ "c1": {
+  "listening": {
+   "title": "Washington and New Delhi seal an interim trade pact · The ECB opts for rivers and birds · Malawi inaugurates its first rare earth mine · A first final conviction over Korea's martial law",
+   "script": [
+    "Good morning. Here is the news.",
+    "Washington and New Delhi have sealed an interim trade agreement on the sidelines of the Group of Twenty summit at President Donald Trump's golf resort in Florida, capping months of negotiation.",
+    "According to Reuters, India is to purchase five hundred billion dollars' worth of American goods over five years, ranging from energy and aircraft to the processors that power data centres.",
+    "In return, Indian exports such as toys and leather goods are to be granted easier access to the American market, and Prime Minister Narendra Modi said tariffs on Indian products would be lowered to eighteen per cent.",
+    "Last year, Mr Trump had doubled tariffs on Indian goods to fifty per cent over New Delhi's purchases of Russian oil.",
+    "One analyst cautioned, however, that much of the substance had yet to be spelt out, and the deal will take effect only once the final text is signed and India has completed its domestic legal procedures.",
+    "The European Central Bank has unveiled the design for its next generation of euro banknotes, opting for a theme of rivers and birds.",
+    "Created by a design studio run by a German couple, the notes will feature species such as the kingfisher and the white stork, with buildings housing European institutions on the reverse.",
+    "The choice was informed by a Europe-wide consultation in which some ten million people took part, and the design drew the strongest approval in every age group.",
+    "The bank's president, Christine Lagarde, remarked that rivers and birds paid no heed to borders, but cautioned that several years of technical work lay ahead before the notes, expected in the early twenty-thirties, go into circulation.",
+    "Existing notes will stay in circulation alongside the new series.",
+    "Malawi has inaugurated its first rare earth mine, at a time when, according to a senior official, the mining sector's share of the economy has dwindled from about ten per cent in twenty ten to less than one per cent.",
+    "The Australian-listed firm Lindian Resources has invested some one hundred and fifty million dollars in the Kangankunde site, whose first shipment is due to leave through a port in Mozambique in January, bound for a refinery in Kazakhstan.",
+    "Critics warn that without stronger institutions and more processing at home, the country risks exporting its mineral wealth while reaping few of the benefits.",
+    "In South Korea, the former interior minister Lee Sang-min has become the first defendant in the trials stemming from the martial law decree of December twenty twenty-four to have his conviction made final.",
+    "He will serve nine years in prison for his part in the affair, which included relaying orders to cut off power and water to media outlets.",
+    "That's the news for today."
+   ],
+   "sources": [
+    {"name": "Al Jazeera, 14 Dec 2026", "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"},
+    {"name": "RTÉ News, 15 Dec 2026", "url": "https://www.rte.ie/news/business/2026/1214/1602892-new-euro-banknotes/"},
+    {"name": "ERR News, 15 Dec 2026", "url": "https://news.err.ee/1610224690/new-birds-and-rivers-euro-design-popular-with-estonians-surveyed"},
+    {"name": "France 24 (AFP), 15 Dec 2026", "url": "https://www.france24.com/en/live-news/20261215-malawi-s-first-rare-earth-mine-begins-production"},
+    {"name": "SBS News, 14 Dec 2026", "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008891789"}
+   ],
+   "vocab": [
+    {"en": "seal (v) (a deal)", "form": "sealed", "ko": "(협정·거래를) 매듭짓다, 확정하다", "ex": "The club sealed the signing of a new striker on Friday."},
+    {"en": "in return (for sth)", "form": "In return", "ko": "그 대가로, 답례로", "ex": "In return for your help, I'll cook dinner tonight."},
+    {"en": "spell sth out", "form": "spelt out", "ko": "자세히 밝히다, 명확히 설명하다", "ex": "The contract has not yet spelt out who will pay for repairs."},
+    {"en": "opt for sth", "form": "opting for", "ko": "~을 택하다", "ex": "More commuters are opting for bicycles over cars."},
+    {"en": "be informed by sth", "form": "informed", "ko": "~의 영향을 받다, ~을 바탕으로 하다", "ex": "Her novels are deeply informed by her childhood in the countryside."},
+    {"en": "pay no heed to sth", "form": "paid no heed to", "ko": "~을 전혀 개의치 않다", "ex": "The drivers paid no heed to the warning signs."},
+    {"en": "lie ahead", "form": "lay ahead", "ko": "앞에 놓여 있다, 앞으로 닥치다", "ex": "Nobody knew what challenges lay ahead for the new team."},
+    {"en": "inaugurate (v)", "form": "inaugurated", "ko": "(시설을) 개관하다, 개시하다", "ex": "The mayor inaugurated the new bridge with a short speech."},
+    {"en": "dwindle (v)", "form": "dwindled", "ko": "점점 줄어들다", "ex": "The village's population has dwindled to a few hundred."},
+    {"en": "be bound for (a place)", "form": "bound for", "ko": "~행이다, ~로 향하다", "ex": "The ferry was bound for a small island off the coast."},
+    {"en": "reap (v) (benefits)", "form": "reaping", "ko": "(이익·성과를) 거두다", "ex": "Farmers are finally reaping the rewards of years of hard work."},
+    {"en": "conviction (n)", "form": "conviction", "ko": "유죄 판결", "ex": "His conviction was overturned on appeal."}
+   ],
+   "questions": [
+    {"q": "Why does the bulletin mention that Mr Trump had doubled tariffs on Indian goods?", "opts": ["To show that relations had previously been strained", "To explain why India buys Russian oil", "To suggest that the new deal will fail"], "a": 0, "why_ko": "작년에 관세를 두 배로 올렸다는 배경은 양국 관계가 껄끄러웠음을 보여 줘요."},
+    {"q": "What does the analyst's warning imply about the trade deal?", "opts": ["It has already come into effect", "Many of its practical details remain unclear", "It has been rejected by India"], "a": 1, "why_ko": "핵심 내용이 아직 구체화되지 않았다(had yet to be spelt out)는 경고예요."},
+    {"q": "What concern do critics raise about the Malawi mine?", "opts": ["It will damage relations with Mozambique", "It will take too long to build", "The country may gain little from its own resources"], "a": 2, "why_ko": "자원을 수출하면서도 이익은 거의 거두지 못할 수 있다는 우려예요."}
+   ]
+  },
+  "reading": {
+   "title": "Who's in Charge? 'Agency' Captures the Mood of 2026",
+   "lead": "Merriam-Webster has crowned a familiar word as its Word of the Year, but it is the term's newer, more unsettling resonance in an age of autonomous machines that earned it the title.",
+   "paras": [
+    "Words of the year tend to be chosen for their novelty: the slang term that has crept from social media into everyday speech. Merriam-Webster's pick for 2026 is a notable exception. On 14 December the American dictionary publisher named 'agency' as its Word of the Year, a term that most English speakers would more readily associate with travel bookings or advertising campaigns than with anything resembling a cultural moment.",
+    "The sense that interested the editors, however, is a philosophical one: the capacity to bring about an outcome through one's own actions and, above all, the freedom to exercise one's own will. What gave that meaning fresh urgency this year was the rise of so-called agentic AI, systems designed not merely to answer questions but to take decisions and carry out tasks independently. As such tools grew more capable, the dictionary observed, many people found themselves grappling with the uncomfortable notion that agency was something humanity now shared with its own creations.",
+    "Merriam-Webster presented the word as capturing both a new set of anxieties and a renewed determination to reclaim control. Peter Sokolowski, its editor-at-large, went further, arguing that the word strikes at the core of human experience, since a sense of control over one's own life is integral to what it means to be human. The dictionary also pointed to the growing currency of 'high agency', a label for people who take matters into their own hands rather than waiting to be told what to do.",
+    "The rest of Merriam-Webster's top ten reads like a digest of the year's headlines. 'Rebuke' surged after the American midterm elections were widely portrayed as a reproach to President Trump, 'trillionaire' after SpaceX's stock market flotation swelled Elon Musk's fortune, and 'Artemis' when four NASA astronauts swept around the Moon in April. 'Prompt', meanwhile, has acquired a new everyday sense as the instruction typed into an AI tool.",
+    "Rival dictionaries, strikingly, have arrived at much the same theme. Oxford chose 'slopaganda', low-grade propaganda churned out by generative AI and spread online; Collins went for 'mogging', meaning to outshine someone; and Dictionary.com settled on 'maxxing', shorthand for pushing something to the extreme. Cambridge Dictionary made the most elemental choice of all, 'human', suggesting that 2026 might come to be seen as a turning point in the contest between people and machines.",
+    "Taken together, the selections point to a year in which the defining question was less about what technology can do than about what is left for us to decide. Whether 'agency' turns out to be a passing preoccupation or the watchword of a decade remains to be seen."
+   ],
+   "sources": [
+    {"name": "Deseret News, 14 Dec 2026", "url": "https://www.deseret.com/u-s-world/2026/12/14/merriam-webster-word-of-the-year-2026/"},
+    {"name": "FOX 4 (LiveNOW from FOX), 14 Dec 2026", "url": "https://www.fox4news.com/news/merriam-webster-top-10-words-2026"}
+   ],
+   "vocab": [
+    {"en": "creep (v)", "form": "crept", "ko": "서서히 스며들다, 슬며시 들어오다", "ex": "Doubt slowly crept into her mind."},
+    {"en": "readily (adv)", "form": "readily", "ko": "선뜻, 쉽게", "ex": "Most people readily admit that they spend too long on their phones."},
+    {"en": "bring about sth", "form": "bring about", "ko": "초래하다, 가져오다", "ex": "Only a change in the law can bring about real reform."},
+    {"en": "grapple with sth", "form": "grappling with", "ko": "(문제와) 씨름하다", "ex": "The city is still grappling with a shortage of affordable housing."},
+    {"en": "notion (n)", "form": "notion", "ko": "생각, 관념", "ex": "She rejected the notion that age limits creativity."},
+    {"en": "integral (adj)", "form": "integral", "ko": "필수적인, 불가결한", "ex": "Music is an integral part of the festival."},
+    {"en": "currency (n) (of an idea)", "form": "currency", "ko": "(생각·말의) 통용, 유행", "ex": "The idea has gained currency among young voters."},
+    {"en": "take matters into one's own hands", "form": "take matters into their own hands", "ko": "직접 나서서 해결하다", "ex": "Tired of waiting for the council, residents decided to take matters into their own hands."},
+    {"en": "portray sb/sth as sth", "form": "portrayed as", "ko": "~로 묘사하다, 그리다", "ex": "The minister was portrayed as out of touch by the press."},
+    {"en": "swell (v)", "form": "swelled", "ko": "불리다, 부풀게 하다", "ex": "Heavy rain swelled the river overnight."},
+    {"en": "churn sth out", "form": "churned out", "ko": "(질보다 양으로) 대량 생산하다", "ex": "The factory churned out thousands of cheap toys every day."},
+    {"en": "remain to be seen", "form": "remains to be seen", "ko": "두고 볼 일이다, 아직 알 수 없다", "ex": "Whether the plan will work remains to be seen."}
+   ],
+   "questions": [
+    {"q": "Why does the writer call Merriam-Webster's pick 'a notable exception'?", "opts": ["It is an old, familiar word rather than new slang", "It was chosen by readers rather than editors", "It has no connection with technology"], "a": 0, "why_ko": "보통은 새로운 유행어가 뽑히는데, 이번엔 익숙한 옛 단어라서 예외라는 거예요."},
+    {"q": "What does the writer suggest by saying the top ten 'reads like a digest of the year's headlines'?", "opts": ["The list was copied from newspapers", "Many of the words were looked up because of major news events", "Journalists invented most of the words"], "a": 1, "why_ko": "선거, 우주 탐사 등 그해 큰 뉴스 때문에 사람들이 그 단어들을 찾아봤다는 뜻이에요."},
+    {"q": "What is the main point of the final paragraph?", "opts": ["Technology will soon replace dictionaries", "People no longer care about new words", "The year's choices reflect concern about how much control humans keep"], "a": 2, "why_ko": "올해의 단어들이 인간에게 남은 결정권에 대한 고민을 보여 준다는 결론이에요."}
+   ]
+  },
+  "writingTitle": "과외 수업에서 배운 '선택'의 의미",
+  "writing": [
+   {"ko": "화요일 오후, 나는 매주 영어를 가르치는 고등학생 민재의 집으로 향했다.", "hint": "make my way to the home of ..., whom I tutor in English every week"},
+   {"ko": "대학 전공을 정하지 못한 민재는 요즘 무척 불안해하고 있었다.", "hint": "participle: Unable to decide on ..., ... had been on edge lately"},
+   {"ko": "그날 수업 교재로 내가 고른 것은 메리엄-웹스터가 'agency'를 올해의 단어로 뽑았다는 기사였다.", "hint": "cleft: What I had chosen as ... was an article reporting that"},
+   {"ko": "기사를 다 읽자마자, 민재는 차라리 AI가 대신 결정해 주면 좋겠다고 중얼거렸다.", "hint": "inversion: No sooner had we finished ... than ... muttered that he would rather AI made"},
+   {"ko": "나는 그런 결정을 남에게 넘기는 순간 자기 삶의 주인이 될 기회를 잃는 거라고 말해 주었다.", "hint": "The moment you hand ... over to others, you give up the chance to"},
+   {"ko": "그렇게 말하면서도, 나 역시 부모님의 기대 때문에 전공을 골랐다는 사실이 마음에 걸렸다.", "hint": "Even as I said this, it weighed on me that"},
+   {"ko": "그때 내가 진짜 원하는 것을 골랐더라면, 지금쯤 훨씬 더 즐겁게 공부하고 있을 것이다.", "hint": "inverted mixed conditional: Had I chosen ..., I would now be"},
+   {"ko": "분위기를 바꾸려고, 나는 인도와 미국이 G20 정상회의에서 무역 협정을 맺었다는 뉴스를 보여 주었다.", "hint": "Keen to lighten the mood · seal a trade deal on the sidelines of"},
+   {"ko": "경제학에 관심이 많은 민재는 인도가 5년 동안 미국 제품을 5,000억 달러어치나 사기로 했다는 대목에서 눈을 반짝였다.", "hint": "concessive/participle: Keenly interested in economics, ... eyes lit up at the part where"},
+   {"ko": "그는 그렇게 큰 약속이 실제로 어떻게 지켜지는지가 궁금하다고 했다.", "hint": "wonder how such a huge commitment is actually honoured"},
+   {"ko": "이어서 우리는 말라위에서 첫 희토류 광산이 문을 열었다는 기사를 읽었다.", "hint": "go on to read · rare earth mine · be inaugurated"},
+   {"ko": "자원을 수출하면서도 정작 이익은 거의 거두지 못할 수 있다는 비판에, 민재는 한참 생각에 잠겼다.", "hint": "participle: Struck by the criticism that ... might reap few benefits, ... fell silent"},
+   {"ko": "그러더니 자원이 공정하게 쓰이도록 돕는 일을 하고 싶다고 조심스럽게 말했다.", "hint": "tentatively · help ensure that ... are used fairly"},
+   {"ko": "내가 그 마음을 잊지 말라고 하자, 민재는 몇 주 만에 처음으로 활짝 웃었다.", "hint": "When I urged him not to lose sight of ..., ... broke into a broad smile for the first time in weeks"},
+   {"ko": "수업이 끝나 갈 무렵, 민재의 어머니가 군밤과 따뜻한 생강차를 내오셨다.", "hint": "Towards the end of · bring in roasted chestnuts and"},
+   {"ko": "어머니는 민재가 그렇게 진지하게 진로 이야기를 하는 것은 처음 들었다며 고마워하셨다.", "hint": "inversion: thanked me, saying that never before had she heard ... talk so seriously about"},
+   {"ko": "집으로 돌아오는 지하철에서, 나는 새 유로 지폐에 강과 새가 담긴다는 기사를 읽었다.", "hint": "On the subway home · it was reported that ... would feature"},
+   {"ko": "국경을 개의치 않는 새들처럼, 나도 남이 그어 놓은 선에 얽매이지 않았으면 좋겠다고 생각했다.", "hint": "Like birds that pay no heed to borders · wish I were not bound by lines others had drawn"},
+   {"ko": "그래서 나는 오래전부터 듣고 싶었던 철학 수업을 다음 학기에 신청하기로 마음먹었다.", "hint": "resolve to sign up for ... I had long wanted to take"},
+   {"ko": "민재에게 해 준 조언을 정작 내가 가장 먼저 실천하게 될 줄은 꿈에도 몰랐다.", "hint": "inversion: Little did I imagine that I would be the first to put ... into practice"}
+  ]
+ }
+}
