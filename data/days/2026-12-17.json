@@ -1,0 +1,723 @@
+{
+ "date": "2026-12-17",
+ "listening": {
+  "title": "Asiana Airlines makes its final flight · EU and India sign a free trade deal · Italy bans social media for under-thirteens",
+  "script": [
+   "Hello, here is today's news.",
+   "Asiana Airlines has made its final flight after thirty-eight years of service.",
+   "The last plane flew from Narita Airport near Tokyo to Incheon on Wednesday evening.",
+   "From Thursday, all of Asiana's former routes are being operated by Korean Air, which has now completed its merger with the company.",
+   "Passengers who had booked with Asiana do not need to worry, because their bookings have been moved to Korean Air's system and their reservation codes are still valid.",
+   "Air miles collected with Asiana will not disappear straight away.",
+   "The European Union and India have signed a free trade agreement in Brussels after nearly twenty years of talks.",
+   "The deal creates a free trade zone of about two billion people.",
+   "Over seven years, the European Union will gradually remove tariffs, or taxes on imports, on almost all the goods the two sides trade.",
+   "India, in turn, is expected to cut or remove tariffs on nearly ninety-seven per cent of European exports.",
+   "The agreement still needs the approval of the European Parliament before it can come into force.",
+   "Italy has passed a law that bans children under thirteen from using social media.",
+   "Teenagers aged thirteen and fourteen will only be allowed to use these platforms through accounts that are linked to a parent.",
+   "Social media companies will have to check the age of their users, following rules that the national regulator must write within nine months.",
+   "That's the news for today."
+  ],
+  "sources": [
+   {
+    "name": "The Korea Times, 17 Dec 2026",
+    "url": "https://koreatimes.co.kr/southkorea/20261217/asiana-airlines-ends-38-year-journey-with-final-flight"
+   },
+   {
+    "name": "Business Today, 17 Dec 2026",
+    "url": "https://www.businesstoday.com.my/2026/12/17/asiana-airline-bows-out-after-38-years/"
+   },
+   {
+    "name": "Onmanorama, 16 Dec 2026",
+    "url": "https://www.onmanorama.com/news/business/2026/12/16/india-eu-sign-landmark-free-trade-agreeement.html"
+   },
+   {
+    "name": "Asia News Network, 16 Dec 2026",
+    "url": "https://asianews.network/india-eu-sign-mother-of-all-deals-in-brussels-in-presence-of-pm-modi-top-eu-leaders/"
+   },
+   {
+    "name": "CTV News (Reuters), 16 Dec 2026",
+    "url": "https://www.ctvnews.ca/sci-tech/article/italy-joins-global-crackdown-on-childrens-social-media-use/"
+   },
+   {
+    "name": "Khaleej Times, 16 Dec 2026",
+    "url": "https://www.khaleejtimes.com/world/europe/italy-ban-social-media-under-13s"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "final (adj)",
+    "form": "final",
+    "ko": "마지막의, 최종의",
+    "ex": "The final train to the city leaves at midnight."
+   },
+   {
+    "en": "merger (n)",
+    "form": "merger",
+    "ko": "합병",
+    "ex": "The merger of the two banks created a much bigger company."
+   },
+   {
+    "en": "operate (v)",
+    "form": "operated",
+    "ko": "운영하다, 운항하다",
+    "ex": "The ferry is operated by a small local company."
+   },
+   {
+    "en": "booking (n)",
+    "form": "bookings",
+    "ko": "예약",
+    "ex": "The hotel has received a lot of bookings for the holidays."
+   },
+   {
+    "en": "valid (adj)",
+    "form": "valid",
+    "ko": "유효한",
+    "ex": "Your train ticket is valid for one month."
+   },
+   {
+    "en": "disappear (v)",
+    "form": "disappear",
+    "ko": "사라지다",
+    "ex": "The snow will disappear as soon as the sun comes out."
+   },
+   {
+    "en": "free trade agreement (n)",
+    "form": "free trade agreement",
+    "ko": "자유무역협정",
+    "ex": "The two countries hope to sign a free trade agreement next year."
+   },
+   {
+    "en": "tariff (n)",
+    "form": "tariffs",
+    "ko": "관세",
+    "ex": "The government has raised tariffs on imported steel."
+   },
+   {
+    "en": "in turn (phr)",
+    "form": "in turn",
+    "ko": "그 대신, 이번에는 (상대 쪽에서)",
+    "ex": "She helped me with maths, and I, in turn, helped her with English."
+   },
+   {
+    "en": "come into force (phr)",
+    "form": "come into force",
+    "ko": "(법·협정이) 발효되다",
+    "ex": "The new parking rules will come into force in January."
+   },
+   {
+    "en": "ban sb from doing sth",
+    "form": "bans",
+    "ko": "~가 …하는 것을 금지하다",
+    "ex": "Our school bans students from using phones in class."
+   },
+   {
+    "en": "regulator (n)",
+    "form": "regulator",
+    "ko": "규제 기관",
+    "ex": "The energy regulator has promised to protect customers from high bills."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Where did Asiana's final flight take off from?",
+    "opts": [
+     "Incheon",
+     "Narita Airport near Tokyo",
+     "Brussels"
+    ],
+    "a": 1,
+    "why_ko": "마지막 비행기는 도쿄 근처 나리타 공항을 떠나 인천으로 왔어요."
+   },
+   {
+    "q": "What must happen before the EU–India deal comes into force?",
+    "opts": [
+     "The European Parliament must approve it",
+     "Indian voters must approve it",
+     "Italy must sign it"
+    ],
+    "a": 0,
+    "why_ko": "발효되려면 먼저 유럽의회의 승인을 받아야 한다고 했어요."
+   },
+   {
+    "q": "How can thirteen- and fourteen-year-olds in Italy use social media under the new law?",
+    "opts": [
+     "Only at school",
+     "They cannot use it at all",
+     "Through accounts linked to a parent"
+    ],
+    "a": 2,
+    "why_ko": "13~14세는 부모와 연결된 계정으로만 이용할 수 있어요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "The Giant Insect That Came Back from the Brink",
+  "lead": "One of the heaviest insects on Earth once lived on just one small island in New Zealand. Fifteen years of careful breeding have changed its future.",
+  "paras": [
+   "New Zealand is home to a group of large, slow-moving insects called wētā, and the biggest of them all is the wētāpunga. It belongs to the same group as crickets and grasshoppers, but it is much heavier than any of its relatives. For many years, this gentle giant survived in only one place: Te Hauturu-o-Toi, also known as Little Barrier Island, north of Auckland.",
+   "Living on a single island made the species very vulnerable, and in 2004 it was officially classed as nationally endangered. To give it a better chance, conservation workers started a breeding programme about fifteen years ago. The first colony was set up at Butterfly Creek, a wildlife park, and Auckland Zoo started a second one in 2012. At the zoo, young insects were raised together in shared nurseries.",
+   "The results have been impressive. More than 11,000 wētāpunga have been bred and released into the wild. They have been moved to ten new homes in 45 separate releases. Eight of these places are islands that are free of predators, and the other two are fenced nature reserves on the mainland. Auckland Zoo alone released 8,874 insects between 2014 and 2025.",
+   "The best news is that the insects are now breeding on their own. On two islands, Motuora and Tiritiri Matangi, scientists have found at least four generations that were born naturally in the wild. In 2022 the species' official status was improved to 'nationally increasing'. The study, led by Dr Chris Green of New Zealand's Department of Conservation, was published in the New Zealand Journal of Zoology.",
+   "The work was carried out with Ngāti Manuhiri, the Māori group who are the traditional guardians of the insect. Not every new population has reached this stage yet, but the project shows that patient teamwork can save even a species that once lived in a single place."
+  ],
+  "sources": [
+   {
+    "name": "ScienceDaily (NZ Department of Conservation), 4 Dec 2026",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "be home to sth",
+    "form": "is home to",
+    "ko": "~의 서식지이다, ~가 있는 곳이다",
+    "ex": "This quiet valley is home to many rare birds."
+   },
+   {
+    "en": "relative (n)",
+    "form": "relatives",
+    "ko": "친척, (생물의) 근연종",
+    "ex": "Wolves are close relatives of pet dogs."
+   },
+   {
+    "en": "survive (v)",
+    "form": "survived",
+    "ko": "살아남다",
+    "ex": "Only a few old trees survived the storm."
+   },
+   {
+    "en": "vulnerable (adj)",
+    "form": "vulnerable",
+    "ko": "취약한, 위험에 처하기 쉬운",
+    "ex": "Older people are more vulnerable to the flu."
+   },
+   {
+    "en": "endangered (adj)",
+    "form": "endangered",
+    "ko": "멸종 위기에 처한",
+    "ex": "The snow leopard is an endangered animal."
+   },
+   {
+    "en": "breeding (n)",
+    "form": "breeding",
+    "ko": "번식, 사육",
+    "ex": "The zoo runs a breeding programme for pandas."
+   },
+   {
+    "en": "colony (n)",
+    "form": "colony",
+    "ko": "(동물의) 군집, 집단",
+    "ex": "A large colony of bees lives inside that old tree."
+   },
+   {
+    "en": "release (v)",
+    "form": "released",
+    "ko": "풀어 주다, 방사하다",
+    "ex": "The injured bird was released after two weeks of care."
+   },
+   {
+    "en": "predator (n)",
+    "form": "predators",
+    "ko": "포식자",
+    "ex": "Small fish hide among the rocks to escape predators."
+   },
+   {
+    "en": "generation (n)",
+    "form": "generations",
+    "ko": "세대",
+    "ex": "This recipe has been passed down for three generations."
+   },
+   {
+    "en": "carry out (phr v)",
+    "form": "carried out",
+    "ko": "수행하다, 실시하다",
+    "ex": "The survey was carried out by a team of students."
+   },
+   {
+    "en": "guardian (n)",
+    "form": "guardians",
+    "ko": "수호자, 보호자",
+    "ex": "The park rangers see themselves as guardians of the forest."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Before the programme, where did the wētāpunga live?",
+    "opts": [
+     "On one island only",
+     "All over New Zealand",
+     "Only in zoos"
+    ],
+    "a": 0,
+    "why_ko": "오랫동안 리틀배리어섬 한 곳에서만 살았어요."
+   },
+   {
+    "q": "How many wētāpunga have been bred and released?",
+    "opts": [
+     "About 4,000",
+     "More than 11,000",
+     "Exactly 2,012"
+    ],
+    "a": 1,
+    "why_ko": "1만 1천 마리가 넘게 번식시켜 자연에 풀어 주었어요."
+   },
+   {
+    "q": "Why is the news from Motuora and Tiritiri Matangi especially good?",
+    "opts": [
+     "The islands have opened to tourists",
+     "New predators have been removed there",
+     "The insects are breeding naturally there"
+    ],
+    "a": 2,
+    "why_ko": "두 섬에서 자연에서 태어난 세대가 적어도 네 세대 확인됐어요."
+   }
+  ]
+ },
+ "writingTitle": "인천공항에서 맞이한 마지막 비행",
+ "writing": [
+  {
+   "ko": "수요일 밤, 나는 도쿄에서 돌아오는 사촌 서연이를 마중하러 인천공항에 갔다.",
+   "hint": "go to ... to pick up my cousin, who was coming back from"
+  },
+  {
+   "ko": "공항으로 가는 지하철에서 아시아나항공이 마지막 비행을 한다는 뉴스를 읽었다.",
+   "hint": "On the subway to ... · read the news that ... was making its final flight"
+  },
+  {
+   "ko": "놀랍게도 서연이가 탄 비행기가 바로 그 마지막 비행기였다.",
+   "hint": "To my surprise, · the very last flight"
+  },
+  {
+   "ko": "서연이는 승무원들이 마지막 안내 방송을 하면서 울었다고 말했다.",
+   "hint": "reported speech: told me that the cabin crew had cried while making"
+  },
+  {
+   "ko": "내일부터는 모든 항공편이 대한항공 이름으로 운항된다고 한다.",
+   "hint": "passive: will be operated under ... name · I heard that"
+  },
+  {
+   "ko": "항공사 하나가 역사 속으로 사라진다는 것이 나에게는 이상하게 느껴졌다.",
+   "hint": "It felt strange to me that ... could disappear into history"
+  },
+  {
+   "ko": "서연이는 3년 동안 도쿄에서 일본어를 공부해 왔다.",
+   "hint": "had been studying ... for three years"
+  },
+  {
+   "ko": "그래서 그녀의 일본어 실력은 내 영어 실력보다 훨씬 좋다.",
+   "hint": "comparative: much better than mine"
+  },
+  {
+   "ko": "늦은 시간이었지만 우리는 공항 근처 식당에서 칼국수를 먹었다.",
+   "hint": "Although it was late, · noodle soup"
+  },
+  {
+   "ko": "서연이는 일본에서 가장 그리웠던 음식이 김치였다고 했다.",
+   "hint": "the food she had missed most"
+  },
+  {
+   "ko": "밥을 먹는 동안 우리는 새해 계획에 대해 이야기했다.",
+   "hint": "While we were eating, · plans for the new year"
+  },
+  {
+   "ko": "서연이는 한국에서 번역가로 일하고 싶어 한다.",
+   "hint": "want to work as a translator"
+  },
+  {
+   "ko": "나는 겨울방학 동안 영어 회화 수업을 들을 생각이라고 말했다.",
+   "hint": "be planning to take ... during the winter break"
+  },
+  {
+   "ko": "그녀는 매일 조금씩 연습하는 것이 가장 중요하다고 조언해 주었다.",
+   "hint": "gerund subject: practising a little every day is"
+  },
+  {
+   "ko": "만약 내가 그녀처럼 외국에서 살 수 있다면, 내 영어는 훨씬 빨리 늘 것이다.",
+   "hint": "second conditional: If I could live abroad like her, ... would improve"
+  },
+  {
+   "ko": "집에 오는 길에 아버지께 전화했더니, 아버지는 아시아나를 타고 처음 해외여행을 가셨다며 아쉬워하셨다.",
+   "hint": "On the way home · said that he had taken his first trip abroad with"
+  },
+  {
+   "ko": "아버지는 그 항공사의 기내식이 정말 맛있었다고 기억하고 계셨다.",
+   "hint": "remember that the in-flight meals had been"
+  },
+  {
+   "ko": "우리는 새벽 1시가 넘어서야 집에 도착했다.",
+   "hint": "It was after one in the morning by the time"
+  },
+  {
+   "ko": "피곤했지만 오랜만에 서연이와 이야기할 수 있어서 기뻤다.",
+   "hint": "I was tired, but · be glad to be able to talk with ... for the first time in ages"
+  },
+  {
+   "ko": "앞으로 비행기를 탈 때마다 오늘 밤이 떠오를 것 같다.",
+   "hint": "Every time I take a plane from now on, · will probably remember"
+  }
+ ],
+ "c1": {
+  "listening": {
+   "title": "Asiana bows out as Korean Air completes its takeover · Brussels and New Delhi seal a long-awaited trade pact · Italy curbs children's access to social media",
+   "script": [
+    "Good morning. Here is the news.",
+    "Asiana Airlines has brought thirty-eight years of independent operations to a close, with its final flight touching down at Incheon late on Wednesday evening.",
+    "The aircraft, which had left Narita Airport near Tokyo at eight o'clock local time, carried the last passengers ever to fly under the Asiana name.",
+    "As of Thursday, every former Asiana route is being flown under Korean Air's flight code, marking the completion of a merger that was signed in May and cleared by the transport ministry in June.",
+    "Existing bookings have been transferred to Korean Air's reservation system, and passengers' original booking codes remain valid.",
+    "Frequent flyers need not fear for their miles either: those earned with Asiana will be managed within a combined scheme rather than being wiped out overnight.",
+    "According to one report, the enlarged carrier now operates around two hundred and thirty aircraft serving one hundred and twenty-six cities.",
+    "In Brussels, the European Union and India have formally signed a free trade agreement, bringing almost two decades of negotiations to an end.",
+    "Billed as the largest trade deal either side has ever concluded, it will create a free trade area encompassing some two billion people.",
+    "Under its terms, the European Union will phase out duties on ninety-nine point five per cent of traded goods over seven years, while India is set to cut or scrap tariffs on nearly ninety-seven per cent of European exports.",
+    "The pact still requires the consent of the European Parliament before it can take effect.",
+    "Italy, meanwhile, has become the latest country to restrict children's use of social media, barring under-thirteens from holding accounts altogether.",
+    "Thirteen- and fourteen-year-olds will be permitted onto platforms only via accounts linked to a parent or guardian, with independent accounts allowed from the age of fifteen.",
+    "Educational apps are exempt from the measure, which forms part of a broader security decree backed by Prime Minister Giorgia Meloni's government.",
+    "The communications regulator has nine months to draw up age-verification guidelines, though it has already signalled that the country's existing digital identity tool is not up to the task.",
+    "That's the news for today."
+   ],
+   "sources": [
+    {
+     "name": "The Korea Times, 17 Dec 2026",
+     "url": "https://koreatimes.co.kr/southkorea/20261217/asiana-airlines-ends-38-year-journey-with-final-flight"
+    },
+    {
+     "name": "Korea JoongAng Daily, 17 Dec 2026",
+     "url": "https://www.koreajoongangdaily.com/business/integrated-korean-air-takes-flight-with-230-jets-serving-126-citiesnbspworldwide/13025653"
+    },
+    {
+     "name": "Onmanorama, 16 Dec 2026",
+     "url": "https://www.onmanorama.com/news/business/2026/12/16/india-eu-sign-landmark-free-trade-agreeement.html"
+    },
+    {
+     "name": "Asia News Network, 16 Dec 2026",
+     "url": "https://asianews.network/india-eu-sign-mother-of-all-deals-in-brussels-in-presence-of-pm-modi-top-eu-leaders/"
+    },
+    {
+     "name": "CTV News (Reuters), 16 Dec 2026",
+     "url": "https://www.ctvnews.ca/sci-tech/article/italy-joins-global-crackdown-on-childrens-social-media-use/"
+    },
+    {
+     "name": "Khaleej Times, 16 Dec 2026",
+     "url": "https://www.khaleejtimes.com/world/europe/italy-ban-social-media-under-13s"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "bring sth to an end",
+     "form": "to an end",
+     "ko": "~을 끝내다, 마무리 짓다",
+     "ex": "The strike was finally brought to an end after three weeks of talks."
+    },
+    {
+     "en": "touch down (phr v)",
+     "form": "touching down",
+     "ko": "(비행기가) 착륙하다",
+     "ex": "We watched the plane touching down in heavy rain."
+    },
+    {
+     "en": "as of (prep)",
+     "form": "As of",
+     "ko": "~부터, ~자로",
+     "ex": "As of next Monday, the library will open at eight."
+    },
+    {
+     "en": "transfer (v)",
+     "form": "transferred",
+     "ko": "옮기다, 이전하다",
+     "ex": "Her medical records were transferred to the new clinic."
+    },
+    {
+     "en": "wipe out (phr v)",
+     "form": "wiped out",
+     "ko": "완전히 없애다",
+     "ex": "A single bad investment wiped out his savings."
+    },
+    {
+     "en": "carrier (n)",
+     "form": "carrier",
+     "ko": "항공사, 운송 회사",
+     "ex": "The national carrier has added three new routes to Europe."
+    },
+    {
+     "en": "be billed as sth",
+     "form": "Billed as",
+     "ko": "~로 홍보되다, ~라고 불리다",
+     "ex": "Billed as the match of the decade, the final drew a record crowd."
+    },
+    {
+     "en": "encompass (v)",
+     "form": "encompassing",
+     "ko": "아우르다, 포함하다",
+     "ex": "The national park is vast, encompassing forests, lakes and glaciers."
+    },
+    {
+     "en": "phase out (phr v)",
+     "form": "phase out",
+     "ko": "단계적으로 폐지하다",
+     "ex": "The city plans to phase out diesel buses over the next decade."
+    },
+    {
+     "en": "scrap (v)",
+     "form": "scrap",
+     "ko": "폐지하다, 백지화하다",
+     "ex": "The council voted to scrap the unpopular parking charge."
+    },
+    {
+     "en": "exempt from (adj)",
+     "form": "exempt from",
+     "ko": "~에서 면제된",
+     "ex": "Children's clothing is exempt from sales tax in some countries."
+    },
+    {
+     "en": "not up to the task (phr)",
+     "form": "not up to the task",
+     "ko": "감당할 능력이 안 되는",
+     "ex": "Critics argue that the ageing software is simply not up to the task."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the bulletin imply about passengers holding Asiana reservations?",
+     "opts": [
+      "They must rebook through a travel agent",
+      "Korean Air will honour them without issuing new codes",
+      "They will be refunded automatically"
+     ],
+     "a": 1,
+     "why_ko": "예약이 대한항공 시스템으로 옮겨졌고 원래 예약 번호도 그대로 유효하다고 했어요."
+    },
+    {
+     "q": "Why is the EU–India pact not yet in effect?",
+     "opts": [
+      "Indian courts have challenged it",
+      "Tariffs on Indian goods have already been removed",
+      "The European Parliament has yet to give its consent"
+     ],
+     "a": 2,
+     "why_ko": "발효되려면 아직 유럽의회의 동의가 필요해요."
+    },
+    {
+     "q": "What concern about Italy's plan is hinted at in the final item?",
+     "opts": [
+      "The existing digital ID tool may not be adequate for age checks",
+      "Platforms have refused to take part",
+      "Most parents oppose the ban"
+     ],
+     "a": 0,
+     "why_ko": "규제 기관이 지금의 디지털 신원 확인 수단으로는 부족하다고 이미 밝혔다고 했어요."
+    }
+   ]
+  },
+  "reading": {
+   "title": "From One Island to Ten: The Remarkable Revival of a Giant Insect",
+   "lead": "Once confined to a single predator-free island, the wētāpunga has been bred in its thousands and is now raising new generations in the wild — a rare piece of good news for New Zealand's threatened wildlife.",
+   "paras": [
+    "Few creatures look as improbable as the wētāpunga. A heavyweight relative of crickets and grasshoppers, it is the largest of New Zealand's giant wētā and the heaviest member of the entire insect order to which those familiar jumpers belong. Yet until recently this armoured, slow-moving giant clung on in just one place: Te Hauturu-o-Toi, or Little Barrier Island, in the Hauraki Gulf north of Auckland.",
+    "A species confined to a single island is, almost by definition, in a precarious position, since one disaster could wipe it out entirely. Little wonder, then, that it was classified as 'Threatened – Nationally Endangered' in 2004. A new paper in the New Zealand Journal of Zoology, led by Dr Chris Green, an honorary research associate with the Department of Conservation, and co-written with seven colleagues, now sets out how that outlook has been transformed over fifteen years.",
+    "The turnaround rests on captive breeding. The first colony was established at Butterfly Creek, a wildlife attraction, before Auckland Zoo set up a second in 2012. Rather than rearing the insects individually, the zoo raised young wētā in communal nurseries. Between 2014 and 2025, the zoo alone released 8,874 wētāpunga. The paper is framed as a case study of the whole fifteen-year effort, documenting each stage from those first breeding colonies to the most recent releases.",
+    "All told, more than 11,000 of the insects have been bred and set free in 45 separate translocations — planned moves of animals to new sites — across ten locations. Eight of these are predator-free islands in the Hauraki Gulf and the Bay of Islands; the remaining two are fenced sanctuaries on the mainland north of Auckland. For a heavy, slow-moving insect with little defence against introduced hunters, such protected ground offers a far better chance of survival than open countryside.",
+    "Releasing animals is one thing; seeing them thrive unaided is quite another. Monitoring on Motuora and Tiritiri Matangi has turned up at least four generations born naturally in the wild, a sign that the newcomers are forming self-sustaining populations. In recognition of this progress, the species' status was upgraded in 2022 to 'Threatened – Nationally Increasing'.",
+    "The researchers take care not to overstate their success: many of the other island populations have yet to reach the same milestone. Still, the project — carried out in partnership with Ngāti Manuhiri, the Māori tribe who are the insect's traditional guardians — offers a model of how patient, collaborative conservation can pull even a highly localised species back from the brink."
+   ],
+   "sources": [
+    {
+     "name": "ScienceDaily (NZ Department of Conservation), 4 Dec 2026",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "improbable (adj)",
+     "form": "improbable",
+     "ko": "있을 법하지 않은, 기묘한",
+     "ex": "It seemed improbable that the old van would make it up the hill."
+    },
+    {
+     "en": "cling on (phr v)",
+     "form": "clung on",
+     "ko": "간신히 버티다",
+     "ex": "The visiting team clung on to win by a single point."
+    },
+    {
+     "en": "confined to (adj)",
+     "form": "confined to",
+     "ko": "~에 국한된",
+     "ex": "Thankfully, the fire was confined to the kitchen."
+    },
+    {
+     "en": "precarious (adj)",
+     "form": "precarious",
+     "ko": "불안정한, 위태로운",
+     "ex": "Many freelancers find themselves in a precarious financial position."
+    },
+    {
+     "en": "turnaround (n)",
+     "form": "turnaround",
+     "ko": "(상황의) 반전, 호전",
+     "ex": "The new manager oversaw a remarkable turnaround in the club's fortunes."
+    },
+    {
+     "en": "rear (v)",
+     "form": "rearing",
+     "ko": "기르다, 사육하다",
+     "ex": "Some families in the suburbs are rearing chickens in their back gardens."
+    },
+    {
+     "en": "all told (phr)",
+     "form": "All told",
+     "ko": "모두 합쳐서",
+     "ex": "All told, the repairs cost more than the car was worth."
+    },
+    {
+     "en": "translocation (n)",
+     "form": "translocations",
+     "ko": "(생물의) 이주·이식",
+     "ex": "Several translocations of rare frogs to safer ponds have succeeded."
+    },
+    {
+     "en": "thrive (v)",
+     "form": "thrive",
+     "ko": "번성하다, 잘 자라다",
+     "ex": "These ferns thrive in cool, damp conditions."
+    },
+    {
+     "en": "self-sustaining (adj)",
+     "form": "self-sustaining",
+     "ko": "자립적인, 스스로 유지되는",
+     "ex": "The village hopes to build a self-sustaining local economy."
+    },
+    {
+     "en": "overstate (v)",
+     "form": "overstate",
+     "ko": "과장하다",
+     "ex": "It would be hard to overstate the importance of clean water."
+    },
+    {
+     "en": "back from the brink (phr)",
+     "form": "back from the brink",
+     "ko": "벼랑 끝에서 되살린",
+     "ex": "Careful management brought the theatre back from the brink."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why does the writer call a single-island species 'precarious'?",
+     "opts": [
+      "To explain why it was classed as endangered",
+      "To criticise conservation officials",
+      "To argue that the island should be opened to visitors"
+     ],
+     "a": 0,
+     "why_ko": "섬 한 곳에만 살면 재난 한 번에 사라질 수 있어서 멸종 위기종으로 분류됐다는 흐름이에요."
+    },
+    {
+     "q": "What does the discovery of naturally born generations suggest?",
+     "opts": [
+      "The zoo has stopped its releases",
+      "Released populations are beginning to sustain themselves",
+      "Predators have returned to the islands"
+     ],
+     "a": 1,
+     "why_ko": "자연에서 태어난 세대가 확인됐다는 건 개체군이 스스로 유지되기 시작했다는 뜻이에요."
+    },
+    {
+     "q": "Which best describes the researchers' attitude to their results?",
+     "opts": [
+      "Pessimistic about the future",
+      "Indifferent to the outcome",
+      "Encouraged but cautious"
+     ],
+     "a": 2,
+     "why_ko": "성과를 과장하지 않고 아직 목표에 못 미친 섬도 많다고 덧붙였어요."
+    }
+   ]
+  },
+  "writingTitle": "도서관 스터디룸에서 끝낸 기말 보고서",
+  "writing": [
+   {
+    "ko": "기말 보고서 마감이 이틀밖에 남지 않아서, 나는 아침 일찍 도서관 스터디룸을 예약해 두었다.",
+    "hint": "With only two days left until the deadline, · had booked"
+   },
+   {
+    "ko": "내가 도착했을 때 하윤이는 이미 노트북을 펴 놓고 커피를 반쯤 마신 상태였다.",
+    "hint": "By the time I arrived, ... had already opened · drunk half of"
+   },
+   {
+    "ko": "우리 둘 다 국제통상 수업을 듣고 있었는데, 그 수업의 보고서 주제가 자유무역협정이었다.",
+    "hint": "both of us were taking ..., the topic of whose report was"
+   },
+   {
+    "ko": "마침 그날 아침, EU와 인도가 20년 가까운 협상 끝에 협정에 서명했다는 기사가 나왔다.",
+    "hint": "As luck would have it, · after nearly two decades of negotiations"
+   },
+   {
+    "ko": "'이 기사를 좀 더 일찍 봤더라면 보고서 방향이 완전히 달라졌을 텐데.' 하윤이가 한숨을 쉬었다.",
+    "hint": "third conditional: If I had seen ... earlier, ... would have"
+   },
+   {
+    "ko": "내가 정말 놀란 것은 그 협정이 무려 20억 명에게 영향을 미친다는 사실이었다.",
+    "hint": "cleft: What really struck me was that · as many as two billion"
+   },
+   {
+    "ko": "우리는 결론을 새로 쓰는 대신, 이 소식을 최신 사례로 덧붙이기로 했다.",
+    "hint": "Rather than rewriting ..., opt to add ... as an up-to-date example"
+   },
+   {
+    "ko": "점심을 먹으러 나가려는 순간, 하윤이의 휴대폰에 남동생의 메시지가 떴다.",
+    "hint": "Just as we were about to ..., a message popped up"
+   },
+   {
+    "ko": "중학생인 동생은 이탈리아가 13세 미만 아이들의 SNS 사용을 금지했다는 뉴스를 보고 걱정하고 있었다.",
+    "hint": "participle clause: Having seen the news that ..., her brother, who is in middle school,"
+   },
+   {
+    "ko": "한국에도 같은 법이 생길까 봐 두려워하는 눈치였다.",
+    "hint": "appear to be worried that ... might follow suit"
+   },
+   {
+    "ko": "하윤이는 동생이 하루 종일 휴대폰만 들여다보게 두느니 차라리 그런 법이 있었으면 좋겠다며 웃었다.",
+    "hint": "would rather ... than · wish there were such a law"
+   },
+   {
+    "ko": "나는 어렸을 때 SNS가 없었다면 지금쯤 책을 훨씬 더 좋아하는 사람이 되어 있을 거라고 말했다.",
+    "hint": "mixed conditional: If there had been no ... when I was a child, I would be ... now"
+   },
+   {
+    "ko": "점심은 학식 대신 학교 앞 분식집에서 떡볶이로 해결했다.",
+    "hint": "instead of the canteen · make do with"
+   },
+   {
+    "ko": "오후 내내 우리는 번갈아 가며 서로의 문단을 고쳐 주었다.",
+    "hint": "take turns doing · all afternoon"
+   },
+   {
+    "ko": "하윤이의 날카로운 지적이 없었다면, 내 보고서는 훨씬 엉성했을 것이다.",
+    "hint": "But for ..., ... would have been far sloppier"
+   },
+   {
+    "ko": "해가 질 무렵이 되어서야 우리는 마지막 문장을 마무리할 수 있었다.",
+    "hint": "inversion: Only as the sun was setting did we"
+   },
+   {
+    "ko": "도서관 문을 나서자마자 영하의 찬바람이 얼굴을 때렸다.",
+    "hint": "No sooner had we stepped out ... than"
+   },
+   {
+    "ko": "하윤이는 보고서를 끝낸 기념으로 다음 주에 같이 영화를 보러 가자고 제안했다.",
+    "hint": "suggest that we (should) · to celebrate having finished"
+   },
+   {
+    "ko": "집으로 걸어가면서, 나는 혼자였다면 결코 해내지 못했을 거라는 생각을 했다.",
+    "hint": "Walking home, · would never have managed it on my own"
+   },
+   {
+    "ko": "어쩌면 좋은 협정이란 나라 사이에서든 친구 사이에서든 서로의 부족함을 채워 주는 것인지도 모른다.",
+    "hint": "Perhaps a good agreement, whether between countries or friends, is one that"
+   }
+  ]
+ }
+}

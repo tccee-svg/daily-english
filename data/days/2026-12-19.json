@@ -1,0 +1,723 @@
+{
+ "date": "2026-12-19",
+ "listening": {
+  "title": "UN fails again to choose a new secretary-general · European Central Bank raises rates while the Bank of England holds · Nigeria's power grid collapses twice in a day",
+  "script": [
+   "Hello, here is today's news.",
+   "The United Nations Security Council has failed for the eleventh time to agree on who should replace Secretary-General António Guterres.",
+   "Mr Guterres's ten-year term ends on the thirty-first of December.",
+   "Rebeca Grynspan of Costa Rica is still the leading candidate, but some of the council's permanent members are against her.",
+   "If there is no agreement, the United Nations is likely to appoint a temporary leader, something that has not happened since nineteen sixty-one.",
+   "Such a caretaker would keep the organisation running but would not start new projects or make appointments.",
+   "In Europe, two central banks have made different decisions on interest rates.",
+   "The European Central Bank has raised its main rates by a quarter of a percentage point, as markets had expected.",
+   "Its deposit rate will rise to two point seven five per cent from the twenty-third of December.",
+   "The Bank of England, however, has kept its rate at four per cent, which surprised many investors.",
+   "Its policy committee was split, with five members voting to hold the rate and four voting for a rise.",
+   "In Nigeria, the national power grid has collapsed twice in less than twenty-four hours.",
+   "Millions of people were left without electricity, after four transmission lines stopped working at the same time.",
+   "Experts say old equipment and a lack of investment are behind the repeated blackouts.",
+   "That's the news for today."
+  ],
+  "sources": [
+   {
+    "name": "Al Jazeera, 17 Dec 2026",
+    "url": "https://aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
+   },
+   {
+    "name": "The Korea Times (AP), 17 Dec 2026",
+    "url": "https://koreatimes.co.kr/world/20261217/with-time-running-out-un-fails-to-agree-on-successor-to-guterres-for-11th-time"
+   },
+   {
+    "name": "BNN Bloomberg (Reuters), 17 Dec 2026",
+    "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/17/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed/"
+   },
+   {
+    "name": "investingLive, 17 Dec 2026",
+    "url": "https://investinglive.com/central-banks/ecb-raises-key-interest-rates-by-25-bps-in-december-monetary-policy-meeting-as-expected/"
+   },
+   {
+    "name": "Al Jazeera, 17 Dec 2026",
+    "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours"
+   },
+   {
+    "name": "Graphic Online, 17 Dec 2026",
+    "url": "https://graphic.com.gh/international/international-news/nigeria-hit-by-nationwide-blackout-after-power-grid-collapse.html"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "agree on sth (phr v)",
+    "form": "agree on",
+    "ko": "~에 대해 합의하다",
+    "ex": "We couldn't agree on a name for the new cat."
+   },
+   {
+    "en": "term (n)",
+    "form": "term",
+    "ko": "임기",
+    "ex": "The mayor's term lasts four years."
+   },
+   {
+    "en": "candidate (n)",
+    "form": "candidate",
+    "ko": "후보",
+    "ex": "Each candidate gave a short speech to the students."
+   },
+   {
+    "en": "appoint (v)",
+    "form": "appoint",
+    "ko": "임명하다",
+    "ex": "The company will appoint a new director next month."
+   },
+   {
+    "en": "temporary (adj)",
+    "form": "temporary",
+    "ko": "임시의, 일시적인",
+    "ex": "She found a temporary job for the summer."
+   },
+   {
+    "en": "central bank (n)",
+    "form": "central banks",
+    "ko": "중앙은행",
+    "ex": "Most central banks try to keep prices stable."
+   },
+   {
+    "en": "interest rate (n)",
+    "form": "interest rates",
+    "ko": "금리, 이자율",
+    "ex": "Higher interest rates make loans more expensive."
+   },
+   {
+    "en": "raise (v)",
+    "form": "raised",
+    "ko": "올리다, 인상하다",
+    "ex": "The café has raised its prices again."
+   },
+   {
+    "en": "investor (n)",
+    "form": "investors",
+    "ko": "투자자",
+    "ex": "The news worried investors around the world."
+   },
+   {
+    "en": "split (adj)",
+    "form": "split",
+    "ko": "(의견이) 갈린",
+    "ex": "The class was split on where to go for the trip."
+   },
+   {
+    "en": "collapse (v)",
+    "form": "collapsed",
+    "ko": "붕괴하다, 무너지다",
+    "ex": "The old bridge collapsed during the storm."
+   },
+   {
+    "en": "blackout (n)",
+    "form": "blackouts",
+    "ko": "정전",
+    "ex": "The city suffered several blackouts last winter."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When does António Guterres's term end?",
+    "opts": [
+     "On the thirty-first of December",
+     "In nineteen sixty-one",
+     "Next summer"
+    ],
+    "a": 0,
+    "why_ko": "구테흐스 사무총장의 10년 임기는 12월 31일에 끝나요."
+   },
+   {
+    "q": "What did the Bank of England decide?",
+    "opts": [
+     "To raise its rate",
+     "To keep its rate at four per cent",
+     "To cut its rate"
+    ],
+    "a": 1,
+    "why_ko": "영란은행은 금리를 4%로 동결했고, 많은 투자자가 놀랐어요."
+   },
+   {
+    "q": "What do experts blame for Nigeria's repeated blackouts?",
+    "opts": [
+     "Bad weather",
+     "A cyberattack",
+     "Old equipment and a lack of investment"
+    ],
+    "a": 2,
+    "why_ko": "낡은 설비와 투자 부족 때문이라고 했어요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "What Was on the Menu 45,000 Years Ago?",
+  "lead": "Old animal bones from north-western Australia suggest that early people ate a surprisingly varied diet — and not because they were short of food.",
+  "paras": [
+   "Archaeologists have often believed that when people in the past ate many different kinds of food, it was because their favourite food had become hard to find. A new study from Australia suggests that this idea may not always be right. The research, led by Dr Tiina Manne of the University of Queensland, was published in the Proceedings of the National Academy of Sciences.",
+   "The team spent about ten years studying animal remains at two sites in Western Australia. One is Riwi, a rock shelter at the edge of the Great Sandy Desert. The other is Barrow Island, which was connected to the mainland when people lived there long ago.",
+   "At Riwi, people who lived around 45,000 years ago ate a wide range of animals, including wallabies, echidnas, possums, flying foxes, lizards and snakes. On Barrow Island, their meals included wallabies, turtles and fish from the reef. Some of the bones there were found still joined together, which suggests that people chose to eat only the most nutritious parts of the animals.",
+   "According to the researchers, this shows that early Australians had plenty of food and were able to choose what to eat. In their view, a broad diet was a sign of rich resources and deep knowledge of the land, not a sign of hunger. They connect this with the knowledge of First Nations peoples, which has been passed down through stories for many generations.",
+   "The study is based on only two sites, but the authors believe that archaeologists in other parts of the world should think again about how they explain varied diets in the past."
+  ],
+  "sources": [
+   {
+    "name": "ScienceDaily (University of Queensland), 14 Dec 2026",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "archaeologist (n)",
+    "form": "Archaeologists",
+    "ko": "고고학자",
+    "ex": "Archaeologists found old coins under the church floor."
+   },
+   {
+    "en": "diet (n)",
+    "form": "diet",
+    "ko": "식단, 식습관",
+    "ex": "A healthy diet includes plenty of vegetables."
+   },
+   {
+    "en": "remains (n)",
+    "form": "remains",
+    "ko": "유해, 잔해",
+    "ex": "The remains of a Roman house were found under the car park."
+   },
+   {
+    "en": "site (n)",
+    "form": "sites",
+    "ko": "유적지, 장소",
+    "ex": "We visited three ancient sites during our trip."
+   },
+   {
+    "en": "shelter (n)",
+    "form": "shelter",
+    "ko": "피난처, 은신처",
+    "ex": "We found shelter from the rain under a bridge."
+   },
+   {
+    "en": "edge (n)",
+    "form": "edge",
+    "ko": "가장자리",
+    "ex": "Our village lies on the edge of a large forest."
+   },
+   {
+    "en": "mainland (n)",
+    "form": "mainland",
+    "ko": "본토",
+    "ex": "The ferry takes an hour to reach the mainland."
+   },
+   {
+    "en": "a wide range of (phr)",
+    "form": "a wide range of",
+    "ko": "다양한",
+    "ex": "The shop sells a wide range of teas."
+   },
+   {
+    "en": "nutritious (adj)",
+    "form": "nutritious",
+    "ko": "영양가 높은",
+    "ex": "Beans are cheap and very nutritious."
+   },
+   {
+    "en": "plenty of (phr)",
+    "form": "plenty of",
+    "ko": "충분한, 많은",
+    "ex": "Make sure you drink plenty of water."
+   },
+   {
+    "en": "resources (n)",
+    "form": "resources",
+    "ko": "자원",
+    "ex": "The country is rich in natural resources."
+   },
+   {
+    "en": "pass down (phr v)",
+    "form": "passed down",
+    "ko": "(후대에) 물려주다, 전하다",
+    "ex": "This ring was passed down from my grandmother."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What have many archaeologists believed about varied diets?",
+    "opts": [
+     "They only began with farming",
+     "They showed that favourite foods had become hard to find",
+     "They were common only on islands"
+    ],
+    "a": 1,
+    "why_ko": "좋아하는 음식을 구하기 어려워져서 여러 음식을 먹었다고 여겨 왔어요."
+   },
+   {
+    "q": "What do the bones that were still joined together suggest?",
+    "opts": [
+     "The animals were kept as pets",
+     "The bones were used as tools",
+     "People chose the most nutritious parts"
+    ],
+    "a": 2,
+    "why_ko": "가장 영양가 높은 부위만 골라 먹었다는 뜻으로 봤어요."
+   },
+   {
+    "q": "What is one limitation of the study?",
+    "opts": [
+     "It is based on only two sites",
+     "It did not look at any animal bones",
+     "It was carried out in a single day"
+    ],
+    "a": 0,
+    "why_ko": "유적지 두 곳만을 바탕으로 한 연구예요."
+   }
+  ]
+ },
+ "writingTitle": "정전된 편의점에서의 아르바이트",
+ "writing": [
+  {
+   "ko": "금요일 저녁, 나는 평소처럼 학교 앞 편의점에서 아르바이트를 하고 있었다.",
+   "hint": "As usual, · be working part-time at the convenience store"
+  },
+  {
+   "ko": "손님이 없을 때 휴대폰으로 나이지리아에서 전력망이 하루에 두 번이나 무너졌다는 뉴스를 읽었다.",
+   "hint": "When there were no customers, · the power grid had collapsed twice in one day"
+  },
+  {
+   "ko": "수백만 명이 전기 없이 지내야 했다니 상상하기 어려웠다.",
+   "hint": "It was hard to imagine that millions of people had to"
+  },
+  {
+   "ko": "그런데 바로 그때, 편의점 불이 갑자기 꺼졌다.",
+   "hint": "Just then, · suddenly went out"
+  },
+  {
+   "ko": "근처 공사 때문에 동네 전체가 정전이 된 것이었다.",
+   "hint": "because of construction work nearby, · had lost power"
+  },
+  {
+   "ko": "계산대도 냉장고도 작동하지 않아서 나는 어떻게 해야 할지 몰랐다.",
+   "hint": "Neither the till nor the fridges were working, so"
+  },
+  {
+   "ko": "나는 곧바로 점장님께 전화를 걸었다.",
+   "hint": "immediately call the manager"
+  },
+  {
+   "ko": "점장님은 아이스크림이 녹지 않도록 냉동고 문을 절대 열지 말라고 하셨다.",
+   "hint": "told me never to open ... so that ... wouldn't melt"
+  },
+  {
+   "ko": "그동안 손님 몇 명이 휴대폰 손전등을 켜고 가게에 들어왔다.",
+   "hint": "Meanwhile, · with their phone torches on"
+  },
+  {
+   "ko": "나는 현금으로만 계산할 수 있다고 정중하게 설명했다.",
+   "hint": "politely explain that I could only accept cash"
+  },
+  {
+   "ko": "다행히 대부분의 손님들은 웃으며 이해해 주었다.",
+   "hint": "Luckily, most of the customers · smile and understand"
+  },
+  {
+   "ko": "한 할아버지는 옛날에는 정전이 훨씬 더 자주 있었다고 이야기해 주셨다.",
+   "hint": "reported speech: power cuts used to be much more common"
+  },
+  {
+   "ko": "약 40분 후에 전기가 다시 들어왔다.",
+   "hint": "About forty minutes later, the power came back on"
+  },
+  {
+   "ko": "일이 끝나고 집에 오니 아버지가 경제 뉴스를 보고 계셨다.",
+   "hint": "When I got home after work, · was watching"
+  },
+  {
+   "ko": "유럽중앙은행이 금리를 올렸다는 소식에 아버지는 대출 이자가 걱정된다고 하셨다.",
+   "hint": "On hearing that ... had raised interest rates, · be worried about the interest on his loan"
+  },
+  {
+   "ko": "나는 그건 한국이 아니라 유럽 이야기라고 말했지만, 아버지는 세계 경제는 다 연결되어 있다고 하셨다.",
+   "hint": "it was about Europe, not Korea · everything in the world economy is connected"
+  },
+  {
+   "ko": "나는 아버지께 오늘 있었던 정전 이야기를 들려 드렸다.",
+   "hint": "tell him about the power cut that had happened"
+  },
+  {
+   "ko": "아버지는 내가 침착하게 일을 처리해서 자랑스럽다고 하셨다.",
+   "hint": "be proud of me for handling ... calmly"
+  },
+  {
+   "ko": "전기가 당연한 것이 아니라는 것을 오늘 처음으로 실감했다.",
+   "hint": "realise for the first time that ... is not something to take for granted"
+  },
+  {
+   "ko": "앞으로는 방에서 나갈 때 불을 꼭 끄기로 마음먹었다.",
+   "hint": "From now on, I've decided to always turn off the lights when"
+  }
+ ],
+ "c1": {
+  "listening": {
+   "title": "UN heads towards a caretaker chief after an eleventh failed ballot · ECB raises rates as the Bank of England stands pat · Nigeria's grid collapses twice in a day",
+   "script": [
+    "Good morning. Here is the news.",
+    "The United Nations Security Council has failed for an eleventh time to settle on a successor to António Guterres, whose ten-year term as secretary-general expires at the end of the month.",
+    "Costa Rica's Rebeca Grynspan remains the front-runner, having secured ten votes of encouragement, but she also drew two discouraging votes from permanent members, effectively blocking her path for now.",
+    "Washington and Moscow are reported to be among those objecting to her candidacy.",
+    "With the clock running down, Mr Guterres has indicated that the Security Council and the General Assembly will probably install a caretaker on New Year's Day should no deal emerge.",
+    "It would be the first interim appointment of its kind since nineteen sixty-one, when U Thant was named acting secretary-general following the death of Dag Hammarskjöld.",
+    "A caretaker would keep the bureaucracy ticking over but would refrain from quiet diplomacy, fresh initiatives or senior appointments.",
+    "Complicating matters further, the UN Charter offers no guidance on how a temporary chief should be chosen.",
+    "In Europe, the two major central banks have moved in opposite directions.",
+    "The European Central Bank raised its three key interest rates by a quarter of a percentage point, taking the deposit rate to two point seven five per cent, a move that had been widely anticipated.",
+    "The Bank of England, by contrast, wrong-footed markets by holding its benchmark rate at four per cent, with its Monetary Policy Committee split five to four.",
+    "The bank's latest projections show inflation averaging three point one per cent both this year and next.",
+    "In Nigeria, the national grid has collapsed twice in under twenty-four hours, plunging millions into darkness.",
+    "The first failure followed the simultaneous tripping of four transmission lines, which knocked out more than eight hundred and thirty-eight megawatts of capacity.",
+    "Experts attribute the recurring outages to ageing infrastructure and chronic underinvestment.",
+    "That's the news for today."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera, 17 Dec 2026",
+     "url": "https://aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
+    },
+    {
+     "name": "The Korea Times (AP), 17 Dec 2026",
+     "url": "https://koreatimes.co.kr/world/20261217/with-time-running-out-un-fails-to-agree-on-successor-to-guterres-for-11th-time"
+    },
+    {
+     "name": "Irish Examiner, 17 Dec 2026",
+     "url": "https://www.irishexaminer.com/world/arid-41951530.html"
+    },
+    {
+     "name": "BNN Bloomberg (Reuters), 17 Dec 2026",
+     "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/17/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed/"
+    },
+    {
+     "name": "investingLive, 17 Dec 2026",
+     "url": "https://investinglive.com/central-banks/ecb-raises-key-interest-rates-by-25-bps-in-december-monetary-policy-meeting-as-expected/"
+    },
+    {
+     "name": "Al Jazeera, 17 Dec 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "settle on sth (phr v)",
+     "form": "settle on",
+     "ko": "~으로 결정하다",
+     "ex": "It took the couple months to settle on a name for their son."
+    },
+    {
+     "en": "front-runner (n)",
+     "form": "front-runner",
+     "ko": "선두 주자",
+     "ex": "She is the clear front-runner in the race for mayor."
+    },
+    {
+     "en": "candidacy (n)",
+     "form": "candidacy",
+     "ko": "입후보, 출마",
+     "ex": "He announced his candidacy at a rally in his home town."
+    },
+    {
+     "en": "install (v)",
+     "form": "install",
+     "ko": "(자리에) 앉히다, 취임시키다",
+     "ex": "The board plans to install a new chief executive in the spring."
+    },
+    {
+     "en": "interim (adj)",
+     "form": "interim",
+     "ko": "임시의, 과도기의",
+     "ex": "An interim manager will run the club until the summer."
+    },
+    {
+     "en": "tick over (phr v)",
+     "form": "ticking over",
+     "ko": "(최소한으로) 굴러가다",
+     "ex": "The business is just ticking over until the busy season starts."
+    },
+    {
+     "en": "refrain from (phr v)",
+     "form": "refrain from",
+     "ko": "~을 삼가다",
+     "ex": "Passengers are asked to refrain from smoking on the platform."
+    },
+    {
+     "en": "anticipate (v)",
+     "form": "anticipated",
+     "ko": "예상하다, 고대하다",
+     "ex": "It was the most eagerly anticipated film of the year."
+    },
+    {
+     "en": "wrong-foot (v)",
+     "form": "wrong-footed",
+     "ko": "허를 찌르다",
+     "ex": "The sudden announcement wrong-footed her rivals."
+    },
+    {
+     "en": "plunge sb/sth into (v)",
+     "form": "plunging",
+     "ko": "~을 (어떤 상태에) 빠뜨리다",
+     "ex": "The storm brought down power lines, plunging the town into darkness."
+    },
+    {
+     "en": "attribute sth to sth (v)",
+     "form": "attribute",
+     "ko": "~의 원인을 …로 보다",
+     "ex": "Doctors attribute the rise in cases to the cold weather."
+    },
+    {
+     "en": "underinvestment (n)",
+     "form": "underinvestment",
+     "ko": "투자 부족",
+     "ex": "Years of underinvestment have left the railways in poor shape."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why is Rebeca Grynspan's path described as blocked?",
+     "opts": [
+      "She has withdrawn from the race",
+      "Two permanent members discouraged her candidacy",
+      "She received fewer than ten votes"
+     ],
+     "a": 1,
+     "why_ko": "상임이사국 두 곳이 반대 의사를 보였기 때문이에요."
+    },
+    {
+     "q": "What does the bulletin imply about the Bank of England's decision?",
+     "opts": [
+      "Markets had expected a rise",
+      "It mirrored the ECB's move",
+      "It was delayed by a week"
+     ],
+     "a": 0,
+     "why_ko": "'wrong-footed markets'는 시장이 인상을 예상했는데 예상이 빗나갔다는 뜻이에요."
+    },
+    {
+     "q": "What would a caretaker secretary-general do?",
+     "opts": [
+      "Launch new peace initiatives",
+      "Appoint senior officials",
+      "Keep the organisation running without new initiatives"
+     ],
+     "a": 2,
+     "why_ko": "조직은 굴러가게 하되 새 구상이나 고위직 임명은 하지 않는다고 했어요."
+    }
+   ]
+  },
+  "reading": {
+   "title": "A Sign of Plenty: Rethinking an Ancient Australian Menu",
+   "lead": "Bones from two sites in Western Australia suggest that people 45,000 years ago ate widely because they could, not because they had to — a finding that challenges a long-held assumption in archaeology.",
+   "paras": [
+    "For decades, many archaeologists have worked on a tidy assumption: people broaden their diet only when their preferred foods grow scarce. On this view, a varied menu in the archaeological record is a symptom of hardship — evidence that the most rewarding animals had become hard to find and that people were forced to make do with whatever was left.",
+    "A study published in the Proceedings of the National Academy of Sciences now challenges that logic. Led by Dr Tiina Manne of the University of Queensland, with colleagues including Erin Mein of Flinders University, Jane Balme and Peter Veth of the University of Western Australia, Sue O'Connor of the Australian National University and the late Ken Aplin, the research draws on a decade of work analysing animal remains from two sites in remote north-western Australia.",
+    "The first, Riwi, is a rock shelter on the fringes of the Great Sandy Desert. There, people living around 45,000 years ago consumed an impressive array of species: wallabies and echidnas, possums and flying foxes, as well as lizards and snakes. The second site, Barrow Island, was joined to the mainland at the time it was occupied, and its inhabitants ate wallabies, turtles and reef fish. Between them, the two sites cover both a desert edge and a coastal setting, which makes the breadth of the diet at each all the more telling.",
+    "Crucially, some of the Barrow Island bones were found still articulated — that is, joined together as they would have been in the living animal. This suggests that people were selective, taking only the most nutritious portions of a carcass. Leaving the less rewarding parts behind is a luxury that only people with food to spare can afford. Such discernment hardly fits the picture of desperate foragers scraping by on scraps.",
+    "The authors therefore argue that dietary breadth signalled abundance and choice rather than scarcity. They link their findings to the ecological knowledge of First Nations peoples, much of which has been handed down through oral histories over countless generations and which, they suggest, underpinned people's ability to make the most of a rich and varied landscape.",
+    "The conclusions rest on just two sites, and the wider implications are presented as the researchers' proposal rather than settled fact. Even so, they suggest that archaeologists elsewhere might do well to revisit how they interpret varied ancient diets — and to consider that a crowded menu may sometimes be a sign not of want, but of plenty."
+   ],
+   "sources": [
+    {
+     "name": "ScienceDaily (University of Queensland), 14 Dec 2026",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "assumption (n)",
+     "form": "assumption",
+     "ko": "가정, 전제",
+     "ex": "The plan was based on the assumption that prices would fall."
+    },
+    {
+     "en": "scarce (adj)",
+     "form": "scarce",
+     "ko": "부족한, 드문",
+     "ex": "Fresh water becomes scarce in the summer months."
+    },
+    {
+     "en": "make do with sth (phr)",
+     "form": "make do with",
+     "ko": "~으로 그럭저럭 때우다",
+     "ex": "With the shops closed, we had to make do with bread and cheese."
+    },
+    {
+     "en": "draw on (phr v)",
+     "form": "draws on",
+     "ko": "~을 바탕으로 하다, 활용하다",
+     "ex": "The novel draws on the author's childhood in Busan."
+    },
+    {
+     "en": "fringe (n)",
+     "form": "fringes",
+     "ko": "변두리, 가장자리",
+     "ex": "They live on the fringes of the city, far from the shops."
+    },
+    {
+     "en": "array (n)",
+     "form": "array",
+     "ko": "다수, 다양한 배열",
+     "ex": "The market offers a dazzling array of spices."
+    },
+    {
+     "en": "articulated (adj)",
+     "form": "articulated",
+     "ko": "(뼈가) 관절로 이어진",
+     "ex": "The museum displays a fully articulated whale skeleton."
+    },
+    {
+     "en": "carcass (n)",
+     "form": "carcass",
+     "ko": "(동물의) 사체",
+     "ex": "Vultures circled above the carcass of a zebra."
+    },
+    {
+     "en": "discernment (n)",
+     "form": "discernment",
+     "ko": "안목, 분별력",
+     "ex": "She chooses her wines with real discernment."
+    },
+    {
+     "en": "scrape by (phr v)",
+     "form": "scraping by",
+     "ko": "근근이 살아가다",
+     "ex": "Many students are scraping by on part-time wages."
+    },
+    {
+     "en": "abundance (n)",
+     "form": "abundance",
+     "ko": "풍부함, 풍요",
+     "ex": "The region is famous for its abundance of fresh fruit."
+    },
+    {
+     "en": "revisit (v)",
+     "form": "revisit",
+     "ko": "재검토하다",
+     "ex": "The committee has agreed to revisit the decision next year."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the 'tidy assumption' the writer describes?",
+     "opts": [
+      "That a varied diet indicates preferred foods had become scarce",
+      "That early humans ate only plants",
+      "That islands supported larger populations"
+     ],
+     "a": 0,
+     "why_ko": "선호하는 먹거리가 부족해져야 식단이 넓어진다는 통념이에요."
+    },
+    {
+     "q": "Why are the articulated bones significant?",
+     "opts": [
+      "They prove the animals were domesticated",
+      "They suggest people chose the best parts of a carcass",
+      "They show the site was occupied only recently"
+     ],
+     "a": 1,
+     "why_ko": "가장 영양가 높은 부위만 골라 먹었다는 선택의 흔적이기 때문이에요."
+    },
+    {
+     "q": "How does the writer present the study's broader claims?",
+     "opts": [
+      "As settled fact",
+      "As irrelevant to other regions",
+      "As a proposal worth considering"
+     ],
+     "a": 2,
+     "why_ko": "확정된 사실이 아니라 연구진의 제안으로 소개해요."
+    }
+   ]
+  },
+  "writingTitle": "엄마와 함께 간 박물관 나들이",
+  "writing": [
+   {
+    "ko": "토요일 오후, 나는 오랜만에 엄마와 함께 국립중앙박물관의 선사시대 전시를 보러 갔다.",
+    "hint": "for the first time in ages · go to see the prehistoric exhibition"
+   },
+   {
+    "ko": "가는 길에 엄마는 내가 고등학생일 때 이후로 우리가 단둘이 외출한 적이 없다고 하셨다.",
+    "hint": "past perfect: we hadn't been out together, just the two of us, since"
+   },
+   {
+    "ko": "전시실에 들어서자 수만 년 된 돌도구들이 유리장 안에 가지런히 놓여 있었다.",
+    "hint": "As we entered ..., · tens of thousands of years old · were neatly laid out"
+   },
+   {
+    "ko": "며칠 전 4만 5천 년 전 호주 사람들의 식단을 다룬 기사를 읽었던 터라 전시가 더 흥미로웠다.",
+    "hint": "participle: Having read an article on ... a few days earlier, I found ... all the more"
+   },
+   {
+    "ko": "그 연구에 따르면 다양한 음식을 먹었던 이유는 굶주림이 아니라 풍요였다고 한다.",
+    "hint": "cleft: it was abundance rather than hunger that"
+   },
+   {
+    "ko": "엄마는 그 시절 사람들이 오늘날 우리보다 더 건강하게 먹었을지도 모르겠다며 웃으셨다.",
+    "hint": "may well have eaten more healthily than"
+   },
+   {
+    "ko": "내가 정말 인상 깊었던 것은 그들이 가장 영양가 높은 부위만 골라 먹었다는 점이었다.",
+    "hint": "cleft: What struck me most was that"
+   },
+   {
+    "ko": "전시를 다 보고 나서 우리는 박물관 카페에 앉아 커피를 마셨다.",
+    "hint": "participle: Having seen the whole exhibition,"
+   },
+   {
+    "ko": "엄마는 휴대폰을 보시다가 유엔이 아직도 새 사무총장을 뽑지 못했다는 뉴스를 읽어 주셨다.",
+    "hint": "Scrolling through her phone, · still hadn't managed to choose"
+   },
+   {
+    "ko": "'세계 지도자들이 이렇게 합의를 못 하다니, 차라리 우리 가족회의가 낫겠다.' 엄마가 농담을 하셨다.",
+    "hint": "If world leaders can't agree, · would do a better job"
+   },
+   {
+    "ko": "하긴 우리 집은 저녁 메뉴 하나 정하는 데도 30분이 걸리지만 말이다.",
+    "hint": "considering that it takes us half an hour just to decide on"
+   },
+   {
+    "ko": "이야기는 자연스럽게 엄마가 운영하시는 가게 이야기로 넘어갔다.",
+    "hint": "The conversation naturally turned to the shop she runs"
+   },
+   {
+    "ko": "엄마는 금리가 계속 오르면 가게 대출을 갚기가 더 힘들어질 거라고 걱정하셨다.",
+    "hint": "first conditional: if interest rates keep rising, it will become harder to"
+   },
+   {
+    "ko": "영국 중앙은행은 금리를 동결했다고 내가 전하자 엄마는 조금 안심하시는 듯했다.",
+    "hint": "When I told her that ... had held its rates, · seemed slightly relieved"
+   },
+   {
+    "ko": "하지만 그게 한국 이야기가 아니라는 걸 알고 나서는 다시 한숨을 쉬셨다.",
+    "hint": "Upon realising that ..., she sighed again"
+   },
+   {
+    "ko": "내가 경제학을 전공했더라면 엄마에게 더 좋은 조언을 해 드릴 수 있었을 텐데 하는 생각이 들었다.",
+    "hint": "third conditional: If I had majored in economics, I could have"
+   },
+   {
+    "ko": "돌아오는 지하철에서 엄마는 내 어깨에 기대어 잠이 드셨다.",
+    "hint": "lean on my shoulder and fall asleep"
+   },
+   {
+    "ko": "엄마가 그렇게 피곤하신 줄은 전혀 몰랐다.",
+    "hint": "inversion: Little did I know that"
+   },
+   {
+    "ko": "앞으로는 한 달에 한 번이라도 엄마와 시간을 보내야겠다고 다짐했다.",
+    "hint": "resolve to spend time with ... at least once a month"
+   },
+   {
+    "ko": "수만 년 전이든 지금이든, 결국 사람에게 가장 필요한 건 함께 밥을 먹을 가족인지도 모른다.",
+    "hint": "Whether ... or now, perhaps what people need most is"
+   }
+  ]
+ }
+}

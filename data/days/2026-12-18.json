@@ -1,0 +1,722 @@
+{
+ "date": "2026-12-18",
+ "listening": {
+  "title": "Philippine Senate removes Vice President Sara Duterte · UK plans an elected chamber to replace the House of Lords · Gibraltar gets its first female chief minister",
+  "script": [
+   "Hello, here is today's news.",
+   "In the Philippines, the Senate has voted to remove Vice President Sara Duterte from office.",
+   "Fifteen senators voted to convict her, four voted against, and one did not vote.",
+   "The case was about wealth that she could not explain.",
+   "Because of the decision, she is also banned from holding public office in the future.",
+   "She is the first vice president in the country's history to be removed through impeachment, a process in which lawmakers put a top official on trial.",
+   "Duterte has denied the charge and has called the process political.",
+   "In Britain, Prime Minister Andy Burnham has announced a plan to replace the House of Lords with an elected chamber.",
+   "Members of the House of Lords are not chosen by voters at the moment.",
+   "The government says it will bring in a law to create the new senate before the next general election.",
+   "However, it is not yet clear exactly how the members of the new chamber would be chosen.",
+   "Gibraltar has its first female chief minister.",
+   "Gemma Arias-Vasquez, who was previously a minister for health and business, took office on Thursday.",
+   "She replaces Fabian Picardo, who led the British territory for fifteen years.",
+   "That's the news for today."
+  ],
+  "sources": [
+   {
+    "name": "Al Jazeera, 17 Dec 2026",
+    "url": "https://aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
+   },
+   {
+    "name": "PBS NewsHour, 17 Dec 2026",
+    "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth"
+   },
+   {
+    "name": "CNN via KEYT, 17 Dec 2026",
+    "url": "https://keyt.com/news/national-world/cnn-world/2026/12/17/britain-to-replace-house-of-lords-with-an-elected-senate-prime-minister-says/"
+   },
+   {
+    "name": "The Standard (Hong Kong), 17 Dec 2026",
+    "url": "https://www.thestandard.com.hk/world/article/351703/UK-PM-Burnham-sets-out-plan-to-replace-House-of-Lords-with-an-elected-Senate"
+   },
+   {
+    "name": "Euronews, 17 Dec 2026",
+    "url": "https://euronews.com/2026/12/17/gemma-arias-vasquez-becomes-gibraltars-first-female-chief-minister"
+   },
+   {
+    "name": "The Local Spain, 17 Dec 2026",
+    "url": "https://thelocal.es/20261217/gibraltar-gets-new-leader-as-spanish-right-challenges-rocks-brexit-deal"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "remove sb from office",
+    "form": "remove",
+    "ko": "~을 직위에서 해임하다",
+    "ex": "In some cities, voters can remove a mayor from office."
+   },
+   {
+    "en": "convict (v)",
+    "form": "convict",
+    "ko": "유죄 판결을 내리다",
+    "ex": "The jury did not have enough evidence to convict him."
+   },
+   {
+    "en": "vote against (phr v)",
+    "form": "voted against",
+    "ko": "~에 반대표를 던지다",
+    "ex": "Most students voted against the new uniform."
+   },
+   {
+    "en": "wealth (n)",
+    "form": "wealth",
+    "ko": "재산, 부",
+    "ex": "He built his wealth by selling software."
+   },
+   {
+    "en": "public office (n)",
+    "form": "public office",
+    "ko": "공직",
+    "ex": "She had never held public office before she became mayor."
+   },
+   {
+    "en": "impeachment (n)",
+    "form": "impeachment",
+    "ko": "탄핵",
+    "ex": "The opposition has started impeachment proceedings against the president."
+   },
+   {
+    "en": "deny (v)",
+    "form": "denied",
+    "ko": "부인하다",
+    "ex": "The company has denied all the claims."
+   },
+   {
+    "en": "replace sth with sth",
+    "form": "replace",
+    "ko": "~을 …으로 대체하다",
+    "ex": "We want to replace the old windows with new ones before winter."
+   },
+   {
+    "en": "elected (adj)",
+    "form": "elected",
+    "ko": "선출된, 선거로 뽑힌",
+    "ex": "The city council is made up of elected members."
+   },
+   {
+    "en": "chamber (n)",
+    "form": "chamber",
+    "ko": "(의회의) 원",
+    "ex": "The bill now goes to the upper chamber of parliament."
+   },
+   {
+    "en": "general election (n)",
+    "form": "general election",
+    "ko": "총선거",
+    "ex": "The general election will take place in May."
+   },
+   {
+    "en": "take office (phr)",
+    "form": "took office",
+    "ko": "취임하다",
+    "ex": "The new president took office in January."
+   }
+  ],
+  "questions": [
+   {
+    "q": "How many senators voted to convict Sara Duterte?",
+    "opts": [
+     "Four",
+     "Twenty-four",
+     "Fifteen"
+    ],
+    "a": 2,
+    "why_ko": "15명이 유죄에 투표했고 4명이 반대, 1명이 기권했어요."
+   },
+   {
+    "q": "What is still unclear about the plan for a new chamber in Britain?",
+    "opts": [
+     "How its members will be chosen",
+     "Whether there will be a general election",
+     "Where the chamber will meet"
+    ],
+    "a": 0,
+    "why_ko": "새 상원의 의원을 어떻게 뽑을지는 아직 분명하지 않다고 했어요."
+   },
+   {
+    "q": "What job did Gemma Arias-Vasquez have before?",
+    "opts": [
+     "Mayor of a Spanish town",
+     "Minister for health and business",
+     "Ambassador to the United Nations"
+    ],
+    "a": 1,
+    "why_ko": "보건·기업 담당 장관이었어요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "Do Pets Really Help When We Are Stressed?",
+  "lead": "Spending time with a cat or a dog can make us feel happier — but a new study suggests that pets may not be the cure for stress that many owners believe.",
+  "paras": [
+   "Many pet owners say that stroking a cat or playing with a dog helps them relax after a hard day. A team of researchers in the Netherlands decided to test this idea in everyday life rather than in a laboratory. Their study, by Dr Sanne Peeters and Dr Mayke Janssens of the Open University and their colleagues, was published in the journal Frontiers in Psychology.",
+   "Instead of asking people to remember how they had felt, the researchers used a mobile app. For five days in a row, participants received ten messages a day. Each time, they answered short questions about their emotions, what they were doing, and whether they were near their pet or interacting with it. In total, the team collected nearly 8,000 reports.",
+   "The results showed that spending time with a pet was linked to more positive feelings and fewer negative ones. This was true for both cat owners and dog owners, so neither animal came out as the clear winner. However, when people were already feeling stressed, being with their pet did not reduce their negative emotions.",
+   "There was one surprise. For some stressed cat owners, more contact with their cat was connected to stronger negative feelings. The researchers do not know why. They suggest it might be related to the personality of the owners rather than the cats themselves. They also point out that far fewer cat owners than dog owners took part, and that this result did not appear in every analysis.",
+   "So why do pets make us happier? The team believes the answer may be simple companionship — having a friend around — rather than a special power to fight stress. They describe their findings as early results and say that more research is needed."
+  ],
+  "sources": [
+   {
+    "name": "ScienceDaily (Frontiers), 17 Dec 2026",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "stroke (v)",
+    "form": "stroking",
+    "ko": "쓰다듬다",
+    "ex": "The little boy was gently stroking the rabbit's ears."
+   },
+   {
+    "en": "relax (v)",
+    "form": "relax",
+    "ko": "긴장을 풀다, 쉬다",
+    "ex": "I like to read a book to relax before bed."
+   },
+   {
+    "en": "laboratory (n)",
+    "form": "laboratory",
+    "ko": "실험실",
+    "ex": "The water samples were tested in a laboratory."
+   },
+   {
+    "en": "participant (n)",
+    "form": "participants",
+    "ko": "참가자",
+    "ex": "All the participants received a small gift."
+   },
+   {
+    "en": "interact with (phr v)",
+    "form": "interacting with",
+    "ko": "~와 교류하다, 어울리다",
+    "ex": "Children learn a lot by interacting with other children."
+   },
+   {
+    "en": "in total (phr)",
+    "form": "In total",
+    "ko": "모두 합해서",
+    "ex": "In total, more than two hundred people came to the concert."
+   },
+   {
+    "en": "be linked to (phr)",
+    "form": "linked to",
+    "ko": "~와 관련이 있다",
+    "ex": "A lack of sleep is often linked to poor concentration."
+   },
+   {
+    "en": "reduce (v)",
+    "form": "reduce",
+    "ko": "줄이다",
+    "ex": "Cycling to work can reduce your travel costs."
+   },
+   {
+    "en": "personality (n)",
+    "form": "personality",
+    "ko": "성격",
+    "ex": "She has a warm and friendly personality."
+   },
+   {
+    "en": "take part (phr v)",
+    "form": "took part",
+    "ko": "참여하다",
+    "ex": "Thirty schools took part in the competition."
+   },
+   {
+    "en": "companionship (n)",
+    "form": "companionship",
+    "ko": "동반자 관계, 함께 있어 주는 것",
+    "ex": "Many older people get a dog for companionship."
+   },
+   {
+    "en": "findings (n)",
+    "form": "findings",
+    "ko": "(연구) 결과",
+    "ex": "The scientists will present their findings next month."
+   }
+  ],
+  "questions": [
+   {
+    "q": "How did the researchers collect their information?",
+    "opts": [
+     "By testing pets in a laboratory",
+     "Through short questions on a mobile app",
+     "By interviewing animal doctors"
+    ],
+    "a": 1,
+    "why_ko": "5일 동안 하루 10번 휴대폰 앱으로 짧은 질문에 답하게 했어요."
+   },
+   {
+    "q": "What happened when stressed owners spent time with their pets?",
+    "opts": [
+     "Their negative feelings did not go down",
+     "They felt completely calm",
+     "They stopped feeling stressed for several days"
+    ],
+    "a": 0,
+    "why_ko": "스트레스를 받을 때는 반려동물과 함께 있어도 부정적인 감정이 줄지 않았어요."
+   },
+   {
+    "q": "What do the researchers think explains why pets make us happier?",
+    "opts": [
+     "Special medical powers",
+     "The animals' intelligence",
+     "Simple companionship"
+    ],
+    "a": 2,
+    "why_ko": "곁에 친구가 있다는 단순한 동반감 때문일 수 있다고 봤어요."
+   }
+  ]
+ },
+ "writingTitle": "고양이 두부와 보낸 시험 전날 밤",
+ "writing": [
+  {
+   "ko": "목요일 밤, 나는 다음 날 있을 영어 시험 때문에 몹시 긴장하고 있었다.",
+   "hint": "be very nervous because of the English exam I had the next day"
+  },
+  {
+   "ko": "공부에 집중이 안 돼서 잠깐 휴대폰으로 뉴스를 확인했다.",
+   "hint": "Because I couldn't concentrate on ..., I checked ... for a moment"
+  },
+  {
+   "ko": "필리핀에서 부통령이 상원 투표로 자리에서 물러나게 되었다는 기사가 눈에 띄었다.",
+   "hint": "an article caught my eye · passive: had been removed from office by a vote"
+  },
+  {
+   "ko": "지브롤터에서 처음으로 여성 수반이 취임했다는 소식도 있었다.",
+   "hint": "There was also news that ... the first female chief minister had taken office"
+  },
+  {
+   "ko": "그런데 내가 가장 흥미롭게 읽은 기사는 반려동물과 스트레스에 관한 연구였다.",
+   "hint": "the article I found most interesting was"
+  },
+  {
+   "ko": "그 연구에 따르면, 반려동물과 함께 있으면 기분은 좋아지지만 스트레스가 줄어들지는 않는다고 한다.",
+   "hint": "According to ..., · make you feel better but do not reduce"
+  },
+  {
+   "ko": "나는 바로 옆에서 자고 있던 우리 고양이 두부를 바라보았다.",
+   "hint": "relative clause: our cat Dubu, who was sleeping right next to me"
+  },
+  {
+   "ko": "두부는 3년 전 동생이 길에서 데려온 고양이다.",
+   "hint": "the cat that my brother brought home from the street three years ago"
+  },
+  {
+   "ko": "처음에는 엄마가 반대하셨지만, 지금은 두부를 가장 예뻐하신다.",
+   "hint": "At first ... was against it, but now ... loves ... the most"
+  },
+  {
+   "ko": "나는 공부를 잠시 멈추고 두부를 쓰다듬었다.",
+   "hint": "stop studying for a moment and stroke"
+  },
+  {
+   "ko": "두부는 귀찮다는 듯이 꼬리를 흔들고는 다시 잠들었다.",
+   "hint": "as if it were annoyed · wave its tail · fall asleep again"
+  },
+  {
+   "ko": "그 모습을 보니 나도 모르게 웃음이 나왔다.",
+   "hint": "Seeing that, I couldn't help laughing"
+  },
+  {
+   "ko": "연구 결과와는 달리, 나는 마음이 조금 편해진 것 같았다.",
+   "hint": "Unlike the results of the study, · seem to feel a little calmer"
+  },
+  {
+   "ko": "어쩌면 스트레스가 줄어든 게 아니라 그냥 외롭지 않았던 것인지도 모른다.",
+   "hint": "Maybe it wasn't that ..., but that I simply didn't feel lonely"
+  },
+  {
+   "ko": "나는 따뜻한 우유를 한 잔 마시고 마지막으로 단어를 복습했다.",
+   "hint": "drink a glass of warm milk · revise the vocabulary one last time"
+  },
+  {
+   "ko": "그리고 자정이 되기 전에 잠자리에 들기로 했다.",
+   "hint": "decide to go to bed before midnight"
+  },
+  {
+   "ko": "만약 밤을 새운다면 시험 시간에 졸 것 같았다.",
+   "hint": "second conditional: If I stayed up all night, I would probably fall asleep during"
+  },
+  {
+   "ko": "다음 날 아침, 두부는 현관까지 나를 따라 나와 주었다.",
+   "hint": "follow me to the front door"
+  },
+  {
+   "ko": "시험은 생각보다 어렵지 않았고, 나는 모든 문제를 다 풀 수 있었다.",
+   "hint": "was not as difficult as I had expected · be able to answer all the questions"
+  },
+  {
+   "ko": "집에 돌아가면 두부에게 제일 좋아하는 간식을 줄 생각이다.",
+   "hint": "When I get home, I'm going to give ... its favourite treat"
+  }
+ ],
+ "c1": {
+  "listening": {
+   "title": "Philippine Senate ousts Vice President Sara Duterte · Burnham sets out plan to abolish the House of Lords · Gibraltar gets its first female chief minister",
+   "script": [
+    "Good morning. Here is the news.",
+    "The Philippine Senate has voted to convict Vice President Sara Duterte at her impeachment trial, removing her from office with immediate effect.",
+    "Fifteen senators found her guilty, four voted to acquit and one abstained, clearing the threshold needed for a conviction.",
+    "The charge on which she was convicted concerned unexplained wealth.",
+    "The verdict also bars her permanently from public office, in effect ending any hopes she had of standing for the presidency in twenty twenty-eight.",
+    "She becomes the first vice president in the country's history to be ousted through impeachment, having dismissed the proceedings as politicised when she appeared before the court earlier this month.",
+    "In Britain, the Prime Minister, Andy Burnham, has set out plans to replace the unelected House of Lords with an elected senate, which he has called the Senate of the Nations and Regions.",
+    "The government intends to introduce legislation during the current parliament, ahead of a general election due by the middle of twenty twenty-nine.",
+    "Precisely how members would be chosen has yet to be settled, with some accounts pointing to a proportional list system and others describing the chamber as indirectly elected.",
+    "The House of Commons would retain its primacy, although analysts warn that a second elected chamber could give rise to competing claims to a democratic mandate.",
+    "Reports suggest that the King has raised questions about the proposal, and Mr Burnham has said he will work with the palace on it.",
+    "Gibraltar, meanwhile, has a woman at the head of its government for the first time.",
+    "Gemma Arias-Vasquez, a former minister for health and business, took office on Thursday after being elected unopposed as leader of the governing Gibraltar Socialist Labour Party.",
+    "She succeeds Fabian Picardo, whose fifteen-year tenure has now come to an end, and inherits continuing uncertainty over a treaty setting out the territory's post-Brexit relationship with the European Union.",
+    "That's the news for today."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera, 17 Dec 2026",
+     "url": "https://aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
+    },
+    {
+     "name": "PBS NewsHour, 17 Dec 2026",
+     "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth"
+    },
+    {
+     "name": "CNN via KEYT, 17 Dec 2026",
+     "url": "https://keyt.com/news/national-world/cnn-world/2026/12/17/britain-to-replace-house-of-lords-with-an-elected-senate-prime-minister-says/"
+    },
+    {
+     "name": "The Standard (Hong Kong), 17 Dec 2026",
+     "url": "https://www.thestandard.com.hk/world/article/351703/UK-PM-Burnham-sets-out-plan-to-replace-House-of-Lords-with-an-elected-Senate"
+    },
+    {
+     "name": "Euronews, 17 Dec 2026",
+     "url": "https://euronews.com/2026/12/17/gemma-arias-vasquez-becomes-gibraltars-first-female-chief-minister"
+    },
+    {
+     "name": "The Local Spain, 17 Dec 2026",
+     "url": "https://thelocal.es/20261217/gibraltar-gets-new-leader-as-spanish-right-challenges-rocks-brexit-deal"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "with immediate effect (phr)",
+     "form": "with immediate effect",
+     "ko": "즉시, 즉각 발효되어",
+     "ex": "The manager resigned with immediate effect."
+    },
+    {
+     "en": "acquit (v)",
+     "form": "acquit",
+     "ko": "무죄를 선고하다",
+     "ex": "The jury took less than an hour to acquit her."
+    },
+    {
+     "en": "abstain (v)",
+     "form": "abstained",
+     "ko": "기권하다",
+     "ex": "Three members abstained in the final vote."
+    },
+    {
+     "en": "threshold (n)",
+     "form": "threshold",
+     "ko": "기준선, 문턱",
+     "ex": "The party failed to reach the five per cent threshold."
+    },
+    {
+     "en": "bar sb from sth (v)",
+     "form": "bars",
+     "ko": "~가 …하지 못하게 막다",
+     "ex": "The new rule bars anyone under eighteen from entering the casino."
+    },
+    {
+     "en": "oust (v)",
+     "form": "ousted",
+     "ko": "몰아내다, 축출하다",
+     "ex": "The chairman was ousted after a bitter row with shareholders."
+    },
+    {
+     "en": "set out (phr v)",
+     "form": "set out",
+     "ko": "(계획 등을) 제시하다",
+     "ex": "The minister set out her plans in a long speech."
+    },
+    {
+     "en": "legislation (n)",
+     "form": "legislation",
+     "ko": "법률, 입법",
+     "ex": "New legislation will give online shoppers more protection."
+    },
+    {
+     "en": "primacy (n)",
+     "form": "primacy",
+     "ko": "우위, 최우선",
+     "ex": "The ruling confirmed the primacy of national law."
+    },
+    {
+     "en": "give rise to (phr)",
+     "form": "give rise to",
+     "ko": "~을 낳다, 일으키다",
+     "ex": "Poor communication can give rise to serious misunderstandings."
+    },
+    {
+     "en": "mandate (n)",
+     "form": "mandate",
+     "ko": "(선거로 받은) 위임, 권한",
+     "ex": "The new government claims a strong mandate for reform."
+    },
+    {
+     "en": "tenure (n)",
+     "form": "tenure",
+     "ko": "재임 기간",
+     "ex": "During her tenure as mayor, the city built three new parks."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the bulletin imply about Sara Duterte's political future?",
+     "opts": [
+      "She is likely to run for president in 2028",
+      "Her presidential ambitions have effectively been ended",
+      "She will return to office after an appeal"
+     ],
+     "a": 1,
+     "why_ko": "공직 취임이 영구히 금지돼 2028년 대선 출마 가능성이 사실상 끝났다고 했어요."
+    },
+    {
+     "q": "Why might an elected senate cause tension, according to analysts?",
+     "opts": [
+      "Both chambers could claim a democratic mandate",
+      "It would cost more than the House of Lords",
+      "The King would have to approve every law"
+     ],
+     "a": 0,
+     "why_ko": "두 원이 모두 선거로 받은 민주적 정당성을 내세울 수 있다는 우려예요."
+    },
+    {
+     "q": "What challenge does Gibraltar's new leader inherit?",
+     "opts": [
+      "A general strike",
+      "A shortage of candidates in her party",
+      "Uncertainty over a post-Brexit treaty with the EU"
+     ],
+     "a": 2,
+     "why_ko": "브렉시트 이후 EU와의 관계를 정하는 조약이 아직 불확실한 상태예요."
+    }
+   ]
+  },
+  "reading": {
+   "title": "Purring Is No Prescription: What Pets Can — and Cannot — Do for Stressed Owners",
+   "lead": "A Dutch study that tracked owners' moods through the day suggests that cats and dogs do lift our spirits, but not by easing stress in the way many of us assume.",
+   "paras": [
+    "Ask almost any pet owner and you will hear the same claim: after a gruelling day, nothing soothes quite like a purring cat or an exuberant dog. The belief is so widespread that it is rarely questioned. Yet a study published in Frontiers in Psychology suggests that the reality is rather more nuanced.",
+    "Researchers in the Netherlands, among them Dr Sanne Peeters and Dr Mayke Janssens, an assistant professor of psychology at the Open University, together with Nele Jacobs, Karin Hediger and Jannes Eshuis, set out to capture owners' feelings as they occurred rather than relying on memory, which is notoriously unreliable. Using a method known as experience sampling, they asked participants to respond to ten prompts a day on a smartphone app for five consecutive days. Each prompt asked about their emotions, their activities and whether their pet was nearby or they were interacting with it. The exercise yielded close to 8,000 real-time reports.",
+    "On one level, the findings will reassure animal lovers. Interacting with a pet was associated with more positive emotions and fewer negative ones, and the benefits were broadly comparable for cat and dog owners alike. In other words, the long-running rivalry between the two camps receives no scientific verdict here.",
+    "The more striking result concerns stress. Contrary to popular wisdom, spending time with a pet during stressful moments did not cushion owners' negative emotions. For dog owners, such contact was not linked to feeling worse, but nor did it make them feel any better. Among stressed cat owners, greater interaction was at times associated with stronger negative feelings — a pattern the authors themselves cannot fully explain.",
+    "Rather than acting as a buffer against stress, the researchers argue, pets may improve wellbeing chiefly through companionship. Read this way, a pet works less like an emergency remedy, reached for in a crisis, and more like a steady presence in the background of daily life that gently colours how the day feels. They also caution that the cat-related finding may reflect differences in owners' personalities or preferences rather than anything about the animals, and insist that neither species should be regarded as the better choice.",
+    "The authors are frank about the study's limitations. Cat owners were markedly outnumbered by dog owners, and the cat-related pattern did not hold consistently across every analysis. The results, they say, should be treated as preliminary — which may come as some comfort to anyone who reaches for the cat after a bad day."
+   ],
+   "sources": [
+    {
+     "name": "ScienceDaily (Frontiers), 17 Dec 2026",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "gruelling (adj)",
+     "form": "gruelling",
+     "ko": "몹시 힘든, 녹초가 되게 하는",
+     "ex": "After a gruelling twelve-hour shift, she fell straight asleep."
+    },
+    {
+     "en": "soothe (v)",
+     "form": "soothes",
+     "ko": "달래다, 진정시키다",
+     "ex": "Nothing soothes a crying baby like a gentle song."
+    },
+    {
+     "en": "exuberant (adj)",
+     "form": "exuberant",
+     "ko": "활기 넘치는",
+     "ex": "The exuberant fans sang all the way home."
+    },
+    {
+     "en": "nuanced (adj)",
+     "form": "nuanced",
+     "ko": "미묘한 차이가 있는, 복합적인",
+     "ex": "The film offers a nuanced portrait of family life."
+    },
+    {
+     "en": "notoriously (adv)",
+     "form": "notoriously",
+     "ko": "악명 높게, 잘 알려진 대로",
+     "ex": "Mountain weather is notoriously hard to predict."
+    },
+    {
+     "en": "yield (v)",
+     "form": "yielded",
+     "ko": "(결과를) 내다, 산출하다",
+     "ex": "The search yielded no useful results."
+    },
+    {
+     "en": "be associated with (phr)",
+     "form": "associated with",
+     "ko": "~와 연관되다",
+     "ex": "A diet high in salt is associated with heart disease."
+    },
+    {
+     "en": "contrary to (prep)",
+     "form": "Contrary to",
+     "ko": "~와 반대로",
+     "ex": "Contrary to expectations, the underdogs won easily."
+    },
+    {
+     "en": "cushion (v)",
+     "form": "cushion",
+     "ko": "(충격을) 완화하다",
+     "ex": "Savings can cushion a family against a sudden loss of income."
+    },
+    {
+     "en": "buffer (n)",
+     "form": "buffer",
+     "ko": "완충 장치, 완충제",
+     "ex": "The row of trees acts as a buffer against noise from the motorway."
+    },
+    {
+     "en": "outnumber (v)",
+     "form": "outnumbered",
+     "ko": "수적으로 앞서다",
+     "ex": "At the meeting, supporters were outnumbered by critics."
+    },
+    {
+     "en": "preliminary (adj)",
+     "form": "preliminary",
+     "ko": "예비의, 잠정적인",
+     "ex": "The preliminary results suggest the treatment is safe."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why did the researchers use experience sampling?",
+     "opts": [
+      "To avoid relying on owners' unreliable memories",
+      "To observe pets under laboratory conditions",
+      "To compare different smartphone apps"
+     ],
+     "a": 0,
+     "why_ko": "기억에 의존하지 않고 감정을 그때그때 기록하려고 했어요."
+    },
+    {
+     "q": "What does the writer suggest about the cat-versus-dog debate?",
+     "opts": [
+      "Cats were proven to be better companions",
+      "The study does not settle it",
+      "Dogs were shown to remove stress"
+     ],
+     "a": 1,
+     "why_ko": "두 진영의 오랜 경쟁에 과학적 판정은 나오지 않았다고 했어요."
+    },
+    {
+     "q": "What is the tone of the article's final sentence?",
+     "opts": [
+      "Angry and critical",
+      "Strictly neutral",
+      "Lightly humorous"
+     ],
+     "a": 2,
+     "why_ko": "힘든 날 고양이를 찾는 사람에게 위안이 될 수도 있다며 가볍게 웃으며 끝맺어요."
+    }
+   ]
+  },
+  "writingTitle": "유기견 보호소에서 보낸 토요일",
+  "writing": [
+   {
+    "ko": "토요일 아침, 나는 친구 준호와 함께 한 달에 한 번 하는 유기견 보호소 봉사를 하러 갔다.",
+    "hint": "volunteer at an animal shelter, something we do once a month"
+   },
+   {
+    "ko": "버스에서 준호는 반려동물이 스트레스를 줄여 주지는 않는다는 연구 기사를 읽어 주었다.",
+    "hint": "read me an article about a study suggesting that pets do not"
+   },
+   {
+    "ko": "'그 말이 사실이라면, 왜 사람들은 힘들 때 강아지를 찾는 걸까?' 준호가 물었다.",
+    "hint": "If that is true, why is it that ...?"
+   },
+   {
+    "ko": "나는 어쩌면 사람들에게 필요한 건 위로라기보다 곁에 있어 주는 존재인지도 모른다고 대답했다.",
+    "hint": "cleft: it may be not comfort so much as company that people need"
+   },
+   {
+    "ko": "보호소에 도착하자마자 수십 마리의 개들이 한꺼번에 짖기 시작했다.",
+    "hint": "No sooner had we arrived than · dozens of dogs"
+   },
+   {
+    "ko": "우리가 맡은 일은 견사를 청소하고 개들을 산책시키는 것이었다.",
+    "hint": "What we were assigned to do was"
+   },
+   {
+    "ko": "그중 '보리'라는 늙은 개는 사람을 무서워해서 좀처럼 다가오지 않았다.",
+    "hint": "inversion: Being afraid of people, rarely did it"
+   },
+   {
+    "ko": "직원분 말로는 보리가 2년 넘게 입양되지 못한 채 보호소에서 지내 왔다고 한다.",
+    "hint": "had been living ... for over two years without being adopted"
+   },
+   {
+    "ko": "한 시간 넘게 옆에 앉아 있고 나서야 보리는 내 손 냄새를 맡았다.",
+    "hint": "inversion: Only after I had sat ... did Bori sniff"
+   },
+   {
+    "ko": "점심시간에 준호는 휴대폰을 보다가 필리핀 부통령이 탄핵으로 물러났다는 소식을 전했다.",
+    "hint": "participle: Glancing at his phone, · had been ousted through impeachment"
+   },
+   {
+    "ko": "정치학을 전공하는 준호는 영국이 상원을 선출직으로 바꾸려 한다는 뉴스에 더 흥분했다.",
+    "hint": "participle: Being a politics major, · was even more excited by the news that"
+   },
+   {
+    "ko": "그는 700년 된 제도를 바꾸는 일이 말처럼 쉽지는 않을 거라고 덧붙였다.",
+    "hint": "overhauling a 700-year-old institution would be easier said than done"
+   },
+   {
+    "ko": "솔직히 나는 정치 이야기보다 보리가 오후에 산책을 나갈 수 있을지가 더 궁금했다.",
+    "hint": "To be honest, I was more curious about whether ... than about"
+   },
+   {
+    "ko": "오후가 되자 보리는 마침내 목줄을 하고 마당을 한 바퀴 돌았다.",
+    "hint": "By the afternoon, · finally let us put a lead on it and"
+   },
+   {
+    "ko": "그 작은 변화 덕분에 하루의 피로를 다 잊을 수 있었다.",
+    "hint": "Thanks to that small change, · forget all the tiredness of the day"
+   },
+   {
+    "ko": "보호소를 나서며 준호는 자기가 기숙사에 살지 않는다면 당장 보리를 입양했을 거라고 말했다.",
+    "hint": "mixed conditional: if he didn't live in a dorm, he would have adopted ... on the spot"
+   },
+   {
+    "ko": "나 역시 우리 아파트가 반려동물을 허용하면 좋겠다고 생각했다.",
+    "hint": "I wish (that) my building allowed"
+   },
+   {
+    "ko": "돌아오는 버스에서 우리는 다음 달에도 꼭 보리를 보러 오자고 약속했다.",
+    "hint": "promise each other to come back and see ... next month"
+   },
+   {
+    "ko": "연구 결과가 어떻든, 오늘 나를 웃게 한 건 분명히 보리였다.",
+    "hint": "cleft: Whatever the study says, it was ... that made me smile"
+   },
+   {
+    "ko": "언젠가 보리가 좋은 가족을 만나 더 이상 보호소에 있지 않아도 되기를 바란다.",
+    "hint": "I hope that one day ..., so that it no longer has to"
+   }
+  ]
+ }
+}
