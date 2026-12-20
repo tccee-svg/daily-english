@@ -1,0 +1,732 @@
+{
+ "date": "2026-12-20",
+ "listening": {
+  "title": "The UN will choose a caretaker leader · China confirms its first MERS cases since 2015 · Vancouver Whitecaps win their first MLS Cup",
+  "script": [
+   "Hello, here is today's news.",
+   "The United Nations Security Council has agreed to look for a temporary leader for the organisation.",
+   "Since July, the council has tried eleven times to choose a successor to the Secretary-General, António Guterres, but its members have failed to agree.",
+   "Mr Guterres's term ends on the thirty-first of December, so the UN could soon be without a permanent chief.",
+   "Under the plan, a senior UN official would act as a caretaker, possibly for about two months, while the search continues.",
+   "Diplomats are expected to meet again on Monday to approve the arrangement by consensus, which means that all members accept it without a vote.",
+   "In China, health officials have confirmed three cases of Middle East respiratory syndrome, a serious lung infection known as MERS.",
+   "They are the country's first cases since twenty fifteen, the year when an outbreak of the same disease hit South Korea.",
+   "All three patients are in the city of Urumqi, in the Xinjiang region, and one of them, an elderly woman, has died.",
+   "Officials say no new cases have been detected and that people in close contact with the patients have shown no signs of illness.",
+   "However, it is still not clear how the three people became infected.",
+   "And finally, in sport, the Vancouver Whitecaps have won the championship of Major League Soccer for the first time.",
+   "The Canadian team beat the New England Revolution one-nil at home on Friday, in front of a crowd of more than fifty-four thousand fans.",
+   "Last year, Vancouver lost the final to Inter Miami, so this victory has made up for that painful defeat.",
+   "That's the news for today."
+  ],
+  "sources": [
+   {
+    "name": "The New Arab, 18 Dec 2026",
+    "url": "https://www.newarab.com/news/caretaker-lead-un-amid-deadlock-over-new-secretary-general"
+   },
+   {
+    "name": "Al Jazeera, 17 Dec 2026",
+    "url": "https://aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
+   },
+   {
+    "name": "Reuters via SRN News, 18 Dec 2026",
+    "url": "https://srnnews.com/china-confirms-three-mers-cases-in-xinjiang-says-no-new-cases-detected/"
+   },
+   {
+    "name": "Seoul Economic Daily, 19 Dec 2026",
+    "url": "https://en.sedaily.com/world/2026/12/19/china-confirms-first-mers-cases-in-11-years-one-dead"
+   },
+   {
+    "name": "Al Jazeera, 19 Dec 2026",
+    "url": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer"
+   },
+   {
+    "name": "ESPN, 19 Dec 2026",
+    "url": "https://www.espn.co.uk/football/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "temporary (adj)",
+    "form": "temporary",
+    "ko": "임시의, 일시적인",
+    "ex": "She found a temporary job for the winter holidays."
+   },
+   {
+    "en": "successor (n)",
+    "form": "successor",
+    "ko": "후임자, 후계자",
+    "ex": "The company has not named a successor to its retiring boss."
+   },
+   {
+    "en": "term (n)",
+    "form": "term",
+    "ko": "임기",
+    "ex": "The mayor's term ends next spring."
+   },
+   {
+    "en": "caretaker (n/adj)",
+    "form": "caretaker",
+    "ko": "임시 관리자, 과도 (정부·지도자)",
+    "ex": "A caretaker government will run the country until the election."
+   },
+   {
+    "en": "by consensus",
+    "form": "by consensus",
+    "ko": "만장일치로, 합의로",
+    "ex": "The club decided by consensus to change its rules."
+   },
+   {
+    "en": "confirm (v)",
+    "form": "confirmed",
+    "ko": "확인하다, 확정하다",
+    "ex": "The hospital confirmed that the patient was stable."
+   },
+   {
+    "en": "outbreak (n)",
+    "form": "outbreak",
+    "ko": "(질병·전쟁 등의) 발생, 확산",
+    "ex": "The school closed for a week after an outbreak of flu."
+   },
+   {
+    "en": "elderly (adj)",
+    "form": "elderly",
+    "ko": "연세가 드신, 노년의",
+    "ex": "Volunteers deliver hot meals to elderly people in the village."
+   },
+   {
+    "en": "detect (v)",
+    "form": "detected",
+    "ko": "감지하다, 발견하다",
+    "ex": "No problems were detected during the safety check."
+   },
+   {
+    "en": "close contact (n)",
+    "form": "close contact",
+    "ko": "밀접 접촉(자)",
+    "ex": "Anyone in close contact with the patient must stay at home."
+   },
+   {
+    "en": "become infected",
+    "form": "became infected",
+    "ko": "감염되다",
+    "ex": "Several nurses became infected while caring for patients."
+   },
+   {
+    "en": "make up for sth",
+    "form": "made up for",
+    "ko": "~을 만회하다, 보상하다",
+    "ex": "His great goal made up for his earlier mistake."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why does the UN need a caretaker leader?",
+    "opts": [
+     "Mr Guterres has resigned early.",
+     "The council cannot agree on a successor.",
+     "The General Assembly has rejected every candidate."
+    ],
+    "a": 1,
+    "why_ko": "안보리가 7월부터 열한 번 시도했지만 후임자에 합의하지 못했기 때문입니다."
+   },
+   {
+    "q": "What is still unknown about the MERS cases in China?",
+    "opts": [
+     "How the patients became infected",
+     "Which city the patients are in",
+     "Whether any patient has died"
+    ],
+    "a": 0,
+    "why_ko": "세 명이 어떻게 감염되었는지는 아직 분명하지 않다고 했습니다."
+   },
+   {
+    "q": "What happened in last year's MLS final?",
+    "opts": [
+     "Vancouver beat New England.",
+     "Vancouver did not take part.",
+     "Vancouver lost to Inter Miami."
+    ],
+    "a": 2,
+    "why_ko": "작년 결승에서 밴쿠버는 인터 마이애미에 졌고, 이번 우승으로 그 패배를 만회했습니다."
+   }
+  ]
+ },
+ "reading": {
+  "title": "A Tiny New Mammal Is Found in Colorado's Mountains",
+  "lead": "Scientists in the United States have identified a new kind of shrew that is so small it weighs less than a coin.",
+  "paras": [
+   "Researchers in Colorado have announced the discovery of a mammal that nobody had described before. It is a shrew, a very small animal with a long, pointed nose. It is the first new land mammal in the United States to be identified from freshly collected animals since 1938, when a pocket mouse was found in Texas.",
+   "The team was led by Christy McCain, a biologist at the University of Colorado Boulder. Her interest began in 2012, when she noticed that some shrews she had caught in the San Juan Mountains looked unusual. Their skulls had a very long nose, and their teeth did not match those of any known species. The researchers scanned the tiny skulls in great detail and studied the animals' DNA. The results showed that the shrew was new to science. The study was published on 14 December in the Journal of Mammalogy.",
+   "The new shrew has been named Sorex miipuvuchi. The second part of the name comes from the language of the Ute people, where it means 'tiny'. The scientists chose it to honour the Ute, who have looked after the land where the animal lives for centuries. The name suits the animal well: it is only about 7.6 centimetres long and lighter than a five-cent coin. Its skull, at around 1.3 centimetres, is much smaller than those of other known shrews.",
+   "So far, only nine of the animals have been recorded, all living between about 2,300 and 2,600 metres above sea level. When McCain went back to the area in 2024, she caught just two, even though her team set many traps. She believes the shrew is probably rare and may live in a smaller area than any other mammal in Colorado.",
+   "That makes it vulnerable. Rising temperatures, grazing by farm animals and wildfires are all changing its mountain home quickly, and a single local disaster could have a serious effect. The researchers now plan larger surveys to find out how many of the shrews exist and exactly where they live."
+  ],
+  "sources": [
+   {
+    "name": "CU Boulder Today, 15 Dec 2026",
+    "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades"
+   },
+   {
+    "name": "Phys.org, 15 Dec 2026",
+    "url": "https://phys.org/news/2026-12-mammal-decades-colorado-mountains.html"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "identify (v)",
+    "form": "identified",
+    "ko": "(정체를) 확인하다, 밝혀내다",
+    "ex": "Police have identified the driver of the car."
+   },
+   {
+    "en": "describe (v)",
+    "form": "described",
+    "ko": "(학술적으로) 기술하다, 설명하다",
+    "ex": "The writer described the city as noisy but friendly."
+   },
+   {
+    "en": "pointed (adj)",
+    "form": "pointed",
+    "ko": "끝이 뾰족한",
+    "ex": "The witch in the story wore a tall, pointed hat."
+   },
+   {
+    "en": "notice (v)",
+    "form": "noticed",
+    "ko": "알아차리다",
+    "ex": "I noticed that my phone battery was almost empty."
+   },
+   {
+    "en": "match (v)",
+    "form": "match",
+    "ko": "~와 일치하다, 맞다",
+    "ex": "The fingerprints did not match those on the door."
+   },
+   {
+    "en": "in great detail",
+    "form": "in great detail",
+    "ko": "아주 자세히",
+    "ex": "The guide explained the history of the castle in great detail."
+   },
+   {
+    "en": "honour (v)",
+    "form": "honour",
+    "ko": "기리다, 경의를 표하다",
+    "ex": "The town built a statue to honour its famous poet."
+   },
+   {
+    "en": "look after sth/sb",
+    "form": "looked after",
+    "ko": "돌보다, 관리하다",
+    "ex": "My grandmother looked after me when my parents were at work."
+   },
+   {
+    "en": "suit (v)",
+    "form": "suits",
+    "ko": "~에 어울리다, 적합하다",
+    "ex": "That blue jacket really suits you."
+   },
+   {
+    "en": "so far",
+    "form": "So far",
+    "ko": "지금까지",
+    "ex": "So far, the new plan has worked well."
+   },
+   {
+    "en": "vulnerable (adj)",
+    "form": "vulnerable",
+    "ko": "취약한, 위험에 노출된",
+    "ex": "Young children are especially vulnerable to the cold."
+   },
+   {
+    "en": "survey (n)",
+    "form": "surveys",
+    "ko": "(현장) 조사",
+    "ex": "Regular surveys show that the bird population is growing."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What first made McCain think the shrews were special?",
+    "opts": [
+     "Their unusual skulls and teeth",
+     "Their bright colour",
+     "Their loud calls at night"
+    ],
+    "a": 0,
+    "why_ko": "2012년에 잡은 뒤쥐들의 두개골과 이빨이 알려진 종과 맞지 않았기 때문입니다."
+   },
+   {
+    "q": "Why did the scientists choose the name miipuvuchi?",
+    "opts": [
+     "It is the name of a mountain.",
+     "It means 'tiny' and honours the Ute people.",
+     "It was the name of McCain's teacher."
+    ],
+    "a": 1,
+    "why_ko": "우트족 언어로 '아주 작은'이라는 뜻이고, 우트족을 기리기 위해 골랐습니다."
+   },
+   {
+    "q": "Why are the researchers worried about the shrew?",
+    "opts": [
+     "Farmers hunt it for food.",
+     "Mice are eating all its food.",
+     "It lives in a very small area that is changing fast."
+    ],
+    "a": 2,
+    "why_ko": "서식 범위가 매우 좁고 기온 상승·방목·산불로 환경이 빠르게 변하고 있기 때문입니다."
+   }
+  ]
+ },
+ "writingTitle": "엄마와 함께한 김장 날",
+ "writing": [
+  {
+   "ko": "일요일 아침, 나는 김장을 도우러 오랜만에 수원에 있는 본가에 갔다.",
+   "hint": "go back to my parents' home / to help with kimchi-making / for the first time in a while"
+  },
+  {
+   "ko": "엄마는 이미 배추 서른 포기를 소금에 절여 두셨다.",
+   "hint": "past perfect: had already salted / thirty cabbages"
+  },
+  {
+   "ko": "배추에 양념을 바르면서 우리는 라디오 뉴스를 들었다.",
+   "hint": "while + -ing / spread the seasoning on"
+  },
+  {
+   "ko": "아나운서는 중국에서 메르스 환자 세 명이 확인되었다고 말했다.",
+   "hint": "reported speech: said that ... had been confirmed"
+  },
+  {
+   "ko": "엄마는 2015년 한국에 메르스가 퍼졌을 때 모두가 마스크를 썼던 것을 기억하셨다.",
+   "hint": "remember + -ing / when MERS spread"
+  },
+  {
+   "ko": "나는 그때 초등학생이었기 때문에 학교가 며칠 동안 문을 닫았던 것만 기억난다.",
+   "hint": "because I was ... / only remember that ... had closed"
+  },
+  {
+   "ko": "다행히 뉴스에 따르면 아직 추가 환자는 나오지 않았다고 한다.",
+   "hint": "fortunately / according to / no new cases have been ..."
+  },
+  {
+   "ko": "점심때쯤 여동생 지아가 아르바이트를 마치고 집에 왔다.",
+   "hint": "around lunchtime / after finishing her part-time job"
+  },
+  {
+   "ko": "지아는 영어 공부를 위해 매일 아침 축구 기사를 읽는다.",
+   "hint": "in order to / football articles / present simple for habits"
+  },
+  {
+   "ko": "지아는 밴쿠버 화이트캡스가 처음으로 MLS컵에서 우승했다고 신이 나서 말했다.",
+   "hint": "excitedly / reported speech: had won ... for the first time"
+  },
+  {
+   "ko": "작년 결승에서 졌던 팀이라서 이번 우승이 더 의미 있다고 했다.",
+   "hint": "relative clause: a team which had lost / more meaningful"
+  },
+  {
+   "ko": "나는 축구보다 동물에 더 관심이 많아서, 콜로라도에서 발견된 아주 작은 뒤쥐 이야기를 해 주었다.",
+   "hint": "be more interested in A than B / a tiny shrew which was found"
+  },
+  {
+   "ko": "그 뒤쥐가 동전보다 가볍다고 하자 지아는 믿을 수 없다는 표정을 지었다.",
+   "hint": "lighter than a coin / look as if she couldn't believe it"
+  },
+  {
+   "ko": "김장이 끝난 뒤, 우리는 갓 담근 김치와 수육을 함께 먹었다.",
+   "hint": "after we had finished / freshly made kimchi / boiled pork"
+  },
+  {
+   "ko": "내가 만든 수육은 엄마 것만큼 부드럽지 않았지만, 모두 맛있게 먹어 주었다.",
+   "hint": "not as tender as / although"
+  },
+  {
+   "ko": "만약 내가 요리를 더 잘한다면 매주 가족에게 저녁을 만들어 줄 텐데.",
+   "hint": "second conditional: If I were better at ..., I would ..."
+  },
+  {
+   "ko": "저녁이 되자 눈이 내리기 시작해서 아빠가 기숙사까지 차로 데려다주셨다.",
+   "hint": "start to snow / give me a lift to the dorm"
+  },
+  {
+   "ko": "차 안에서 아빠는 방학 동안 운전을 배워 보라고 권하셨다.",
+   "hint": "suggest + -ing / during the holidays"
+  },
+  {
+   "ko": "다음 주에 기말고사가 끝나면 운전 학원에 등록할 생각이다.",
+   "hint": "when + present simple / be going to sign up for driving lessons"
+  },
+  {
+   "ko": "엄마가 싸 주신 김치 통을 냉장고에 넣으며, 나는 오늘 하루가 정말 따뜻했다고 느꼈다.",
+   "hint": "as I put away / the container (that) Mum packed for me / feel that"
+  }
+ ],
+ "c1": {
+  "listening": {
+   "title": "UN turns to a stopgap chief after deadlock · MERS resurfaces in China after eleven years · Vancouver Whitecaps crowned MLS champions",
+   "script": [
+    "Good morning. Here is the news.",
+    "The United Nations is poised to be run by a stopgap leader after the Security Council conceded that it could not agree on who should succeed António Guterres.",
+    "Eleven rounds of secret, informal polling since July have failed to produce a candidate acceptable to all five permanent members.",
+    "With Mr Guterres due to step down on the thirty-first of December, diplomats agreed on Friday that a senior UN official should hold the fort on an interim basis, possibly for around two months, with the option of an extension.",
+    "The council is set to reconvene on Monday in the hope of approving the arrangement by consensus, before the General Assembly takes the final decision.",
+    "The UN Charter is silent on how a temporary chief should be appointed, and the organisation has not been left without a chosen leader since nineteen sixty-one, when Dag Hammarskjöld died in a plane crash.",
+    "In China, the authorities have confirmed three cases of Middle East respiratory syndrome, or MERS, the country's first since twenty fifteen.",
+    "The patients, all in the Xinjiang city of Urumqi, came to doctors' attention from late November with pneumonia of unknown cause, and their infections were confirmed by further testing on the seventeenth of December.",
+    "One of them, a seventy-nine-year-old woman with serious underlying conditions, has died, while the other two are said to be recovering.",
+    "Officials insist that no further cases have emerged and that monitoring of close contacts has revealed nothing abnormal, yet they have yet to explain how the patients caught the virus.",
+    "The news has revived memories in South Korea of the MERS outbreak the country went through in twenty fifteen.",
+    "In football, the Vancouver Whitecaps have been crowned champions of Major League Soccer for the first time in the club's history.",
+    "Playing at home in front of a sell-out crowd of fifty-four thousand, six hundred and twenty, they edged past the New England Revolution by a single goal.",
+    "Mathías Laborda struck the decisive goal just after the hour mark.",
+    "The victory carried added weight for Vancouver, who had been beaten by Inter Miami in last year's final.",
+    "They become only the second Canadian side to lift the trophy, following Toronto in twenty seventeen.",
+    "That's the news for today."
+   ],
+   "sources": [
+    {
+     "name": "The New Arab, 18 Dec 2026",
+     "url": "https://www.newarab.com/news/caretaker-lead-un-amid-deadlock-over-new-secretary-general"
+    },
+    {
+     "name": "Al Jazeera, 17 Dec 2026",
+     "url": "https://aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
+    },
+    {
+     "name": "Reuters via SRN News, 18 Dec 2026",
+     "url": "https://srnnews.com/china-confirms-three-mers-cases-in-xinjiang-says-no-new-cases-detected/"
+    },
+    {
+     "name": "Seoul Economic Daily, 19 Dec 2026",
+     "url": "https://en.sedaily.com/world/2026/12/19/china-confirms-first-mers-cases-in-11-years-one-dead"
+    },
+    {
+     "name": "Al Jazeera, 19 Dec 2026",
+     "url": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer"
+    },
+    {
+     "name": "Canadian Soccer Daily, 19 Dec 2026",
+     "url": "https://canadiansoccerdaily.com/2026/12/19/vancouver-whitecaps-win-2026-mls-cup-mathias-laborda-the-hero-at-bc-place-caps-celebrate-first-title"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "be poised to do sth",
+     "form": "poised",
+     "ko": "~할 태세이다, ~할 참이다",
+     "ex": "The central bank is poised to cut interest rates again."
+    },
+    {
+     "en": "stopgap (adj/n)",
+     "form": "stopgap",
+     "ko": "임시방편의, 땜질식의",
+     "ex": "Critics dismissed the subsidy as a stopgap measure."
+    },
+    {
+     "en": "concede (v)",
+     "form": "conceded",
+     "ko": "(마지못해) 인정하다",
+     "ex": "The minister conceded that mistakes had been made."
+    },
+    {
+     "en": "hold the fort",
+     "form": "hold the fort",
+     "ko": "(남이 없는 동안) 자리를 지키다, 대신 맡다",
+     "ex": "Her deputy will hold the fort while she is on leave."
+    },
+    {
+     "en": "on an interim basis",
+     "form": "on an interim basis",
+     "ko": "임시로, 잠정적으로",
+     "ex": "He agreed to manage the team on an interim basis."
+    },
+    {
+     "en": "reconvene (v)",
+     "form": "reconvene",
+     "ko": "(회의를) 재개하다, 다시 소집되다",
+     "ex": "The talks will reconvene in Geneva next week."
+    },
+    {
+     "en": "be silent on sth",
+     "form": "silent on",
+     "ko": "~에 대해 언급이 없다",
+     "ex": "The report is strangely silent on the question of cost."
+    },
+    {
+     "en": "underlying condition (n)",
+     "form": "underlying conditions",
+     "ko": "기저 질환",
+     "ex": "Patients with underlying conditions are advised to get vaccinated."
+    },
+    {
+     "en": "have yet to do sth",
+     "form": "have yet to",
+     "ko": "아직 ~하지 않았다",
+     "ex": "Investigators have yet to establish the cause of the fire."
+    },
+    {
+     "en": "revive memories (of sth)",
+     "form": "revived memories",
+     "ko": "(과거의) 기억을 되살리다",
+     "ex": "The flood revived memories of the disaster a decade earlier."
+    },
+    {
+     "en": "edge past sb",
+     "form": "edged past",
+     "ko": "(근소한 차이로) 제치다, 이기다",
+     "ex": "The incumbent narrowly edged past her rival in the final count."
+    },
+    {
+     "en": "decisive (adj)",
+     "form": "decisive",
+     "ko": "결정적인",
+     "ex": "Turnout among young voters proved decisive."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the reference to the UN Charter suggest about the caretaker plan?",
+     "opts": [
+      "It follows a clearly defined legal procedure.",
+      "It fills a gap that the rules do not cover.",
+      "It has been rejected by the General Assembly."
+     ],
+     "a": 1,
+     "why_ko": "헌장에 임시 수장 임명 규정이 없다고 했으므로, 규칙의 공백을 메우는 조치임을 알 수 있습니다."
+    },
+    {
+     "q": "Why does the bulletin mention South Korea in the MERS story?",
+     "opts": [
+      "To explain why the news resonates there",
+      "To report new cases in Seoul",
+      "To suggest the virus came from Korea"
+     ],
+     "a": 0,
+     "why_ko": "2015년 한국의 메르스 사태 기억을 되살렸다는 점을 들어, 한국에서 이 소식이 주목받는 이유를 설명합니다."
+    },
+    {
+     "q": "What does 'carried added weight' imply about Vancouver's win?",
+     "opts": [
+      "It was achieved by a large margin.",
+      "It was watched by a record television audience.",
+      "It was especially meaningful after last year's defeat."
+     ],
+     "a": 2,
+     "why_ko": "작년 결승에서 졌던 팀이라 이번 우승의 의미가 더 크다는 뜻입니다."
+    }
+   ]
+  },
+  "reading": {
+   "title": "Smaller Than a Coin and Hidden for Decades: Colorado's Newest Mammal",
+   "lead": "A shrew so tiny that it weighs less than a five-cent coin has turned out to be the first new land mammal described in the US from freshly collected specimens in almost nine decades.",
+   "paras": [
+    "It is rare for a mammal unknown to science to turn up in the United States. The last time it happened with newly collected specimens was in 1938, when a pocket mouse was described in Texas. Now researchers at the University of Colorado Boulder have announced a new species of shrew from the San Juan Mountains in the south-west of the state, set out in a paper published in the Journal of Mammalogy on 14 December.",
+    "The discovery was a long time in the making. Christy McCain, an ecologist who also curates the vertebrate collection at the university's natural history museum, first sensed she might be onto something in 2012, when shrews she had trapped in the area struck her as distinctive. Their skulls tapered into an unusually long, pointed snout, and their teeth did not correspond to those of any species on record. Only after the skulls had been examined with micro-computed tomography, a high-resolution form of X-ray scanning, and the animal's genome had been sequenced was the team confident that it was dealing with a previously unknown species.",
+    "The shrew has been named Sorex miipuvuchi, after the word for 'tiny' in the language of the Ute people. In choosing it, the researchers sought to acknowledge the Ute, whose stewardship of the land has helped to safeguard the animal's habitat for centuries. The name could hardly be more apt. Measuring roughly 7.6 centimetres in length and weighing less than a nickel, the creature ranks among the smallest mammals known, and its skull, at around 1.3 centimetres, is markedly smaller than those of its relatives.",
+    "What makes the find all the more striking is how elusive the animal has proved. Only nine individuals have ever been recorded, all within a narrow band between about 2,300 and 2,600 metres above sea level. When McCain returned in 2024, extensive trapping yielded just two animals. She suspects the species is genuinely rare and that its range may well be the smallest of any mammal in Colorado, a state that is home to eleven of the world's roughly 400 shrew species.",
+    "Such a restricted distribution leaves the shrew acutely exposed. The slopes on which it lives are undergoing rapid change, driven by rising temperatures, livestock grazing and wildfire, and McCain has warned that a single localised disturbance could have an outsized impact on a species confined to so small an area.",
+    "The team's next step is to carry out more extensive surveys to establish how many of the animals survive and where exactly they occur. Until then, the miipuvuchi shrew stands as a reminder that even in a country as thoroughly explored as the United States, some of nature's smallest inhabitants may still be waiting to be noticed."
+   ],
+   "sources": [
+    {
+     "name": "CU Boulder Today, 15 Dec 2026",
+     "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades"
+    },
+    {
+     "name": "Phys.org, 15 Dec 2026",
+     "url": "https://phys.org/news/2026-12-mammal-decades-colorado-mountains.html"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "turn up (phr v)",
+     "form": "turn up",
+     "ko": "(뜻밖에) 나타나다, 발견되다",
+     "ex": "Rare coins still turn up in old houses from time to time."
+    },
+    {
+     "en": "be a long time in the making",
+     "form": "in the making",
+     "ko": "오랜 준비(시간)가 걸린 것이다",
+     "ex": "The peace deal was years in the making."
+    },
+    {
+     "en": "be onto something",
+     "form": "onto something",
+     "ko": "중요한 것을 알아낸 것 같다, 뭔가 짚이는 게 있다",
+     "ex": "The detective felt she was onto something when the dates did not add up."
+    },
+    {
+     "en": "taper (v)",
+     "form": "tapered",
+     "ko": "끝으로 갈수록 가늘어지다",
+     "ex": "The tower tapered gracefully towards its summit."
+    },
+    {
+     "en": "correspond to sth",
+     "form": "correspond to",
+     "ko": "~에 부합하다, 해당하다",
+     "ex": "The figures in the report do not correspond to those we were given."
+    },
+    {
+     "en": "on record",
+     "form": "on record",
+     "ko": "기록된, 공식 기록상",
+     "ex": "This has been the wettest December on record."
+    },
+    {
+     "en": "stewardship (n)",
+     "form": "stewardship",
+     "ko": "(책임감 있는) 관리, 보살핌",
+     "ex": "Under her stewardship, the charity doubled its income."
+    },
+    {
+     "en": "apt (adj)",
+     "form": "apt",
+     "ko": "적절한, 딱 맞는",
+     "ex": "Calling the plan 'ambitious' seems an apt description."
+    },
+    {
+     "en": "markedly (adv)",
+     "form": "markedly",
+     "ko": "현저하게, 뚜렷이",
+     "ex": "Air quality has improved markedly since the factory closed."
+    },
+    {
+     "en": "elusive (adj)",
+     "form": "elusive",
+     "ko": "찾기(잡기) 어려운",
+     "ex": "A lasting agreement has so far proved elusive."
+    },
+    {
+     "en": "yield (v)",
+     "form": "yielded",
+     "ko": "(결과 등을) 내다, 산출하다",
+     "ex": "The search yielded no useful evidence."
+    },
+    {
+     "en": "outsized (adj)",
+     "form": "outsized",
+     "ko": "지나치게 큰, 엄청난",
+     "ex": "A handful of investors have an outsized influence on the market."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why does the writer mention the pocket mouse found in 1938?",
+     "opts": [
+      "To show how rarely new US land mammals are found",
+      "To compare the size of the two animals",
+      "To suggest the shrew is related to the mouse"
+     ],
+     "a": 0,
+     "why_ko": "새로운 미국 육상 포유류 발견이 얼마나 드문 일인지 강조하기 위해 1938년 사례를 언급합니다."
+    },
+    {
+     "q": "What does the phrase 'a long time in the making' imply?",
+     "opts": [
+      "The study was rushed to publication.",
+      "Confirming the species took many years.",
+      "The shrew has lived in the area for millions of years."
+     ],
+     "a": 1,
+     "why_ko": "2012년에 처음 의심한 뒤 정밀 분석을 거쳐 2026년에야 발표되었다는 뜻입니다."
+    },
+    {
+     "q": "What is McCain's main concern about the shrew's future?",
+     "opts": [
+      "Scientists may collect too many specimens.",
+      "It may be confused with other shrews.",
+      "A single local event could badly harm such a confined population."
+     ],
+     "a": 2,
+     "why_ko": "서식 범위가 매우 좁아서 국지적인 교란 하나로도 큰 타격을 받을 수 있다고 경고했습니다."
+    }
+   ]
+  },
+  "writingTitle": "태오와 함께한 부산 겨울 여행",
+  "writing": [
+   {
+    "ko": "기말고사가 끝나자마자 나는 친구 태오와 함께 부산행 첫 기차에 올랐다.",
+    "hint": "inversion: No sooner had ... than ... / board the first train to Busan"
+   },
+   {
+    "ko": "기차가 출발하자 태오는 노트북을 열어 유엔이 사무총장 후임을 정하지 못했다는 기사를 보여 주었다.",
+    "hint": "participle clause: Opening his laptop, ... / fail to agree on a successor"
+   },
+   {
+    "ko": "국제기구 인턴십을 준비하고 있는 태오는 열한 번이나 투표를 하고도 결론이 나지 않았다는 사실에 놀라워했다.",
+    "hint": "non-defining relative clause: Taeo, who ... / the fact that despite eleven rounds of voting ..."
+   },
+   {
+    "ko": "그는 유엔 헌장에 임시 수장에 관한 규정이 있었더라면 지금처럼 혼란스럽지는 않을 거라고 말했다.",
+    "hint": "mixed conditional: if the Charter had included ..., the UN would not be ... now"
+   },
+   {
+    "ko": "나는 국제 정치 이야기를 하느니 차라리 바다 생각을 하고 싶다고 농담했다.",
+    "hint": "would rather + base verb ... than ..."
+   },
+   {
+    "ko": "해운대에 도착했을 때 바람은 매서웠지만, 하늘은 놀라울 만큼 맑았다.",
+    "hint": "biting wind / remarkably clear / while or whereas for contrast"
+   },
+   {
+    "ko": "모래사장을 따라 걸으며 나는 얼마 전에 읽은 콜로라도 뒤쥐에 관한 기사를 떠올렸다.",
+    "hint": "participle clause: Strolling along ... / call to mind / an article I had read"
+   },
+   {
+    "ko": "나를 놀라게 한 것은 그렇게 작은 동물이 거의 90년 동안 과학자들의 눈을 피해 왔다는 사실이었다.",
+    "hint": "cleft sentence: What amazed me was that ... had escaped scientists' notice"
+   },
+   {
+    "ko": "태오는 우리가 매일 무심코 지나치는 것들 중에도 아직 발견되지 않은 것이 많을지도 모른다고 말했다.",
+    "hint": "may well / things we pass by without a thought / have yet to be discovered"
+   },
+   {
+    "ko": "점심으로 돼지국밥을 먹고 나서 우리는 근처 카페에 들어가 언 몸을 녹였다.",
+    "hint": "participle clause: Having had ... for lunch, ... / thaw out"
+   },
+   {
+    "ko": "카페 텔레비전에서는 밴쿠버가 홈 관중 앞에서 사상 첫 우승을 차지하는 장면이 다시 방송되고 있었다.",
+    "hint": "past continuous passive: was being replayed / clinch its first-ever title"
+   },
+   {
+    "ko": "작년 결승에서 졌던 팀이 1년 만에 정상에 오르는 모습을 보니 나까지 괜히 뭉클해졌다.",
+    "hint": "Seeing a team that had lost ... climb to the top, I found myself ..."
+   },
+   {
+    "ko": "태오는 자신도 실패를 딛고 일어서고 싶다며, 지난 학기에 떨어진 인턴십에 다시 지원하겠다고 했다.",
+    "hint": "bounce back from failure / reapply for the internship he had been turned down for"
+   },
+   {
+    "ko": "그 말을 듣자, 영어 말하기 시험을 망친 일로 너무 오래 속상해했던 내 자신이 부끄러워졌다.",
+    "hint": "Hearing this, ... / feel ashamed of having dwelt on ... for so long"
+   },
+   {
+    "ko": "그때 포기하지 않고 꾸준히 연습했더라면 지금쯤 훨씬 더 자신감이 있을 것이다.",
+    "hint": "mixed conditional: Had I kept practising, I would be ... by now"
+   },
+   {
+    "ko": "해 질 무렵 우리는 광안대교의 야경을 보기 위해 광안리로 자리를 옮겼다.",
+    "hint": "at dusk / move on to ... so as to see"
+   },
+   {
+    "ko": "그 다리가 그토록 화려하게 빛날 줄은 꿈에도 몰랐다.",
+    "hint": "inversion: Little did I imagine that ..."
+   },
+   {
+    "ko": "서울로 돌아오는 기차에서 우리는 각자의 방학 계획을 공책에 적어 보았다.",
+    "hint": "on the train back / jot down / respective plans"
+   },
+   {
+    "ko": "나는 매일 영어 뉴스를 듣고 한 문단씩 요약하기로 마음먹었다.",
+    "hint": "resolve to + verb / summarise one paragraph at a time"
+   },
+   {
+    "ko": "몸은 피곤했지만, 새로운 시작처럼 느껴졌다는 점에서 이번 여행은 충분히 가치가 있었다.",
+    "hint": "tired as I was, ... / worthwhile in that it felt like a fresh start"
+   }
+  ]
+ }
+}
